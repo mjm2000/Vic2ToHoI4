@@ -115,6 +115,12 @@ void HoI4::Names::Factory::checkForNames()
 {
 	for (const auto& [culture, maleNamesInCulture]: maleNames)
 	{
+		// zzz_religion_* entries are placeholder/fallback religions that intentionally
+		// lack name pools; skip them to avoid spurious warnings.
+		if (culture.starts_with("zzz_religion_"))
+		{
+			continue;
+		}
 		if (maleNamesInCulture.size() < 8)
 		{
 			Log(LogLevel::Warning) << "Too few male names for " << culture;

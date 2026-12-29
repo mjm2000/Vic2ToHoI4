@@ -792,7 +792,7 @@ void HoI4::Localisation::copyFocusLocalisations(const std::string& oldKey, const
 			newLanguage->second[newKey] = oldLocalisation->second;
 			handled_languages.insert(language);
 		}
-		else if (debug)
+		else if (debug && supported_languages.contains(language))
 		{
 			Log(LogLevel::Warning) << "Could not find original localisation for " << oldKey << " in " << language;
 		}
@@ -860,7 +860,7 @@ void HoI4::Localisation::copyEventLocalisations(const std::string& oldKey, const
 			newLanguage->second[newKey] = oldLocalisation->second;
 			handled_languages.insert(language);
 		}
-		else if (debug)
+		else if (debug && supported_languages.contains(language))
 		{
 			Log(LogLevel::Warning) << "Could not find original localisation for " << oldKey << " in " << language;
 		}
@@ -1070,9 +1070,9 @@ void HoI4::Localisation::addStateLocalisation(const State& hoi4State,
 		}
 		if (splitNameInLanguages.empty())
 		{
-			Log(LogLevel::Warning) << vic2State.getStateID() << " had a split section with no localisation. Add "
-										  << vic2State.getStateID()
-										  << "_SPLIT to Configurables/Vic2Localisations.csv for better conversion.";
+			Log(LogLevel::Debug) << vic2State.getStateID() << " had a split section with no localisation. Add "
+										 << vic2State.getStateID()
+										 << "_SPLIT to Configurables/Vic2Localisations.csv for better conversion.";
 		}
 	}
 
@@ -1097,9 +1097,9 @@ void HoI4::Localisation::addStateLocalisation(const State& hoi4State,
 			}
 			if (wastelandNameInLanguages.empty())
 			{
-				Log(LogLevel::Warning) << vic2State.getStateID() << " had a wasteland section with no localisation. Add "
-											  << vic2State.getStateID()
-											  << "_WASTELAND to Configurables/Vic2Localisations.csv for better conversion.";
+				Log(LogLevel::Debug) << vic2State.getStateID() << " had a wasteland section with no localisation. Add "
+										   << vic2State.getStateID()
+										   << "_WASTELAND to Configurables/Vic2Localisations.csv for better conversion.";
 			}
 		}
 	}

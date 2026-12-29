@@ -849,11 +849,11 @@ void HoI4::Country::determineCapitalFromVic2(const Mappers::ProvinceMapper& theP
 	{
 		if (name_)
 		{
-			Log(LogLevel::Warning) << "Could not properly set capital for " << tag << " - " << *name_;
+			Log(LogLevel::Debug) << "Could not properly set capital for " << tag << " - " << *name_;
 		}
 		else
 		{
-			Log(LogLevel::Warning) << "Could not properly set capital for " << tag;
+			Log(LogLevel::Debug) << "Could not properly set capital for " << tag;
 		}
 	}
 }
@@ -876,7 +876,7 @@ void HoI4::Country::determineBestCapital(const std::map<int, State>& allStates)
 	}
 	if (!success)
 	{
-		Log(LogLevel::Warning) << "Could not properly set capital for " << tag;
+		Log(LogLevel::Debug) << "Could not properly set capital for " << tag;
 	}
 }
 

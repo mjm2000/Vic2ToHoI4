@@ -17,7 +17,7 @@ HoI4::War::War(const Vic2::War& sourceWar,
 	}
 	else
 	{
-		Log(LogLevel::Warning) << "Could not map " << sourceWar.getOriginalDefender() << ", original defender in a war";
+		Log(LogLevel::Debug) << "Could not map " << sourceWar.getOriginalDefender() << ", original defender in a war";
 	}
 
 	for (const auto& defender: sourceWar.getDefenders())
@@ -29,7 +29,7 @@ HoI4::War::War(const Vic2::War& sourceWar,
 		const auto& possibleDefender = countryMapper.getHoI4Tag(defender);
 		if (!possibleDefender)
 		{
-			Log(LogLevel::Warning) << "Could not map " << defender << ", defending in a war";
+			Log(LogLevel::Debug) << "Could not map " << defender << ", defending in a war";
 			continue;
 		}
 		if (independentCountries.contains(*possibleDefender))
@@ -45,7 +45,7 @@ HoI4::War::War(const Vic2::War& sourceWar,
 	}
 	else
 	{
-		Log(LogLevel::Warning) << "Could not map " << sourceWar.getOriginalAttacker() << ", original attacker in a war";
+		Log(LogLevel::Debug) << "Could not map " << sourceWar.getOriginalAttacker() << ", original attacker in a war";
 	}
 
 	for (const auto& attacker: sourceWar.getAttackers())
@@ -57,7 +57,7 @@ HoI4::War::War(const Vic2::War& sourceWar,
 		auto possibleAttacker = countryMapper.getHoI4Tag(attacker);
 		if (!possibleAttacker)
 		{
-			Log(LogLevel::Warning) << "Could not map " << attacker << ", attacking in a war";
+			Log(LogLevel::Debug) << "Could not map " << attacker << ", attacking in a war";
 			continue;
 		}
 		if (independentCountries.contains(*possibleAttacker))

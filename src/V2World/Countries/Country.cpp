@@ -178,13 +178,13 @@ void Vic2::Country::HandleMissingCulture(const CultureGroups& culture_groups)
 		return;
 	}
 
-	Log(LogLevel::Warning) << tag << " had no primary culture set. Attempting to get one via pops.";
+	Log(LogLevel::Debug) << tag << " had no primary culture set. Attempting to get one via pops.";
 
 	const std::map<std::string, int> culture_sizes = determineCultureSizes();
 	primaryCulture = SelectLargestCulture(culture_sizes);
 	if (!primaryCulture)
 	{
-		Log(LogLevel::Warning) << "\tCould not set primary culture via pops.";
+		Log(LogLevel::Debug) << "\tCould not set primary culture via pops.";
 		primaryCultureGroup.reset();
 		return;
 	}

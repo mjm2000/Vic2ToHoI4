@@ -7,6 +7,8 @@
 #include "src/HOI4World/HoI4Country.h"
 #include "src/HOI4World/Military/DivisionTemplate.h"
 #include "src/HOI4World/Names/Names.h"
+#include <set>
+#include <string>
 #include <vector>
 
 
@@ -21,7 +23,8 @@ void outputToUnitNamesFiles(const Country& theCountry, const Configuration& theC
 void outputPortraits(std::ostream& portraitsFile, const Country& theCountry);
 void outputCountry(const std::vector<DivisionTemplateType>& divisionTemplates,
 	 const Country& theCountry,
-	 const Configuration& theConfiguration);
+	 const Configuration& theConfiguration,
+	 const std::set<std::string>& activeCountries);
 
 void reportIndustry(std::ostream& out, const Country& theCountry);
 

@@ -2203,6 +2203,16 @@ default = {
 		}
 
 		link = {
+			vic = stormtrooper
+			hoi = {
+				category = land
+				type = infantry
+				equipment = infantry_equipment_0
+				size = 3
+			}
+		}
+
+		link = {
 			vic = artillery
 			hoi = {
 				category = land
@@ -2435,6 +2445,16 @@ default = {
 
 		link = {
 			vic = guard
+			hoi = {
+				category = land
+				type = infantry
+				equipment = infantry_equipment_0
+				size = 3
+			}
+		}
+
+		link = {
+			vic = stormtrooper
 			hoi = {
 				category = land
 				type = infantry

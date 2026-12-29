@@ -833,7 +833,7 @@ std::vector<HoI4::PossiblePath> LookupOwnersPossiblePaths(const std::string& own
 	const auto possible_paths_itr = possible_paths_by_owner.find(owner);
 	if (possible_paths_itr == possible_paths_by_owner.end())
 	{
-		Log(LogLevel::Warning) << "No possible paths for " << owner;
+		Log(LogLevel::Debug) << "No possible paths for " << owner;
 		return {};
 	}
 

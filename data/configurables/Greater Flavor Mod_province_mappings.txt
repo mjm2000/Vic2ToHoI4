@@ -146,7 +146,7 @@
 	link = { vic2 = 3207 hoi4 = 3440 hoi4 = 3825 hoi4 = 5597 hoi4 = 5623 hoi4 = 2920 hoi4 = 5351 hoi4 = 3632 hoi4 = 3237 hoi4 = 5571 } # Cape Verde Basin -> sea, sea, sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 3206 hoi4 = 2138 hoi4 = 2897 hoi4 = 5547 hoi4 = 1931 hoi4 = 2873 hoi4 = 3198 hoi4 = 5523 } # East Demerara Plain -> sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2982 hoi4 = 1215 hoi4 = 2545 hoi4 = 2522 hoi4 = 2498 hoi4 = 2569 } # Amazonas Gulf -> sea, sea, sea, sea, sea
-	link = { vic2 = 2981 hoi4 = 1439 hoi4 = 2595 hoi4 = 2644 hoi4 = 2670 } # Coast of Amapá -> sea, sea, sea, sea
+	link = { vic2 = 2981 hoi4 = 1439 hoi4 = 2595 hoi4 = 2644 hoi4 = 2670 } # Coast of Amapï¿½ -> sea, sea, sea, sea
 	link = { vic2 = 3205 hoi4 = 8325 hoi4 = 2621 hoi4 = 3405 hoi4 = 8378 } # West Demerara Plain -> sea, sea, sea, sea
 	link = { vic2 = 2980 hoi4 = 1665 hoi4 = 1890 } # Guyana Coast -> sea, sea
 	link = { vic2 = 3029 hoi4 = 2720 hoi4 = 3789 hoi4 = 4217 hoi4 = 3993 hoi4 = 2743 hoi4 = 8351 } # Guiana Basin -> sea, sea, sea, sea, sea, sea
@@ -156,7 +156,7 @@
 	link = { vic2 = 2924 hoi4 = 826 hoi4 = 2135 hoi4 = 8960 hoi4 = 2272 hoi4 = 2246 hoi4 = 210 hoi4 = 4929 hoi4 = 5140 hoi4 = 4439 hoi4 = 1032 hoi4 = 1926 hoi4 = 1701 } # Canarian Sea -> sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2925 hoi4 = 2375 hoi4 = 5360 hoi4 = 8937 } # Coast of Morocco -> sea, sea, sea
 	link = { vic2 = 2746 hoi4 = 5382 hoi4 = 2400 hoi4 = 5407 } # Straits of Gibraltar -> sea, sea, sea
-	link = { vic2 = 2745 hoi4 = 8772 hoi4 = 5336 } # Gulf of Cádiz -> sea, sea
+	link = { vic2 = 2745 hoi4 = 8772 hoi4 = 5336 } # Gulf of Cï¿½diz -> sea, sea
 	link = { vic2 = 2744 hoi4 = 5311 hoi4 = 8749 hoi4 = 5284 } # Lusitanian Sea -> sea, sea, sea
 	link = { vic2 = 3031 hoi4 = 4213 hoi4 = 8985 hoi4 = 9034 hoi4 = 1477 hoi4 = 1251 } # Canary Approach -> sea, sea, sea, sea, sea
 	link = { vic2 = 2743 hoi4 = 8698 } # Finisterre Bay -> sea
@@ -177,8 +177,8 @@
 	link = { vic2 = 2968 hoi4 = 2547 hoi4 = 2284 hoi4 = 5709 } # Clark Basin -> sea, sea, sea
 	link = { vic2 = 2970 hoi4 = 5683 hoi4 = 5633 hoi4 = 5761 } # Colombia Basin -> sea, sea, sea
 	link = { vic2 = 2967 hoi4 = 5788 } # Nicaragua Rise -> sea
-	link = { vic2 = 2966 vic2 = 3583 hoi4 = 5814 hoi4 = 5840 } # MANY-TO-MANY: Gulf of Honduras, Yucatán Channel -> sea, sea
-	link = { vic2 = 2971 hoi4 = 5735 } # Yucatán Basin -> sea
+	link = { vic2 = 2966 vic2 = 3583 hoi4 = 5814 hoi4 = 5840 } # MANY-TO-MANY: Gulf of Honduras, Yucatï¿½n Channel -> sea, sea
+	link = { vic2 = 2971 hoi4 = 5735 } # Yucatï¿½n Basin -> sea
 	link = { vic2 = 2969 hoi4 = 2865 hoi4 = 5658 hoi4 = 2500 } # Cayman Trench -> sea, sea, sea
 	link = { vic2 = 2977 hoi4 = 7230 hoi4 = 7456 } # Caicos Bank -> sea, sea
 	link = { vic2 = 2978 hoi4 = 5700 hoi4 = 7006 } # Great Bahama Bank -> sea, sea
@@ -196,7 +196,7 @@
 	link = { vic2 = 3210 hoi4 = 5235 hoi4 = 5447 hoi4 = 6260 hoi4 = 7272 hoi4 = 5111 hoi4 = 6461 hoi4 = 5777 hoi4 = 7723 } # Western Sargasso Sea -> sea, sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2955 hoi4 = 8415 hoi4 = 8389 hoi4 = 8363 } # Coast of Carolina -> sea, sea, sea
 	link = { vic2 = 2954 hoi4 = 8465 hoi4 = 8492 } # Chesapeake Bay -> sea, sea
-	link = { vic2 = 3024 hoi4 = 8336 hoi4 = 5472 hoi4 = 8310 hoi4 = 5624 hoi4 = 5572 hoi4 = 8438 hoi4 = 5598 } # García Knoll -> sea, sea, sea, sea, sea, sea, sea
+	link = { vic2 = 3024 hoi4 = 8336 hoi4 = 5472 hoi4 = 8310 hoi4 = 5624 hoi4 = 5572 hoi4 = 8438 hoi4 = 5598 } # Garcï¿½a Knoll -> sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 3023 hoi4 = 5804 hoi4 = 5433 hoi4 = 2411 hoi4 = 5778 } # New England Seamounts -> sea, sea, sea, sea
 	link = { vic2 = 2953 hoi4 = 8518 hoi4 = 2483 } # New York Bight -> sea, sea
 	link = { vic2 = 2952 hoi4 = 8543 hoi4 = 2458 } # Massachusetts Bay -> sea, sea
@@ -214,7 +214,7 @@
 	link = { vic2 = 3016 hoi4 = 635 hoi4 = 9008 hoi4 = 254 hoi4 = 5912 hoi4 = 5532 hoi4 = 5234 hoi4 = 5889 } # Hatton Bank -> sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2932 hoi4 = 830 hoi4 = 2399 hoi4 = 8839 hoi4 = 1035 hoi4 = 8989 hoi4 = 2424 } # Rockall -> sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2731 hoi4 = 5258 hoi4 = 8618 } # Cantabrian Sea -> sea, sea
-	link = { vic2 = 2729 hoi4 = 8592 hoi4 = 5233 } # Côte D'Argent -> sea, sea
+	link = { vic2 = 2729 hoi4 = 8592 hoi4 = 5233 } # Cï¿½te D'Argent -> sea, sea
 	link = { vic2 = 2728 hoi4 = 5108 hoi4 = 8569 } # Quiberon Bay -> sea, sea
 	link = { vic2 = 2730 hoi4 = 8522 hoi4 = 8496 } # Bay of Biscay -> sea, sea
 	link = { vic2 = 2742 hoi4 = 8646 hoi4 = 8672 hoi4 = 8840 } # Western Approaches -> sea, sea, sea
@@ -225,7 +225,6 @@
 	link = { vic2 = 2738 hoi4 = 3990 } # St. George's Channel -> sea
 	link = { vic2 = 2737 hoi4 = 8340 } # Irish Sea -> sea
 	link = { vic2 = 2736 hoi4 = 3590 hoi4 = 3785 hoi4 = 8454 hoi4 = 8367 } # North Channel -> sea, sea, sea, sea
-	link = { vic2 = 419 } # Channel Islands -> DROPPED
 	link = { vic2 = 2725 hoi4 = 2871 hoi4 = 3528 hoi4 = 4370 hoi4 = 2381 } # Western Channel -> sea, sea, sea, sea
 	link = { vic2 = 2724 hoi4 = 8450 hoi4 = 13004 hoi4 = 11748 hoi4 = 12389 hoi4 = 2847 hoi4 = 2977 hoi4 = 2895 } # Eastern Channel -> sea, sea, sea, sea, sea, sea, sea
 	link = { vic2 = 2723 hoi4 = 5929 hoi4 = 8621 hoi4 = 2799 hoi4 = 2824 } # Strait of Dover -> sea, sea, sea, sea
@@ -426,7 +425,7 @@
 	link = { vic2 = 2841 hoi4 = 7478 hoi4 = 7704 hoi4 = 2658 } # Sea of Japan -> sea, sea, sea
 	link = { vic2 = 2831 hoi4 = 6824 hoi4 = 2634 hoi4 = 2583 hoi4 = 6632 hoi4 = 6442 } # Soya Strait -> sea, sea, sea, sea, sea
 	link = { vic2 = 2832 vic2 = 3580 hoi4 = 2510 hoi4 = 2534 } # MANY-TO-MANY: Bornholm Basin, Tatar Strait -> sea, sea
-	link = { vic2 = 2839 vic2 = 3579 hoi4 = 4688 hoi4 = 5614 hoi4 = 4465 hoi4 = 4239 hoi4 = 5640 } # MANY-TO-MANY: Southern Sea of Okhotsk, La Pérouse Strait -> sea, sea, sea, sea, sea
+	link = { vic2 = 2839 vic2 = 3579 hoi4 = 4688 hoi4 = 5614 hoi4 = 4465 hoi4 = 4239 hoi4 = 5640 } # MANY-TO-MANY: Southern Sea of Okhotsk, La Pï¿½rouse Strait -> sea, sea, sea, sea, sea
 	link = { vic2 = 2838 hoi4 = 4015 hoi4 = 4911 hoi4 = 220 } # Coast of Sakhalin -> sea, sea, sea
 	link = { vic2 = 2837 hoi4 = 5243 hoi4 = 3808 hoi4 = 5268 hoi4 = 2485 hoi4 = 5126 } # Gulf of Suez -> sea, sea, sea, sea, sea
 	link = { vic2 = 2836 hoi4 = 3424 hoi4 = 2951 hoi4 = 2927 hoi4 = 3615 hoi4 = 5488 } # Central Sea of Okhotsk -> sea, sea, sea, sea, sea
@@ -500,7 +499,6 @@
 	link = { vic2 = 2876 hoi4 = 3011 hoi4 = 5637 hoi4 = 5483 } # Challenger Plateau -> sea, sea, sea
 	link = { vic2 = 2881 hoi4 = 2388 hoi4 = 5386 hoi4 = 2119 hoi4 = 2236 } # Dogger Bank -> sea, sea, sea, sea
 	link = { vic2 = 2631 hoi4 = 7855 hoi4 = 1830 hoi4 = 13204 hoi4 = 13254 } # Unalakleet -> land, land, land, land
-	link = { vic2 = 3569 } # Fuerte Olimpo -> DROPPED
 	link = { vic2 = 3601 hoi4 = 12661 hoi4 = 7884 hoi4 = 10694 hoi4 = 10679 } # Krepost Suarov -> land, land, land, land
 	link = { vic2 = 5 hoi4 = 13090 hoi4 = 1135 } # Ekaterininsky Arkhipelag -> land, land
 	link = { vic2 = 3 hoi4 = 4833 } # Fort Nikolaevskaia -> land
@@ -563,7 +561,7 @@
 	link = { vic2 = 55 hoi4 = 11695 hoi4 = 3763 hoi4 = 749 hoi4 = 774 } # Hamilton -> land, land, land, land
 	link = { vic2 = 58 hoi4 = 4345 hoi4 = 1341 } # Montreal -> land, land
 	link = { vic2 = 63 hoi4 = 1764 hoi4 = 3911 hoi4 = 11902 hoi4 = 7875 hoi4 = 10249 hoi4 = 12205 hoi4 = 12276 hoi4 = 10700 hoi4 = 983 hoi4 = 4419 } # Temiscaming -> land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 64 hoi4 = 9601 hoi4 = 7435 } # Trois-Rivières -> land, land
+	link = { vic2 = 64 hoi4 = 9601 hoi4 = 7435 } # Trois-Riviï¿½res -> land, land
 	link = { vic2 = 65 hoi4 = 12149 hoi4 = 1356 hoi4 = 12223 hoi4 = 7291 } # Quebec City -> land, land, land, land
 	link = { vic2 = 66 hoi4 = 7289 hoi4 = 4417 hoi4 = 10320 hoi4 = 10230 hoi4 = 7345 } # Sherbrooke -> land, land, land, land, land
 	link = { vic2 = 67 hoi4 = 7433 hoi4 = 10174 hoi4 = 1284 hoi4 = 12291 hoi4 = 4305 hoi4 = 4422 } # Rimouski -> land, land, land, land, land, land
@@ -577,7 +575,7 @@
 	link = { vic2 = 61 hoi4 = 7807 hoi4 = 4769 hoi4 = 7893 hoi4 = 10715 } # Chicoutimi -> land, land, land, land
 	link = { vic2 = 59 hoi4 = 1657 hoi4 = 6740 } # Mistissini -> land, land
 	link = { vic2 = 3612 hoi4 = 1785 hoi4 = 4787 } # North West River -> land, land
-	link = { vic2 = 62 hoi4 = 7683 hoi4 = 10534 hoi4 = 7810 hoi4 = 13293 } # Sept-Îles -> land, land, land, land
+	link = { vic2 = 62 hoi4 = 7683 hoi4 = 10534 hoi4 = 7810 hoi4 = 13293 } # Sept-ï¿½les -> land, land, land, land
 	link = { vic2 = 75 hoi4 = 7788 hoi4 = 12698 } # Port-Aux-Basques -> land, land
 	link = { vic2 = 74 hoi4 = 12680 hoi4 = 7758 hoi4 = 12505 } # Saint Johns -> land, land, land
 	link = { vic2 = 77 hoi4 = 373 } # St Pierre & Miquelon -> land
@@ -737,14 +735,14 @@
 	link = { vic2 = 3647 hoi4 = 4884 hoi4 = 12410 } # Victoria -> land, land
 	link = { vic2 = 137 hoi4 = 12782 hoi4 = 6987 hoi4 = 2042 } # San Antonio -> land, land, land
 	link = { vic2 = 138 hoi4 = 5061 hoi4 = 12369 hoi4 = 6785 hoi4 = 2019 } # Laredo -> land, land, land, land
-	link = { vic2 = 2662 hoi4 = 5044 } # Ánimas -> land
+	link = { vic2 = 2662 hoi4 = 5044 } # ï¿½nimas -> land
 	link = { vic2 = 2148 hoi4 = 1972 hoi4 = 10645 hoi4 = 12552 } # Albuquerque -> land, land, land
 	link = { vic2 = 3589 hoi4 = 10914 } # Las Cruces -> land
 	link = { vic2 = 105 hoi4 = 4975 hoi4 = 10867 hoi4 = 12684 hoi4 = 2102 hoi4 = 10642 } # Santa Fe -> land, land, land, land, land
 	link = { vic2 = 3588 hoi4 = 12791 hoi4 = 3867 hoi4 = 12720 hoi4 = 8070 hoi4 = 3883 } # Ruidoso -> land, land, land, land, land
 	link = { vic2 = 103 hoi4 = 12627 hoi4 = 1738 } # Pueblo -> land, land
 	link = { vic2 = 106 hoi4 = 1827 hoi4 = 1809 hoi4 = 12642 hoi4 = 12570 hoi4 = 11772 hoi4 = 7780 hoi4 = 3869 hoi4 = 10588 } # Bent's Fort -> land, land, land, land, land, land, land, land
-	link = { vic2 = 109 hoi4 = 1658 hoi4 = 868 } # Cresto Cimarrón -> land, land
+	link = { vic2 = 109 hoi4 = 1658 hoi4 = 868 } # Cresto Cimarrï¿½n -> land, land
 	link = { vic2 = 108 vic2 = 3560 hoi4 = 7684 hoi4 = 7999 hoi4 = 9792 hoi4 = 6887 hoi4 = 10535 } # MANY-TO-MANY: Gran Mesa, Durango -> land, land, land, land, land
 	link = { vic2 = 107 hoi4 = 12561 } # Sierra Madre -> land
 	link = { vic2 = 110 hoi4 = 12633 hoi4 = 7888 } # Uinta -> land, land
@@ -754,7 +752,7 @@
 	link = { vic2 = 115 hoi4 = 10624 hoi4 = 10593 hoi4 = 11712 hoi4 = 1857 hoi4 = 4863 hoi4 = 7883 } # Fort Benton -> land, land, land, land, land, land
 	link = { vic2 = 113 vic2 = 3467 hoi4 = 4860 hoi4 = 1736 hoi4 = 4741 } # MANY-TO-MANY: Gallatin Valley, Dillon -> land, land, land
 	link = { vic2 = 114 hoi4 = 12676 hoi4 = 6742 hoi4 = 7779 hoi4 = 1854 hoi4 = 4838 } # Fort Owen -> land, land, land, land, land
-	link = { vic2 = 92 vic2 = 3475 vic2 = 3476 hoi4 = 12124 hoi4 = 4778 hoi4 = 3781 hoi4 = 1832 } # MANY-TO-MANY: Kullyspell, Damão, Yanaon -> land, land, land, land
+	link = { vic2 = 92 vic2 = 3475 vic2 = 3476 hoi4 = 12124 hoi4 = 4778 hoi4 = 3781 hoi4 = 1832 } # MANY-TO-MANY: Kullyspell, Damï¿½o, Yanaon -> land, land, land, land
 	link = { vic2 = 91 hoi4 = 7845 hoi4 = 9616 hoi4 = 10556 hoi4 = 12607 } # Boise -> land, land, land, land
 	link = { vic2 = 93 hoi4 = 1789 hoi4 = 10672 hoi4 = 12535 hoi4 = 9695 hoi4 = 10602 } # Fort Hall -> land, land, land, land, land
 	link = { vic2 = 80 hoi4 = 1690 hoi4 = 12673 hoi4 = 10327 hoi4 = 4747 hoi4 = 10687 hoi4 = 10693 } # Walla Walla -> land, land, land, land, land, land
@@ -774,14 +772,14 @@
 	link = { vic2 = 3448 hoi4 = 3677 hoi4 = 3678 } # Santa Clara -> land, land
 	link = { vic2 = 84 hoi4 = 9713 hoi4 = 11658 hoi4 = 9697 hoi4 = 768 hoi4 = 6699 hoi4 = 6694 } # Sacramento -> land, land, land, land, land, land
 	link = { vic2 = 104 hoi4 = 9671 hoi4 = 677 } # Yerba Buena -> land, land
-	link = { vic2 = 87 vic2 = 3449 vic2 = 3450 vic2 = 3566 hoi4 = 4518 hoi4 = 6861 hoi4 = 3784 hoi4 = 9911 hoi4 = 986 hoi4 = 3840 hoi4 = 9637 hoi4 = 6876 hoi4 = 11763 hoi4 = 941 } # MANY-TO-MANY: Monterrey, San Joaquín, Santa Bárbara, Channel Islands -> land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 89 hoi4 = 9814 hoi4 = 11859 hoi4 = 6881 hoi4 = 11876 hoi4 = 9855 hoi4 = 10483 } # Los Ángeles -> land, land, land, land, land, land
+	link = { vic2 = 87 vic2 = 3449 vic2 = 3450 vic2 = 3566 hoi4 = 4518 hoi4 = 6861 hoi4 = 3784 hoi4 = 9911 hoi4 = 986 hoi4 = 3840 hoi4 = 9637 hoi4 = 6876 hoi4 = 11763 hoi4 = 941 } # MANY-TO-MANY: Monterrey, San Joaquï¿½n, Santa Bï¿½rbara, Channel Islands -> land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 89 hoi4 = 9814 hoi4 = 11859 hoi4 = 6881 hoi4 = 11876 hoi4 = 9855 hoi4 = 10483 } # Los ï¿½ngeles -> land, land, land, land, land, land
 	link = { vic2 = 88 hoi4 = 12303 hoi4 = 4657 hoi4 = 1651 hoi4 = 10387 } # Northern Mojave -> land, land, land, land
 	link = { vic2 = 3451 hoi4 = 4727 hoi4 = 7986 } # Southern Mojave -> land, land
 	link = { vic2 = 90 hoi4 = 1562 hoi4 = 7517 hoi4 = 11757 hoi4 = 11795 hoi4 = 823 hoi4 = 12374 } # San Diego -> land, land, land, land, land, land
 	link = { vic2 = 94 vic2 = 3457 vic2 = 3543 hoi4 = 4736 hoi4 = 4607 hoi4 = 4521 hoi4 = 12399 hoi4 = 7827 hoi4 = 1862 hoi4 = 12134 hoi4 = 10422 } # MANY-TO-MANY: Esmeralda, Santa Rosa, Lake Tahoe -> land, land, land, land, land, land, land, land
-	link = { vic2 = 95 hoi4 = 7756 } # Montañas Rubí -> land
-	link = { vic2 = 3458 hoi4 = 10591 hoi4 = 4816 hoi4 = 7879 } # Río Buenaventura -> land, land, land
+	link = { vic2 = 95 hoi4 = 7756 } # Montaï¿½as Rubï¿½ -> land
+	link = { vic2 = 3458 hoi4 = 10591 hoi4 = 4816 hoi4 = 7879 } # Rï¿½o Buenaventura -> land, land, land
 	link = { vic2 = 96 hoi4 = 4799 hoi4 = 12425 } # Las Vegas -> land, land
 	link = { vic2 = 98 hoi4 = 10651 hoi4 = 12573 hoi4 = 12699 } # San Pedro -> land, land, land
 	link = { vic2 = 3459 hoi4 = 1663 } # Desierto Aguasalada -> land
@@ -789,30 +787,30 @@
 	link = { vic2 = 99 hoi4 = 4742 hoi4 = 10662 hoi4 = 1740 hoi4 = 7818 hoi4 = 7764 hoi4 = 1756 hoi4 = 4668 } # Escalante -> land, land, land, land, land, land, land
 	link = { vic2 = 3225 hoi4 = 13153 } # Gran Lago Salado -> lake
 	link = { vic2 = 3460 hoi4 = 6897 hoi4 = 10573 hoi4 = 7821 } # Ganado -> land, land, land
-	link = { vic2 = 101 hoi4 = 12765 hoi4 = 850 hoi4 = 1793 hoi4 = 11814 } # Borde Mogollón -> land, land, land, land
-	link = { vic2 = 100 hoi4 = 853 hoi4 = 8115 hoi4 = 7747 hoi4 = 4796 } # Fénix -> land, land, land, land
-	link = { vic2 = 102 hoi4 = 3834 hoi4 = 10783 hoi4 = 7920 } # Tucsón -> land, land, land
+	link = { vic2 = 101 hoi4 = 12765 hoi4 = 850 hoi4 = 1793 hoi4 = 11814 } # Borde Mogollï¿½n -> land, land, land, land
+	link = { vic2 = 100 hoi4 = 853 hoi4 = 8115 hoi4 = 7747 hoi4 = 4796 } # Fï¿½nix -> land, land, land, land
+	link = { vic2 = 102 hoi4 = 3834 hoi4 = 10783 hoi4 = 7920 } # Tucsï¿½n -> land, land, land
 	link = { vic2 = 2139 hoi4 = 12859 hoi4 = 1892 hoi4 = 12461 hoi4 = 7964 hoi4 = 13216 hoi4 = 13215 } # Rosarito -> land, land, land, land, land, land
-	link = { vic2 = 2140 vic2 = 3456 hoi4 = 2069 hoi4 = 10848 hoi4 = 12833 } # MANY-TO-MANY: Hermosillo, Puerto Peñasco -> land, land, land
+	link = { vic2 = 2140 vic2 = 3456 hoi4 = 2069 hoi4 = 10848 hoi4 = 12833 } # MANY-TO-MANY: Hermosillo, Puerto Peï¿½asco -> land, land, land
 	link = { vic2 = 2137 hoi4 = 10765 hoi4 = 8012 hoi4 = 5071 hoi4 = 8033 hoi4 = 13214 } # Nogales -> land, land, land, land, land
 	link = { vic2 = 2141 hoi4 = 4908 hoi4 = 4977 } # Guaymas -> land, land
 	link = { vic2 = 2138 hoi4 = 8119 hoi4 = 1904 hoi4 = 12736 } # Loreto -> land, land, land
-	link = { vic2 = 2157 hoi4 = 8057 hoi4 = 1945 } # Culiacán -> land, land
+	link = { vic2 = 2157 hoi4 = 8057 hoi4 = 1945 } # Culiacï¿½n -> land, land
 	link = { vic2 = 2143 hoi4 = 10809 hoi4 = 8097 } # El Paso del Norte -> land, land
 	link = { vic2 = 2142 hoi4 = 12827 hoi4 = 12745 } # Chihuahua -> land, land
 	link = { vic2 = 2144 hoi4 = 12897 hoi4 = 2037 } # Delicias -> land, land
 	link = { vic2 = 2145 hoi4 = 7935 hoi4 = 4898 hoi4 = 10916 hoi4 = 10830 hoi4 = 12850 } # Parral -> land, land, land, land, land
-	link = { vic2 = 2156 hoi4 = 10895 } # Mazatlán -> land
+	link = { vic2 = 2156 hoi4 = 10895 } # Mazatlï¿½n -> land
 	link = { vic2 = 2153 hoi4 = 4946 hoi4 = 7921 } # Durango -> land, land
-	link = { vic2 = 2154 hoi4 = 10871 hoi4 = 8003 hoi4 = 10853 } # Santa María del Oro -> land, land, land
-	link = { vic2 = 2155 hoi4 = 7973 } # Torreón -> land
+	link = { vic2 = 2154 hoi4 = 10871 hoi4 = 8003 hoi4 = 10853 } # Santa Marï¿½a del Oro -> land, land, land
+	link = { vic2 = 2155 hoi4 = 7973 } # Torreï¿½n -> land
 	link = { vic2 = 2152 hoi4 = 10800 hoi4 = 10746 } # Monclova -> land, land
-	link = { vic2 = 2147 hoi4 = 2104 hoi4 = 12811 } # Ciudad Acuña -> land, land
+	link = { vic2 = 2147 hoi4 = 2104 hoi4 = 12811 } # Ciudad Acuï¿½a -> land, land
 	link = { vic2 = 2149 hoi4 = 12835 hoi4 = 10769 hoi4 = 2060 hoi4 = 5015 } # Monterrey -> land, land, land, land
 	link = { vic2 = 2150 hoi4 = 13088 } # Ciudad Victoria -> land
 	link = { vic2 = 2151 hoi4 = 5021 hoi4 = 2083 hoi4 = 12721 } # Matamoros -> land, land, land
 	link = { vic2 = 2158 hoi4 = 10738 hoi4 = 12804 } # Zacatecas -> land, land
-	link = { vic2 = 2159 hoi4 = 4956 hoi4 = 1952 } # San Luis Potosí -> land, land
+	link = { vic2 = 2159 hoi4 = 4956 hoi4 = 1952 } # San Luis Potosï¿½ -> land, land
 	link = { vic2 = 2160 hoi4 = 10172 } # Aguascalientes -> land
 	link = { vic2 = 2161 hoi4 = 12873 } # Tepic -> land
 	link = { vic2 = 2168 hoi4 = 12746 } # Mascota -> land
@@ -821,7 +819,7 @@
 	link = { vic2 = 2171 hoi4 = 8032 hoi4 = 5066 } # Zihuatenejo -> land, land
 	link = { vic2 = 2170 hoi4 = 4887 } # Morelia -> land
 	link = { vic2 = 2167 hoi4 = 2008 } # Guanajuato -> land
-	link = { vic2 = 2173 hoi4 = 2011 hoi4 = 7913 } # Querétaro -> land, land
+	link = { vic2 = 2173 hoi4 = 2011 hoi4 = 7913 } # Querï¿½taro -> land, land
 	link = { vic2 = 2163 hoi4 = 8079 } # Tampico -> land
 	link = { vic2 = 2174 hoi4 = 12755 } # Toluca -> land
 	link = { vic2 = 2172 hoi4 = 1965 } # Mexico City -> land
@@ -831,14 +829,14 @@
 	link = { vic2 = 2162 hoi4 = 12810 hoi4 = 10732 } # Veracruz -> land, land
 	link = { vic2 = 2177 hoi4 = 10773 } # Oaxaca -> land
 	link = { vic2 = 2178 hoi4 = 12712 hoi4 = 8236 } # Huatulco -> land, land
-	link = { vic2 = 2164 hoi4 = 10889 } # Minatitlán -> land
+	link = { vic2 = 2164 hoi4 = 10889 } # Minatitlï¿½n -> land
 	link = { vic2 = 2165 hoi4 = 12867 hoi4 = 2021 } # San Juan Bautista -> land, land
 	link = { vic2 = 2181 vic2 = 2182 vic2 = 3615 hoi4 = 12753 hoi4 = 1900 } # MANY-TO-MANY: Tuxtla, Soconusco, Tenosique -> land, land
 	link = { vic2 = 2184 hoi4 = 4904 } # Campeche -> land
-	link = { vic2 = 2183 hoi4 = 12715 } # Mérida -> land
+	link = { vic2 = 2183 hoi4 = 12715 } # Mï¿½rida -> land
 	link = { vic2 = 2185 hoi4 = 4965 } # Bacalar -> land
 	link = { vic2 = 2190 hoi4 = 2077 } # Belize -> land
-	link = { vic2 = 2189 hoi4 = 4991 } # Sayaxché -> land
+	link = { vic2 = 2189 hoi4 = 4991 } # Sayaxchï¿½ -> land
 	link = { vic2 = 2187 vic2 = 3402 hoi4 = 10842 } # La Mesilla, San Antonio -> land
 	link = { vic2 = 2186 vic2 = 2628 hoi4 = 10886 } # Guatemala City, Ocos -> land
 	link = { vic2 = 2188 vic2 = 3410 vic2 = 3544 hoi4 = 13085 } # Puerto Barrios, Mataquescuintla, Lake Izabal -> land
@@ -847,15 +845,15 @@
 	link = { vic2 = 2194 vic2 = 2193 hoi4 = 8017 } # Comayagua, San Pedro Sula -> land
 	link = { vic2 = 2195 vic2 = 2196 hoi4 = 2031 } # Trujillo, Brus Laguna -> land
 	link = { vic2 = 3363 hoi4 = 12865 } # Tegucigalpa -> land
-	link = { vic2 = 2199 vic2 = 2197 vic2 = 2198 hoi4 = 12738 } # León, Managua, Granada -> land
+	link = { vic2 = 2199 vic2 = 2197 vic2 = 2198 hoi4 = 12738 } # Leï¿½n, Managua, Granada -> land
 	link = { vic2 = 3492 hoi4 = 10728 hoi4 = 1988 } # Juigalpa -> land, land
 	link = { vic2 = 2200 vic2 = 3614 hoi4 = 2075 } # Bluefields, San Andres and Providencia -> land
-	link = { vic2 = 3110 vic2 = 3486 hoi4 = 13139 hoi4 = 13178 } # MANY-TO-MANY: Lake Nicaragua, Lake Xolotlán -> lake, lake
+	link = { vic2 = 3110 vic2 = 3486 hoi4 = 13139 hoi4 = 13178 } # MANY-TO-MANY: Lake Nicaragua, Lake Xolotlï¿½n -> lake, lake
 	link = { vic2 = 2202 vic2 = 3659 hoi4 = 13092 } # Monteverde, Nicoya -> land
-	link = { vic2 = 2201 hoi4 = 13087 } # San José -> land
+	link = { vic2 = 2201 hoi4 = 13087 } # San Josï¿½ -> land
 	link = { vic2 = 2203 vic2 = 3491 hoi4 = 12878 } # Cartago, San Juan -> land
 	link = { vic2 = 2205 vic2 = 3447 vic2 = 3564 hoi4 = 4611 } # David, Coto, Bocas del Toro -> land
-	link = { vic2 = 2206 hoi4 = 1633 hoi4 = 4624 } # Penonomé -> land, land
+	link = { vic2 = 2206 hoi4 = 1633 hoi4 = 4624 } # Penonomï¿½ -> land, land
 	link = { vic2 = 1723 hoi4 = 7617 } # Balboa -> land
 	link = { vic2 = 2204 hoi4 = 7630 } # Panama City -> land
 	link = { vic2 = 2208 hoi4 = 10482 } # Yaviza -> land
@@ -863,12 +861,12 @@
 	link = { vic2 = 2220 hoi4 = 10440 } # Turks & Caicos -> land
 	link = { vic2 = 2209 vic2 = 3660 hoi4 = 7622 hoi4 = 4600 } # MANY-TO-MANY: Havana, Isla de Pinos -> land, land
 	link = { vic2 = 2210 hoi4 = 7451 hoi4 = 10498 hoi4 = 10374 } # Jagua -> land, land, land
-	link = { vic2 = 2211 hoi4 = 7546 hoi4 = 4476 } # Camagüey -> land, land
+	link = { vic2 = 2211 hoi4 = 7546 hoi4 = 4476 } # Camagï¿½ey -> land, land
 	link = { vic2 = 2212 hoi4 = 7590 hoi4 = 12347 hoi4 = 1550 } # Santiago de Cuba -> land, land, land
 	link = { vic2 = 2218 hoi4 = 12477 } # Cayman Islands -> land
 	link = { vic2 = 2217 hoi4 = 12304 } # Jamaica -> land
-	link = { vic2 = 2215 vic2 = 3309 vic2 = 3284 hoi4 = 1594 } # Cap-Haïtien, Hinche, Môle St-Nicolas -> land
-	link = { vic2 = 2213 vic2 = 3319 vic2 = 3320 vic2 = 3411 hoi4 = 4641 hoi4 = 1635 } # MANY-TO-MANY: Port Au Prince, Jacmel, Jérémie, Navassa Island -> land, land
+	link = { vic2 = 2215 vic2 = 3309 vic2 = 3284 hoi4 = 1594 } # Cap-Haï¿½tien, Hinche, Mï¿½le St-Nicolas -> land
+	link = { vic2 = 2213 vic2 = 3319 vic2 = 3320 vic2 = 3411 hoi4 = 4641 hoi4 = 1635 } # MANY-TO-MANY: Port Au Prince, Jacmel, Jï¿½rï¿½mie, Navassa Island -> land, land
 	link = { vic2 = 2216 vic2 = 3403 hoi4 = 4598 hoi4 = 7632 } # MANY-TO-MANY: Santiago, Neybe -> land, land
 	link = { vic2 = 2214 hoi4 = 7660 hoi4 = 10484 } # Saint-Domingue -> land, land
 	link = { vic2 = 2222 hoi4 = 1440 } # Puerto Rico -> land
@@ -885,31 +883,31 @@
 	link = { vic2 = 2238 hoi4 = 13012 } # Tobago -> land
 	link = { vic2 = 2237 hoi4 = 3284 } # Trinidad -> land
 	link = { vic2 = 2235 vic2 = 2234 hoi4 = 153 } # Aruba, Curacao -> land
-	link = { vic2 = 2253 hoi4 = 4969 hoi4 = 10494 } # Quibdó -> land, land
+	link = { vic2 = 2253 hoi4 = 4969 hoi4 = 10494 } # Quibdï¿½ -> land, land
 	link = { vic2 = 2254 hoi4 = 12790 hoi4 = 10864 } # Cartagena de Indias -> land, land
 	link = { vic2 = 2255 hoi4 = 8056 hoi4 = 1937 hoi4 = 2085 } # Barranquilla -> land, land, land
 	link = { vic2 = 2270 hoi4 = 12772 hoi4 = 1944 } # Maracaibo -> land, land
-	link = { vic2 = 2251 hoi4 = 12845 } # Cúcuta -> land
-	link = { vic2 = 2252 hoi4 = 2023 hoi4 = 12703 } # Medellín -> land, land
-	link = { vic2 = 2250 vic2 = 2248 vic2 = 2256 hoi4 = 10790 hoi4 = 12872 } # MANY-TO-MANY: Manizales, Ibagué, Cali -> land, land
-	link = { vic2 = 2247 hoi4 = 10747 } # Bogotá -> land
+	link = { vic2 = 2251 hoi4 = 12845 } # Cï¿½cuta -> land
+	link = { vic2 = 2252 hoi4 = 2023 hoi4 = 12703 } # Medellï¿½n -> land, land
+	link = { vic2 = 2250 vic2 = 2248 vic2 = 2256 hoi4 = 10790 hoi4 = 12872 } # MANY-TO-MANY: Manizales, Ibaguï¿½, Cali -> land, land
+	link = { vic2 = 2247 hoi4 = 10747 } # Bogotï¿½ -> land
 	link = { vic2 = 2249 hoi4 = 7993 hoi4 = 1887 } # Tunja -> land, land
 	link = { vic2 = 2271 hoi4 = 2052 hoi4 = 1997 } # Valera -> land, land
 	link = { vic2 = 2262 hoi4 = 5026 } # Casanare -> land
-	link = { vic2 = 2260 hoi4 = 2007 hoi4 = 12770 } # San José del Guaviare -> land, land
-	link = { vic2 = 2257 hoi4 = 2079 hoi4 = 7936 } # Popayán -> land, land
+	link = { vic2 = 2260 hoi4 = 2007 hoi4 = 12770 } # San Josï¿½ del Guaviare -> land, land
+	link = { vic2 = 2257 hoi4 = 2079 hoi4 = 7936 } # Popayï¿½n -> land, land
 	link = { vic2 = 2259 hoi4 = 10846 } # Pasto -> land
 	link = { vic2 = 2258 hoi4 = 7991 } # Buenaventura -> land
 	link = { vic2 = 2263 hoi4 = 12825 } # El Encanto -> land
 	link = { vic2 = 2261 hoi4 = 12729 } # Obando -> land
-	link = { vic2 = 904 vic2 = 696 vic2 = 3376 hoi4 = 10792 } # Inírida, Santa Bárbara, Ariari -> land
+	link = { vic2 = 904 vic2 = 696 vic2 = 3376 hoi4 = 10792 } # Inï¿½rida, Santa Bï¿½rbara, Ariari -> land
 	link = { vic2 = 2278 hoi4 = 8050 } # La Esmeralda -> land
 	link = { vic2 = 2277 hoi4 = 5317 hoi4 = 7915 } # El Jobal -> land, land
 	link = { vic2 = 2275 hoi4 = 10849 hoi4 = 10879 hoi4 = 10736 hoi4 = 13362 } # Angostura -> land, land, land, land
 	link = { vic2 = 2276 hoi4 = 10767 hoi4 = 10823 hoi4 = 1981 } # Curiapo -> land, land, land
-	link = { vic2 = 2269 hoi4 = 10912 } # Güiria -> land
+	link = { vic2 = 2269 hoi4 = 10912 } # Gï¿½iria -> land
 	link = { vic2 = 2266 hoi4 = 8080 hoi4 = 8024 } # Calabozo -> land, land
-	link = { vic2 = 2267 hoi4 = 7968 } # Cumaná -> land
+	link = { vic2 = 2267 hoi4 = 7968 } # Cumanï¿½ -> land
 	link = { vic2 = 2264 hoi4 = 8113 } # Caracas -> land
 	link = { vic2 = 2274 hoi4 = 4892 hoi4 = 5056 hoi4 = 5000 } # Barinas -> land, land, land
 	link = { vic2 = 2265 hoi4 = 4942 } # Guanare -> land
@@ -928,20 +926,20 @@
 	link = { vic2 = 2280 vic2 = 3680 hoi4 = 8252 } # Guayaquil, Portoviejo -> land
 	link = { vic2 = 2283 hoi4 = 11020 } # Zamora -> land
 	link = { vic2 = 2282 hoi4 = 5120 } # Loja -> land
-	link = { vic2 = 2285 hoi4 = 5023 } # Galápagos -> land
+	link = { vic2 = 2285 hoi4 = 5023 } # Galï¿½pagos -> land
 	link = { vic2 = 2289 hoi4 = 12869 hoi4 = 13291 } # Puca Urco -> land, land
 	link = { vic2 = 2288 hoi4 = 8149 hoi4 = 13290 hoi4 = 13289 } # Yuncos -> land, land, land
-	link = { vic2 = 3381 hoi4 = 5216 hoi4 = 13317 } # Jaruá -> land, land
+	link = { vic2 = 3381 hoi4 = 5216 hoi4 = 13317 } # Jaruï¿½ -> land, land
 	link = { vic2 = 2286 hoi4 = 8213 hoi4 = 10970 } # Iquitos -> land, land
 	link = { vic2 = 2294 hoi4 = 5162 } # Moyobamba -> land
-	link = { vic2 = 2287 hoi4 = 10942 } # Jaén -> land
+	link = { vic2 = 2287 hoi4 = 10942 } # Jaï¿½n -> land
 	link = { vic2 = 2291 hoi4 = 2156 } # Tumbes -> land
 	link = { vic2 = 2292 hoi4 = 8199 } # Trujillo -> land
 	link = { vic2 = 2290 hoi4 = 12969 } # Tarapoto -> land
 	link = { vic2 = 2300 hoi4 = 2212 } # Pucallpa -> land
 	link = { vic2 = 3557 hoi4 = 13316 } # Esperanza -> land
 	link = { vic2 = 2298 hoi4 = 5190 } # Huaraz -> land
-	link = { vic2 = 2293 hoi4 = 12983 } # Huánuco -> land
+	link = { vic2 = 2293 hoi4 = 12983 } # Huï¿½nuco -> land
 	link = { vic2 = 2295 hoi4 = 12997 } # Lima -> land
 	link = { vic2 = 2296 hoi4 = 2162 } # Huancayo -> land
 	link = { vic2 = 2297 hoi4 = 2225 } # Ica -> land
@@ -955,30 +953,30 @@
 	link = { vic2 = 2321 vic2 = 3382 hoi4 = 12917 } # Cobija, Vista Alegre -> land
 	link = { vic2 = 2310 hoi4 = 5230 hoi4 = 8225 hoi4 = 13195 } # La Paz -> land, land, land
 	link = { vic2 = 2312 hoi4 = 10952 } # Oruro -> land
-	link = { vic2 = 2314 hoi4 = 2174 hoi4 = 10987 } # Potosí -> land, land
+	link = { vic2 = 2314 hoi4 = 2174 hoi4 = 10987 } # Potosï¿½ -> land, land
 	link = { vic2 = 2313 hoi4 = 12930 hoi4 = 5179 } # Chuquisaca -> land, land
 	link = { vic2 = 2315 hoi4 = 5229 } # Tarija -> land
 	link = { vic2 = 2316 hoi4 = 10924 hoi4 = 10938 hoi4 = 8240 } # Santa Cruz -> land, land, land
 	link = { vic2 = 2311 hoi4 = 8157 } # Cochabamba -> land
-	link = { vic2 = 2318 hoi4 = 12902 hoi4 = 12916 hoi4 = 2160 hoi4 = 12979 } # Roboré -> land, land, land, land
+	link = { vic2 = 2318 hoi4 = 12902 hoi4 = 12916 hoi4 = 2160 hoi4 = 12979 } # Roborï¿½ -> land, land, land, land
 	link = { vic2 = 2317 hoi4 = 12973 } # San Ignacio -> land
 	link = { vic2 = 2320 hoi4 = 10982 hoi4 = 8211 hoi4 = 10996 } # Riberalta -> land, land, land
 	link = { vic2 = 2319 hoi4 = 5188 } # Ixiamas -> land
 	link = { vic2 = 3240 hoi4 = 13134 } # Lake Poopo -> lake
 	link = { vic2 = 2338 hoi4 = 10973 } # Pozo Colorado -> land
-	link = { vic2 = 3570 hoi4 = 8203 hoi4 = 5165 } # Bahía Negra -> land, land
+	link = { vic2 = 3570 hoi4 = 8203 hoi4 = 5165 } # Bahï¿½a Negra -> land, land
 	link = { vic2 = 2337 hoi4 = 2195 hoi4 = 2209 } # Fortin Falcon -> land, land
 	link = { vic2 = 2339 hoi4 = 2152 } # Asuncion -> land
 	link = { vic2 = 2340 hoi4 = 2173 } # Pilar -> land
-	link = { vic2 = 2341 hoi4 = 2194 } # Encarnación -> land
-	link = { vic2 = 2343 hoi4 = 11023 } # Concepción -> land
+	link = { vic2 = 2341 hoi4 = 2194 } # Encarnaciï¿½n -> land
+	link = { vic2 = 2343 hoi4 = 11023 } # Concepciï¿½n -> land
 	link = { vic2 = 2342 hoi4 = 12901 } # San Pedro -> land
-	link = { vic2 = 2412 hoi4 = 13354 hoi4 = 13353 } # Óbidos -> land, land
-	link = { vic2 = 2407 hoi4 = 4980 } # Ilha de Bragança -> land
-	link = { vic2 = 3652 hoi4 = 2198 hoi4 = 8185 hoi4 = 13323 hoi4 = 13322 } # Olivença -> land, land, land, land
-	link = { vic2 = 2549 hoi4 = 13279 hoi4 = 13280 } # Tarauacá -> land, land
+	link = { vic2 = 2412 hoi4 = 13354 hoi4 = 13353 } # ï¿½bidos -> land, land
+	link = { vic2 = 2407 hoi4 = 4980 } # Ilha de Braganï¿½a -> land
+	link = { vic2 = 3652 hoi4 = 2198 hoi4 = 8185 hoi4 = 13323 hoi4 = 13322 } # Olivenï¿½a -> land, land, land, land
+	link = { vic2 = 2549 hoi4 = 13279 hoi4 = 13280 } # Tarauacï¿½ -> land, land
 	link = { vic2 = 2404 hoi4 = 12965 hoi4 = 13328 hoi4 = 13329 hoi4 = 13330 hoi4 = 13331 hoi4 = 13334 hoi4 = 13333 hoi4 = 13332 hoi4 = 13327 } # Madeira -> land, land, land, land, land, land, land, land, land
-	link = { vic2 = 3651 hoi4 = 8254 hoi4 = 13319 hoi4 = 13318 hoi4 = 13320 hoi4 = 13321 } # Teffé -> land, land, land, land, land
+	link = { vic2 = 3651 hoi4 = 8254 hoi4 = 13319 hoi4 = 13318 hoi4 = 13320 hoi4 = 13321 } # Teffï¿½ -> land, land, land, land, land
 	link = { vic2 = 3568 vic2 = 830 hoi4 = 5214 } # Bonfim, Pirara -> land
 	link = { vic2 = 2532 hoi4 = 13361 } # Uraricoera -> land
 	link = { vic2 = 3359 hoi4 = 13083 hoi4 = 13343 } # Tonantins -> land, land
@@ -988,16 +986,16 @@
 	link = { vic2 = 2402 hoi4 = 10934 hoi4 = 13338 hoi4 = 13339 } # Manaus -> land, land, land
 	link = { vic2 = 2408 hoi4 = 5008 hoi4 = 13277 } # Oriximina -> land, land
 	link = { vic2 = 2415 hoi4 = 13276 } # Forte de Tauregue -> land
-	link = { vic2 = 2410 hoi4 = 12853 hoi4 = 10874 hoi4 = 13274 } # Belém -> land, land, land
-	link = { vic2 = 2411 hoi4 = 2035 hoi4 = 13356 } # Santarém -> land, land
+	link = { vic2 = 2410 hoi4 = 12853 hoi4 = 10874 hoi4 = 13274 } # Belï¿½m -> land, land, land
+	link = { vic2 = 2411 hoi4 = 2035 hoi4 = 13356 } # Santarï¿½m -> land, land
 	link = { vic2 = 2600 hoi4 = 8172 hoi4 = 13357 } # Altamira -> land, land
-	link = { vic2 = 2413 hoi4 = 10956 hoi4 = 2214 hoi4 = 12999 } # Marabá -> land, land, land
+	link = { vic2 = 2413 hoi4 = 10956 hoi4 = 2214 hoi4 = 12999 } # Marabï¿½ -> land, land, land
 	link = { vic2 = 2405 hoi4 = 5232 hoi4 = 13360 hoi4 = 13359 hoi4 = 13358 hoi4 = 13335 hoi4 = 13336 hoi4 = 1979 hoi4 = 13337 hoi4 = 13355 hoi4 = 13283 } # Borba -> land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 2550 hoi4 = 12939 hoi4 = 13284 } # Forte do Príncipe -> land, land
+	link = { vic2 = 2550 hoi4 = 12939 hoi4 = 13284 } # Forte do Prï¿½ncipe -> land, land
 	link = { vic2 = 3380 hoi4 = 2142 } # Corumba -> land
 	link = { vic2 = 2417 hoi4 = 8175 hoi4 = 2147 hoi4 = 11010 } # Vila Bela -> land, land, land
-	link = { vic2 = 2418 hoi4 = 2204 hoi4 = 2111 hoi4 = 5148 } # Cuyabá -> land, land, land
-	link = { vic2 = 2424 hoi4 = 5220 hoi4 = 12933 } # São Luís -> land, land
+	link = { vic2 = 2418 hoi4 = 2204 hoi4 = 2111 hoi4 = 5148 } # Cuyabï¿½ -> land, land, land
+	link = { vic2 = 2424 hoi4 = 5220 hoi4 = 12933 } # Sï¿½o Luï¿½s -> land, land
 	link = { vic2 = 2425 hoi4 = 12913 hoi4 = 12947 hoi4 = 2150 hoi4 = 13275 } # Chapada -> land, land, land, land
 	link = { vic2 = 2423 hoi4 = 2168 hoi4 = 5151 } # Vila da Palma -> land, land
 	link = { vic2 = 3584 hoi4 = 5208 } # Planalto -> land
@@ -1008,16 +1006,16 @@
 	link = { vic2 = 2431 vic2 = 3482 hoi4 = 10933 hoi4 = 2175 hoi4 = 13273 } # MANY-TO-MANY: Natal, Fernando de Noronha -> land, land, land
 	link = { vic2 = 2428 hoi4 = 10989 hoi4 = 2227 hoi4 = 7561 hoi4 = 1446 } # Parahyba -> land, land, land, land
 	link = { vic2 = 2432 hoi4 = 5168 hoi4 = 10967 hoi4 = 5182 } # Recife -> land, land, land
-	link = { vic2 = 2434 hoi4 = 10939 hoi4 = 10998 hoi4 = 1524 } # Maceió -> land, land, land
+	link = { vic2 = 2434 hoi4 = 10939 hoi4 = 10998 hoi4 = 1524 } # Maceiï¿½ -> land, land, land
 	link = { vic2 = 2435 hoi4 = 8143 } # Aracaju -> land
 	link = { vic2 = 2437 hoi4 = 4617 hoi4 = 8242 hoi4 = 10926 hoi4 = 8184 hoi4 = 8177 } # Juazeiro -> land, land, land, land, land
 	link = { vic2 = 2433 hoi4 = 8227 hoi4 = 12961 hoi4 = 10345 } # Cabrobo -> land, land, land
 	link = { vic2 = 2427 hoi4 = 10984 hoi4 = 5204 hoi4 = 5153 } # Oeiras -> land, land, land
 	link = { vic2 = 2438 hoi4 = 8129 hoi4 = 5174 hoi4 = 5218 } # Vila do Barra -> land, land, land
-	link = { vic2 = 2440 hoi4 = 5194 hoi4 = 12422 hoi4 = 10392 } # Vitória da Conquista -> land, land, land
+	link = { vic2 = 2440 hoi4 = 5194 hoi4 = 12422 hoi4 = 10392 } # Vitï¿½ria da Conquista -> land, land, land
 	link = { vic2 = 2436 hoi4 = 10946 } # Salvador da Bahia -> land
 	link = { vic2 = 2439 hoi4 = 10419 hoi4 = 11002 hoi4 = 8197 } # Porto Seguro -> land, land, land
-	link = { vic2 = 2449 vic2 = 3666 hoi4 = 10999 hoi4 = 2153 hoi4 = 8196 } # MANY-TO-MANY: Victória, Trindade e Martim Vaz -> land, land, land
+	link = { vic2 = 2449 vic2 = 3666 hoi4 = 10999 hoi4 = 2153 hoi4 = 8196 } # MANY-TO-MANY: Victï¿½ria, Trindade e Martim Vaz -> land, land, land
 	link = { vic2 = 2448 hoi4 = 12996 hoi4 = 8190 } # Campos -> land, land
 	link = { vic2 = 2447 hoi4 = 10980 hoi4 = 5172 } # Rio de Janeiro -> land, land
 	link = { vic2 = 2451 hoi4 = 10432 hoi4 = 5112 } # Santos -> land, land
@@ -1025,20 +1023,20 @@
 	link = { vic2 = 2441 hoi4 = 8226 hoi4 = 12334 } # Ouro Preto -> land, land
 	link = { vic2 = 3446 hoi4 = 10931 hoi4 = 8233 hoi4 = 5223 } # Rio Pardo de Minas -> land, land, land
 	link = { vic2 = 2443 hoi4 = 12909 hoi4 = 12903 } # Diamantina -> land, land
-	link = { vic2 = 3443 hoi4 = 8148 hoi4 = 12938 } # Sabará -> land, land
+	link = { vic2 = 3443 hoi4 = 8148 hoi4 = 12938 } # Sabarï¿½ -> land, land
 	link = { vic2 = 2442 hoi4 = 7476 hoi4 = 8210 } # Pitangui -> land, land
 	link = { vic2 = 2444 hoi4 = 2218 hoi4 = 12923 hoi4 = 2167 hoi4 = 2190 } # Paracatu -> land, land, land, land
 	link = { vic2 = 2421 vic2 = 3393 hoi4 = 5115 hoi4 = 8140 hoi4 = 12987 } # MANY-TO-MANY: Vila Boa, Bay Islands -> land, land, land
 	link = { vic2 = 2445 hoi4 = 12977 hoi4 = 10945 } # Uberaba -> land, land
 	link = { vic2 = 2419 hoi4 = 10959 hoi4 = 8189 hoi4 = 2181 } # Campo Grande -> land, land, land
-	link = { vic2 = 2420 hoi4 = 8224 } # Punta Porá -> land
+	link = { vic2 = 2420 hoi4 = 8224 } # Punta Porï¿½ -> land
 	link = { vic2 = 2416 hoi4 = 5200 hoi4 = 12951 } # Dourados -> land, land
 	link = { vic2 = 2456 hoi4 = 7636 hoi4 = 5186 hoi4 = 12438 hoi4 = 12937 } # Araraquara -> land, land, land, land
 	link = { vic2 = 2453 hoi4 = 10994 hoi4 = 1583 hoi4 = 11003 } # Assis -> land, land, land
 	link = { vic2 = 2452 hoi4 = 10360 hoi4 = 12972 } # Campinas -> land, land
 	link = { vic2 = 2306 hoi4 = 11008 } # Sorocaba -> land
-	link = { vic2 = 2446 vic2 = 3444 hoi4 = 12479 hoi4 = 2185 } # MANY-TO-MANY: São João D'el-Rey, Mantiqueira -> land, land
-	link = { vic2 = 2450 hoi4 = 10513 } # São Paulo -> land
+	link = { vic2 = 2446 vic2 = 3444 hoi4 = 12479 hoi4 = 2185 } # MANY-TO-MANY: Sï¿½o Joï¿½o D'el-Rey, Mantiqueira -> land, land
+	link = { vic2 = 2450 hoi4 = 10513 } # Sï¿½o Paulo -> land
 	link = { vic2 = 2455 hoi4 = 5167 hoi4 = 7553 hoi4 = 10947 } # Iguape -> land, land, land
 	link = { vic2 = 2457 hoi4 = 8181 } # Curityba -> land
 	link = { vic2 = 2460 hoi4 = 2109 hoi4 = 4587 } # Castro -> land, land
@@ -1051,10 +1049,10 @@
 	link = { vic2 = 2466 hoi4 = 1598 hoi4 = 1585 hoi4 = 4589 } # Santa Maria -> land, land, land
 	link = { vic2 = 2464 hoi4 = 7638 hoi4 = 4436 } # Pelotas -> land, land
 	link = { vic2 = 2467 hoi4 = 4604 hoi4 = 4575 } # Alegrete -> land, land
-	link = { vic2 = 2346 hoi4 = 12440 } # Tacuarembó -> land
+	link = { vic2 = 2346 hoi4 = 12440 } # Tacuarembï¿½ -> land
 	link = { vic2 = 3644 hoi4 = 4457 hoi4 = 12496 } # Colonia -> land, land
-	link = { vic2 = 2345 hoi4 = 10502 hoi4 = 1613 hoi4 = 12468 hoi4 = 1626 } # Paysandú -> land, land, land, land
-	link = { vic2 = 3641 vic2 = 3618 hoi4 = 10347 hoi4 = 1641 } # MANY-TO-MANY: San Miguel, Chuí -> land, land
+	link = { vic2 = 2345 hoi4 = 10502 hoi4 = 1613 hoi4 = 12468 hoi4 = 1626 } # Paysandï¿½ -> land, land, land, land
+	link = { vic2 = 3641 vic2 = 3618 hoi4 = 10347 hoi4 = 1641 } # MANY-TO-MANY: San Miguel, Chuï¿½ -> land, land
 	link = { vic2 = 2347 hoi4 = 12481 hoi4 = 1654 hoi4 = 12336 } # Maldonado -> land, land, land
 	link = { vic2 = 2344 hoi4 = 10362 } # Montevideo -> land
 	link = { vic2 = 2308 hoi4 = 5131 hoi4 = 13303 } # Arica -> land, land
@@ -1062,43 +1060,43 @@
 	link = { vic2 = 2307 hoi4 = 8217 hoi4 = 8231 } # Iquique -> land, land
 	link = { vic2 = 3554 hoi4 = 13304 } # Socaire -> land
 	link = { vic2 = 2305 hoi4 = 12994 hoi4 = 5171 hoi4 = 5146 } # Antofagasta -> land, land, land
-	link = { vic2 = 2322 hoi4 = 5228 hoi4 = 11000 hoi4 = 5192 hoi4 = 12914 } # Copiapó -> land, land, land, land
+	link = { vic2 = 2322 hoi4 = 5228 hoi4 = 11000 hoi4 = 5192 hoi4 = 12914 } # Copiapï¿½ -> land, land, land, land
 	link = { vic2 = 2323 hoi4 = 8194 } # La Serena -> land
 	link = { vic2 = 2326 hoi4 = 5191 } # Quillota -> land
-	link = { vic2 = 2325 hoi4 = 8222 } # Valparaíso -> land
+	link = { vic2 = 2325 hoi4 = 8222 } # Valparaï¿½so -> land
 	link = { vic2 = 2324 hoi4 = 650 } # Santiago -> land
-	link = { vic2 = 2330 hoi4 = 12984 } # Concepción -> land
+	link = { vic2 = 2330 hoi4 = 12984 } # Concepciï¿½n -> land
 	link = { vic2 = 2327 hoi4 = 8229 } # Talca -> land
-	link = { vic2 = 2331 hoi4 = 8251 } # Chillán -> land
-	link = { vic2 = 2329 vic2 = 2328 hoi4 = 5121 hoi4 = 12920 } # MANY-TO-MANY: Araucanía, Valdivia -> land, land
+	link = { vic2 = 2331 hoi4 = 8251 } # Chillï¿½n -> land
+	link = { vic2 = 2329 vic2 = 2328 hoi4 = 5121 hoi4 = 12920 } # MANY-TO-MANY: Araucanï¿½a, Valdivia -> land, land
 	link = { vic2 = 2332 hoi4 = 12954 hoi4 = 5169 hoi4 = 5118 } # Osorno -> land, land, land
-	link = { vic2 = 2333 hoi4 = 2161 hoi4 = 10961 hoi4 = 8198 hoi4 = 8218 hoi4 = 5159 hoi4 = 13295 } # Puerto Aisén -> land, land, land, land, land, land
+	link = { vic2 = 2333 hoi4 = 2161 hoi4 = 10961 hoi4 = 8198 hoi4 = 8218 hoi4 = 5159 hoi4 = 13295 } # Puerto Aisï¿½n -> land, land, land, land, land, land
 	link = { vic2 = 2334 hoi4 = 5201 hoi4 = 5215 } # Punta Arenas -> land, land
 	link = { vic2 = 2335 hoi4 = 8913 hoi4 = 5209 } # Porvenir -> lake, land
 	link = { vic2 = 2554 hoi4 = 11007 } # Misiones -> land
-	link = { vic2 = 2358 hoi4 = 8238 } # Santo Tomás -> land
+	link = { vic2 = 2358 hoi4 = 8238 } # Santo Tomï¿½s -> land
 	link = { vic2 = 2356 hoi4 = 12964 } # Corrientes -> land
 	link = { vic2 = 2366 hoi4 = 12922 } # Formosa -> land
 	link = { vic2 = 2367 hoi4 = 12943 } # Xolotas -> land
 	link = { vic2 = 2364 hoi4 = 2106 } # Resistencia -> land
-	link = { vic2 = 2365 hoi4 = 10986 hoi4 = 10965 } # Villa Ángela -> land, land
+	link = { vic2 = 2365 hoi4 = 10986 hoi4 = 10965 } # Villa ï¿½ngela -> land, land
 	link = { vic2 = 2372 hoi4 = 10944 } # Rivadavia -> land
 	link = { vic2 = 2368 hoi4 = 13311 } # Salta -> land
 	link = { vic2 = 1714 hoi4 = 11001 hoi4 = 13308 hoi4 = 13310 } # Pastos Grandes -> land, land, land
 	link = { vic2 = 2369 vic2 = 2371 vic2 = 2370 hoi4 = 2224 } # Jujuy, Yavi, Cochinoca -> land
-	link = { vic2 = 2373 hoi4 = 8216 hoi4 = 13309 } # Tucumán -> land, land
+	link = { vic2 = 2373 hoi4 = 8216 hoi4 = 13309 } # Tucumï¿½n -> land, land
 	link = { vic2 = 2374 hoi4 = 12978 } # Catamarca -> land
 	link = { vic2 = 2375 hoi4 = 8253 hoi4 = 8195 } # Antofagasta de la Sierra -> land, land
-	link = { vic2 = 2377 hoi4 = 2208 } # Añatuya -> land
-	link = { vic2 = 2378 hoi4 = 8255 } # Mailín -> land
+	link = { vic2 = 2377 hoi4 = 2208 } # Aï¿½atuya -> land
+	link = { vic2 = 2378 hoi4 = 8255 } # Mailï¿½n -> land
 	link = { vic2 = 2376 hoi4 = 5143 } # Santiago del Estero -> land
 	link = { vic2 = 2362 hoi4 = 8169 hoi4 = 5213 } # Reconquista -> land, land
-	link = { vic2 = 2357 hoi4 = 8187 } # Curuzú Cuatiá -> land
-	link = { vic2 = 2359 hoi4 = 12453 hoi4 = 10943 } # Colón -> land, land
+	link = { vic2 = 2357 hoi4 = 8187 } # Curuzï¿½ Cuatiï¿½ -> land
+	link = { vic2 = 2359 hoi4 = 12453 hoi4 = 10943 } # Colï¿½n -> land, land
 	link = { vic2 = 2361 hoi4 = 5163 hoi4 = 13000 hoi4 = 2172 } # Santa Fe -> land, land, land
-	link = { vic2 = 2360 hoi4 = 10515 hoi4 = 1449 } # Paraná -> land, land
+	link = { vic2 = 2360 hoi4 = 10515 hoi4 = 1449 } # Paranï¿½ -> land, land
 	link = { vic2 = 2363 hoi4 = 7500 } # Rosario -> land
-	link = { vic2 = 2349 hoi4 = 10390 hoi4 = 12351 } # Junín -> land, land
+	link = { vic2 = 2349 hoi4 = 10390 hoi4 = 12351 } # Junï¿½n -> land, land
 	link = { vic2 = 2348 hoi4 = 12364 } # Buenos Aires -> land
 	link = { vic2 = 2351 hoi4 = 7621 hoi4 = 4573 hoi4 = 12379 } # Magdalena -> land, land, land
 	link = { vic2 = 2350 hoi4 = 1568 hoi4 = 1555 hoi4 = 10402 } # Azul -> land, land, land
@@ -1106,7 +1104,7 @@
 	link = { vic2 = 2354 hoi4 = 1639 } # Fortaleza Protectora Argentina -> land
 	link = { vic2 = 2352 hoi4 = 1624 hoi4 = 4643 } # Mar del Plata -> land, land
 	link = { vic2 = 2380 vic2 = 3539 hoi4 = 10975 } # Morteros, Mar Chiquita -> land
-	link = { vic2 = 2379 hoi4 = 12942 hoi4 = 11022 } # Córdoba de Argentina -> land, land
+	link = { vic2 = 2379 hoi4 = 12942 hoi4 = 11022 } # Cï¿½rdoba de Argentina -> land, land
 	link = { vic2 = 2386 hoi4 = 2158 } # Santa Rita -> land
 	link = { vic2 = 2385 hoi4 = 2136 hoi4 = 12928 } # La Rioja -> land, land
 	link = { vic2 = 2387 hoi4 = 10964 } # San Juan -> land
@@ -1116,25 +1114,25 @@
 	link = { vic2 = 2390 hoi4 = 8192 hoi4 = 2215 hoi4 = 11021 } # San Rafael -> land, land, land
 	link = { vic2 = 2384 hoi4 = 5219 hoi4 = 12970 } # Mercedes -> land, land
 	link = { vic2 = 2382 hoi4 = 5184 } # Laboulaye -> land
-	link = { vic2 = 2381 hoi4 = 10985 hoi4 = 8208 } # Río Cuarto -> land, land
-	link = { vic2 = 2393 hoi4 = 12998 hoi4 = 10935 hoi4 = 7550 hoi4 = 12494 } # Telén -> land, land, land, land
+	link = { vic2 = 2381 hoi4 = 10985 hoi4 = 8208 } # Rï¿½o Cuarto -> land, land
+	link = { vic2 = 2393 hoi4 = 12998 hoi4 = 10935 hoi4 = 7550 hoi4 = 12494 } # Telï¿½n -> land, land, land, land
 	link = { vic2 = 2355 hoi4 = 12321 } # Carmen -> land
 	link = { vic2 = 2392 vic2 = 3555 hoi4 = 12349 hoi4 = 10981 hoi4 = 12982 } # MANY-TO-MANY: Viedma, General Roca -> land, land, land
 	link = { vic2 = 2394 hoi4 = 8161 hoi4 = 11005 } # Bariloche -> land, land
-	link = { vic2 = 2395 hoi4 = 12306 hoi4 = 2149 } # Curacó -> land, land
-	link = { vic2 = 2391 hoi4 = 2199 } # Neuquén -> land
+	link = { vic2 = 2395 hoi4 = 12306 hoi4 = 2149 } # Curacï¿½ -> land, land
+	link = { vic2 = 2391 hoi4 = 2199 } # Neuquï¿½n -> land
 	link = { vic2 = 2396 hoi4 = 10953 hoi4 = 13296 hoi4 = 13307 hoi4 = 13305 } # Rawson -> land, land, land, land
 	link = { vic2 = 2397 vic2 = 3558 vic2 = 3559 hoi4 = 2169 hoi4 = 13306 hoi4 = 8176 } # MANY-TO-MANY: Sarmiento, Esquel, Coyhaique -> land, land, land
 	link = { vic2 = 2398 hoi4 = 12952 } # Puerto Deseado -> land
-	link = { vic2 = 2399 hoi4 = 5173 hoi4 = 12946 } # Río Gallegos -> land, land
-	link = { vic2 = 2400 hoi4 = 11009 hoi4 = 13299 hoi4 = 13300 } # Río Grande -> land, land, land
+	link = { vic2 = 2399 hoi4 = 5173 hoi4 = 12946 } # Rï¿½o Gallegos -> land, land
+	link = { vic2 = 2400 hoi4 = 11009 hoi4 = 13299 hoi4 = 13300 } # Rï¿½o Grande -> land, land, land
 	link = { vic2 = 2131 hoi4 = 12960 hoi4 = 13292 } # Falkland Islands -> land, land
 	link = { vic2 = 2133 hoi4 = 10995 } # South Georgia -> land
 	link = { vic2 = 2129 vic2 = 2132 vic2 = 2130 hoi4 = 13016 hoi4 = 13013 } # MANY-TO-MANY: Saint Helena, Tristan da Cunha, Ascension -> land, land
-	link = { vic2 = 251 hoi4 = 12512 hoi4 = 13066 hoi4 = 10245 } # Godthåb -> land, land, land
+	link = { vic2 = 251 hoi4 = 12512 hoi4 = 13066 hoi4 = 10245 } # Godthï¿½b -> land, land, land
 	link = { vic2 = 2636 hoi4 = 13058 } # South Greenland Ice Shelf -> land
 	link = { vic2 = 3246 vic2 = 252 hoi4 = 12674 hoi4 = 4861 hoi4 = 12689 hoi4 = 13271 hoi4 = 13268 hoi4 = 13266 hoi4 = 13267 } # MANY-TO-MANY: Saint Barths, Island -> land, land, land, land, land, land, land
-	link = { vic2 = 253 hoi4 = 13003 } # Færøerne -> land
+	link = { vic2 = 253 hoi4 = 13003 } # Fï¿½rï¿½erne -> land
 	link = { vic2 = 1724 hoi4 = 6196 } # Shetland -> land
 	link = { vic2 = 3477 hoi4 = 11064 } # Orkney Islands -> land
 	link = { vic2 = 3479 hoi4 = 6062 hoi4 = 13269 hoi4 = 11266 } # Hebrides -> land, land, land
@@ -1196,49 +1194,49 @@
 	link = { vic2 = 263 hoi4 = 11293 hoi4 = 3359 } # Dublin -> land, land
 	link = { vic2 = 265 hoi4 = 7377 hoi4 = 285 } # Wexford -> land, land
 	link = { vic2 = 517 hoi4 = 4135 } # Gibraltar -> land
-	link = { vic2 = 474 hoi4 = 758 hoi4 = 11710 hoi4 = 6955 hoi4 = 3761 hoi4 = 6764 hoi4 = 11692 hoi4 = 729 hoi4 = 11677 } # La Coruña -> land, land, land, land, land, land, land, land
+	link = { vic2 = 474 hoi4 = 758 hoi4 = 11710 hoi4 = 6955 hoi4 = 3761 hoi4 = 6764 hoi4 = 11692 hoi4 = 729 hoi4 = 11677 } # La Coruï¿½a -> land, land, land, land, land, land, land, land
 	link = { vic2 = 476 hoi4 = 6734 hoi4 = 9689 hoi4 = 9686 hoi4 = 11675 hoi4 = 11840 } # Vigo -> land, land, land, land, land
 	link = { vic2 = 475 hoi4 = 11707 hoi4 = 3729 hoi4 = 9719 hoi4 = 3744 hoi4 = 6749 hoi4 = 13218 } # Oviedo -> land, land, land, land, land, land
-	link = { vic2 = 477 hoi4 = 9699 hoi4 = 6746 hoi4 = 726 hoi4 = 3920 hoi4 = 3918 hoi4 = 3727 hoi4 = 3725 hoi4 = 11843 hoi4 = 920 hoi4 = 6907 hoi4 = 918 hoi4 = 13219 } # León -> land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 477 hoi4 = 9699 hoi4 = 6746 hoi4 = 726 hoi4 = 3920 hoi4 = 3918 hoi4 = 3727 hoi4 = 3725 hoi4 = 11843 hoi4 = 920 hoi4 = 6907 hoi4 = 918 hoi4 = 13219 } # Leï¿½n -> land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 480 hoi4 = 11825 hoi4 = 9872 hoi4 = 4024 hoi4 = 6936 hoi4 = 9700 hoi4 = 11684 hoi4 = 903 hoi4 = 9827 hoi4 = 9846 } # Valladolid -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 478 hoi4 = 9703 hoi4 = 11688 hoi4 = 13220 } # Santander -> land, land, land
 	link = { vic2 = 479 hoi4 = 885 hoi4 = 11809 hoi4 = 11854 hoi4 = 738 hoi4 = 11852 hoi4 = 9870 hoi4 = 11806 hoi4 = 13226 } # Burgos -> land, land, land, land, land, land, land, land
 	link = { vic2 = 492 hoi4 = 740 hoi4 = 3735 hoi4 = 6756 hoi4 = 13233 } # Bilbao -> land, land, land, land
-	link = { vic2 = 494 hoi4 = 3902 hoi4 = 884 hoi4 = 6903 } # Logroño -> land, land, land
+	link = { vic2 = 494 hoi4 = 3902 hoi4 = 884 hoi4 = 6903 } # Logroï¿½o -> land, land, land
 	link = { vic2 = 493 hoi4 = 9857 hoi4 = 3931 hoi4 = 3737 hoi4 = 932 hoi4 = 3933 } # Pamplona -> land, land, land, land, land
 	link = { vic2 = 481 hoi4 = 857 hoi4 = 3859 hoi4 = 11766 hoi4 = 3887 } # Soria -> land, land, land, land
 	link = { vic2 = 495 hoi4 = 3816 hoi4 = 813 hoi4 = 6878 hoi4 = 6901 hoi4 = 9842 hoi4 = 9813 hoi4 = 790 } # Zaragoza -> land, land, land, land, land, land, land
 	link = { vic2 = 496 hoi4 = 11821 hoi4 = 9840 hoi4 = 11838 hoi4 = 915 hoi4 = 899 hoi4 = 11819 hoi4 = 11793 } # Huesca -> land, land, land, land, land, land, land
 	link = { vic2 = 3401 hoi4 = 13225 hoi4 = 13223 hoi4 = 13222 } # Fraga -> land, land, land
-	link = { vic2 = 500 hoi4 = 3899 hoi4 = 897 hoi4 = 872 hoi4 = 6836 hoi4 = 9797 hoi4 = 6865 hoi4 = 3898 } # Lérida -> land, land, land, land, land, land, land
+	link = { vic2 = 500 hoi4 = 3899 hoi4 = 897 hoi4 = 872 hoi4 = 6836 hoi4 = 9797 hoi4 = 6865 hoi4 = 3898 } # Lï¿½rida -> land, land, land, land, land, land, land
 	link = { vic2 = 499 hoi4 = 11779 hoi4 = 9824 hoi4 = 6927 hoi4 = 854 } # Gerona -> land, land, land, land
 	link = { vic2 = 498 hoi4 = 9764 } # Barcelona -> land
 	link = { vic2 = 501 hoi4 = 6812 hoi4 = 6966 } # Tarragona -> land, land
 	link = { vic2 = 502 hoi4 = 9793 hoi4 = 9845 hoi4 = 7114 } # Islas Baleares -> land, land, land
 	link = { vic2 = 497 hoi4 = 7213 hoi4 = 798 hoi4 = 871 hoi4 = 9812 hoi4 = 948 hoi4 = 11737 hoi4 = 3909 hoi4 = 3954 } # Teruel -> land, land, land, land, land, land, land, land
-	link = { vic2 = 504 hoi4 = 6817 hoi4 = 9896 hoi4 = 3873 } # Castellón -> land, land, land
+	link = { vic2 = 504 hoi4 = 6817 hoi4 = 9896 hoi4 = 3873 } # Castellï¿½n -> land, land, land
 	link = { vic2 = 503 hoi4 = 6906 hoi4 = 6856 hoi4 = 3799 hoi4 = 6959 } # Valencia -> land, land, land, land
 	link = { vic2 = 505 hoi4 = 962 hoi4 = 4098 hoi4 = 9889 } # Alicante -> land, land, land
 	link = { vic2 = 506 hoi4 = 10109 } # Cartagena -> land
 	link = { vic2 = 507 hoi4 = 10024 hoi4 = 7111 hoi4 = 4195 hoi4 = 1093 } # Murcia -> land, land, land, land
-	link = { vic2 = 515 hoi4 = 11956 hoi4 = 12038 hoi4 = 4065 hoi4 = 7196 hoi4 = 747 } # Almería -> land, land, land, land, land
+	link = { vic2 = 515 hoi4 = 11956 hoi4 = 12038 hoi4 = 4065 hoi4 = 7196 hoi4 = 747 } # Almerï¿½a -> land, land, land, land, land
 	link = { vic2 = 513 hoi4 = 1176 hoi4 = 10063 hoi4 = 7068 hoi4 = 1090 hoi4 = 4095 hoi4 = 1192 } # Granada -> land, land, land, land, land, land
-	link = { vic2 = 514 hoi4 = 9979 hoi4 = 10009 } # Málaga -> land, land
-	link = { vic2 = 512 hoi4 = 1048 hoi4 = 7153 hoi4 = 10094 hoi4 = 13228 } # Cádiz -> land, land, land, land
+	link = { vic2 = 514 hoi4 = 9979 hoi4 = 10009 } # Mï¿½laga -> land, land
+	link = { vic2 = 512 hoi4 = 1048 hoi4 = 7153 hoi4 = 10094 hoi4 = 13228 } # Cï¿½diz -> land, land, land, land
 	link = { vic2 = 508 hoi4 = 832 hoi4 = 9903 hoi4 = 11884 hoi4 = 3835 hoi4 = 942 hoi4 = 11807 hoi4 = 11812 } # Albacete -> land, land, land, land, land, land, land
 	link = { vic2 = 490 hoi4 = 11742 hoi4 = 9852 hoi4 = 9757 hoi4 = 6879 hoi4 = 3945 hoi4 = 3891 hoi4 = 888 } # Cuenca -> land, land, land, land, land, land, land
-	link = { vic2 = 488 hoi4 = 9785 hoi4 = 6993 hoi4 = 6841 hoi4 = 11870 hoi4 = 9933 } # Sigüenza -> land, land, land, land, land
+	link = { vic2 = 488 hoi4 = 9785 hoi4 = 6993 hoi4 = 6841 hoi4 = 11870 hoi4 = 9933 } # Sigï¿½enza -> land, land, land, land, land
 	link = { vic2 = 487 hoi4 = 9767 hoi4 = 3794 hoi4 = 977 hoi4 = 3858 } # Madrid -> land, land, land, land
-	link = { vic2 = 483 hoi4 = 9800 hoi4 = 939 hoi4 = 3845 hoi4 = 3820 hoi4 = 13227 } # Ávila -> land, land, land, land, land
+	link = { vic2 = 483 hoi4 = 9800 hoi4 = 939 hoi4 = 3845 hoi4 = 3820 hoi4 = 13227 } # ï¿½vila -> land, land, land, land, land
 	link = { vic2 = 489 hoi4 = 3938 hoi4 = 858 hoi4 = 6914 hoi4 = 896 hoi4 = 11820 hoi4 = 3986 hoi4 = 13224 } # Toledo -> land, land, land, land, land, land, land
 	link = { vic2 = 491 hoi4 = 9778 hoi4 = 6800 hoi4 = 9881 hoi4 = 11863 hoi4 = 3953 hoi4 = 9828 hoi4 = 12081 hoi4 = 6896 hoi4 = 6832 hoi4 = 13229 } # Ciudad Real -> land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 516 hoi4 = 12083 hoi4 = 950 hoi4 = 10111 } # Jaén -> land, land, land
-	link = { vic2 = 510 hoi4 = 875 hoi4 = 3871 hoi4 = 3810 hoi4 = 879 hoi4 = 6744 hoi4 = 7198 } # Córdoba -> land, land, land, land, land, land
+	link = { vic2 = 516 hoi4 = 12083 hoi4 = 950 hoi4 = 10111 } # Jaï¿½n -> land, land, land
+	link = { vic2 = 510 hoi4 = 875 hoi4 = 3871 hoi4 = 3810 hoi4 = 879 hoi4 = 6744 hoi4 = 7198 } # Cï¿½rdoba -> land, land, land, land, land, land
 	link = { vic2 = 509 hoi4 = 7183 hoi4 = 4182 hoi4 = 1178 hoi4 = 9891 hoi4 = 7098 hoi4 = 13231 } # Sevilla -> land, land, land, land, land, land
 	link = { vic2 = 511 hoi4 = 4080 hoi4 = 9815 hoi4 = 11749 hoi4 = 3940 hoi4 = 12070 } # Huelva -> land, land, land, land, land
 	link = { vic2 = 484 vic2 = 3287 hoi4 = 11798 hoi4 = 6954 hoi4 = 11851 } # MANY-TO-MANY: Badajoz, Olivenza -> land, land, land
 	link = { vic2 = 485 hoi4 = 3930 hoi4 = 809 hoi4 = 931 hoi4 = 9925 hoi4 = 985 hoi4 = 6948 hoi4 = 11780 } # Almendralejo -> land, land, land, land, land, land, land
-	link = { vic2 = 486 hoi4 = 9839 hoi4 = 6866 hoi4 = 9877 hoi4 = 6902 hoi4 = 9917 hoi4 = 11756 hoi4 = 13230 } # Cáceres -> land, land, land, land, land, land, land
+	link = { vic2 = 486 hoi4 = 9839 hoi4 = 6866 hoi4 = 9877 hoi4 = 6902 hoi4 = 9917 hoi4 = 11756 hoi4 = 13230 } # Cï¿½ceres -> land, land, land, land, land, land, land
 	link = { vic2 = 482 hoi4 = 6867 hoi4 = 3874 hoi4 = 794 hoi4 = 9770 hoi4 = 874 hoi4 = 13221 hoi4 = 13232 } # Salamanca -> land, land, land, land, land, land, land
 	link = { vic2 = 2136 hoi4 = 13071 } # Canary Islands -> land
 	link = { vic2 = 2590 hoi4 = 9945 } # Ceuta -> land
@@ -1249,17 +1247,17 @@
 	link = { vic2 = 1774 hoi4 = 10875 hoi4 = 5012 } # Laayoune -> land, land
 	link = { vic2 = 2135 hoi4 = 3118 } # Madeira -> land
 	link = { vic2 = 1876 hoi4 = 13014 } # Cape Verde -> land
-	link = { vic2 = 2134 hoi4 = 1751 } # Açores -> land
+	link = { vic2 = 2134 hoi4 = 1751 } # Aï¿½ores -> land
 	link = { vic2 = 521 hoi4 = 11805 } # Lisboa -> land
 	link = { vic2 = 523 hoi4 = 11768 hoi4 = 924 hoi4 = 844 } # Abrantes -> land, land, land
 	link = { vic2 = 3473 hoi4 = 6924 } # Aveiro -> land
 	link = { vic2 = 522 hoi4 = 799 hoi4 = 3861 hoi4 = 3798 } # Coimbra -> land, land, land
-	link = { vic2 = 3400 hoi4 = 3892 hoi4 = 877 } # Bragança -> land, land
+	link = { vic2 = 3400 hoi4 = 3892 hoi4 = 877 } # Braganï¿½a -> land, land
 	link = { vic2 = 518 hoi4 = 9817 hoi4 = 11673 } # Porto -> land, land
 	link = { vic2 = 519 hoi4 = 6941 hoi4 = 724 hoi4 = 6921 } # Vila Real -> land, land, land
-	link = { vic2 = 520 hoi4 = 6818 hoi4 = 6996 hoi4 = 11885 hoi4 = 3969 hoi4 = 938 hoi4 = 845 hoi4 = 889 hoi4 = 9787 } # Covilhã -> land, land, land, land, land, land, land, land
-	link = { vic2 = 525 hoi4 = 6986 hoi4 = 9869 hoi4 = 3846 hoi4 = 3886 hoi4 = 3926 } # Évora -> land, land, land, land, land
-	link = { vic2 = 524 hoi4 = 980 hoi4 = 970 } # Setúbal -> land, land
+	link = { vic2 = 520 hoi4 = 6818 hoi4 = 6996 hoi4 = 11885 hoi4 = 3969 hoi4 = 938 hoi4 = 845 hoi4 = 889 hoi4 = 9787 } # Covilhï¿½ -> land, land, land, land, land, land, land, land
+	link = { vic2 = 525 hoi4 = 6986 hoi4 = 9869 hoi4 = 3846 hoi4 = 3886 hoi4 = 3926 } # ï¿½vora -> land, land, land, land, land
+	link = { vic2 = 524 hoi4 = 980 hoi4 = 970 } # Setï¿½bal -> land, land
 	link = { vic2 = 526 hoi4 = 6933 hoi4 = 9765 hoi4 = 3866 hoi4 = 6884 hoi4 = 9819 } # Beja -> land, land, land, land, land
 	link = { vic2 = 527 hoi4 = 3790 hoi4 = 6880 } # Faro -> land, land
 	link = { vic2 = 765 hoi4 = 11773 hoi4 = 11874 hoi4 = 902 } # Cagliari -> land, land, land
@@ -1276,7 +1274,7 @@
 	link = { vic2 = 755 hoi4 = 955 hoi4 = 851 } # Salerno -> land, land
 	link = { vic2 = 3398 vic2 = 754 hoi4 = 819 hoi4 = 9826 } # MANY-TO-MANY: Benevento, Napoli -> land, land
 	link = { vic2 = 2567 vic2 = 3397 hoi4 = 923 } # Gaeta, Pontecorvo -> land
-	link = { vic2 = 749 hoi4 = 9904 hoi4 = 11846 hoi4 = 11751 } # Roma -> land, land, land
+	link = { vic2 = 749 hoi4 = 9904 hoi4 = 11846 hoi4 = 11751 hoi4 = 13413 } # Roma -> land, land, land
 	link = { vic2 = 750 hoi4 = 6862 } # Viterbo -> land
 	link = { vic2 = 753 hoi4 = 963 hoi4 = 11882 hoi4 = 3910 hoi4 = 3966 hoi4 = 3923 } # L'Aquila -> land, land, land, land, land
 	link = { vic2 = 751 hoi4 = 3885 hoi4 = 6926 hoi4 = 9794 } # Perugia -> land, land, land
@@ -1301,10 +1299,10 @@
 	link = { vic2 = 3272 hoi4 = 9587 } # Brig -> land
 	link = { vic2 = 722 hoi4 = 11570 hoi4 = 3782 hoi4 = 776 hoi4 = 6635 } # Novara -> land, land, land, land
 	link = { vic2 = 609 hoi4 = 3612 } # Sion -> land
-	link = { vic2 = 721 vic2 = 3435 hoi4 = 611 hoi4 = 13326 hoi4 = 10960 hoi4 = 13325 hoi4 = 13324 } # MANY-TO-MANY: Aosta, Purús -> land, land, land, land, land
+	link = { vic2 = 721 vic2 = 3435 hoi4 = 611 hoi4 = 13326 hoi4 = 10960 hoi4 = 13325 hoi4 = 13324 } # MANY-TO-MANY: Aosta, Purï¿½s -> land, land, land, land, land
 	link = { vic2 = 726 hoi4 = 3780 hoi4 = 11726 hoi4 = 607 } # Mailand -> land, land, land
-	link = { vic2 = 727 hoi4 = 6661 hoi4 = 9584 hoi4 = 969 hoi4 = 11568 hoi4 = 11587 } # Wälsch-Bergen -> land, land, land, land, land
-	link = { vic2 = 728 hoi4 = 773 hoi4 = 3776 hoi4 = 11734 } # Wälsch-Brixen -> land, land, land
+	link = { vic2 = 727 hoi4 = 6661 hoi4 = 9584 hoi4 = 969 hoi4 = 11568 hoi4 = 11587 } # Wï¿½lsch-Bergen -> land, land, land, land, land
+	link = { vic2 = 728 hoi4 = 773 hoi4 = 3776 hoi4 = 11734 } # Wï¿½lsch-Brixen -> land, land, land
 	link = { vic2 = 730 hoi4 = 603 } # Dietrichsbern -> land
 	link = { vic2 = 731 hoi4 = 9582 } # Esten -> land
 	link = { vic2 = 729 hoi4 = 11584 } # Venedig -> land
@@ -1330,7 +1328,7 @@
 	link = { vic2 = 461 hoi4 = 9898 hoi4 = 6960 } # Montpellier -> land, land
 	link = { vic2 = 467 hoi4 = 11834 hoi4 = 11849 } # Marseilles -> land, land
 	link = { vic2 = 470 hoi4 = 911 hoi4 = 3928 hoi4 = 956 } # Toulon -> land, land, land
-	link = { vic2 = 471 hoi4 = 3959 } # Fréjus -> land
+	link = { vic2 = 471 hoi4 = 3959 } # Frï¿½jus -> land
 	link = { vic2 = 472 vic2 = 3251 hoi4 = 9909 } # Nizza, Monaco -> land
 	link = { vic2 = 469 vic2 = 3434 hoi4 = 3961 } # Digne, Bardonecchia -> land
 	link = { vic2 = 454 hoi4 = 3768 hoi4 = 3764 hoi4 = 6975 hoi4 = 764 hoi4 = 780 hoi4 = 762 hoi4 = 9736 hoi4 = 3762 hoi4 = 3589 } # Grenoble -> land, land, land, land, land, land, land, land, land
@@ -1338,19 +1336,19 @@
 	link = { vic2 = 453 hoi4 = 11716 } # Privas -> land
 	link = { vic2 = 462 hoi4 = 6962 hoi4 = 3751 hoi4 = 9723 hoi4 = 760 hoi4 = 11709 hoi4 = 752 } # Rodez -> land, land, land, land, land, land
 	link = { vic2 = 450 hoi4 = 755 hoi4 = 11718 } # Cahors -> land, land
-	link = { vic2 = 449 hoi4 = 3754 hoi4 = 6773 hoi4 = 6770 } # Nîmes -> land, land, land
-	link = { vic2 = 447 hoi4 = 9734 hoi4 = 9751 hoi4 = 3771 hoi4 = 11720 } # Périgueux -> land, land, land, land
-	link = { vic2 = 444 hoi4 = 6792 hoi4 = 595 hoi4 = 3598 } # Angoulême -> land, land, land
+	link = { vic2 = 449 hoi4 = 3754 hoi4 = 6773 hoi4 = 6770 } # Nï¿½mes -> land, land, land
+	link = { vic2 = 447 hoi4 = 9734 hoi4 = 9751 hoi4 = 3771 hoi4 = 11720 } # Pï¿½rigueux -> land, land, land, land
+	link = { vic2 = 444 hoi4 = 6792 hoi4 = 595 hoi4 = 3598 } # Angoulï¿½me -> land, land, land
 	link = { vic2 = 442 hoi4 = 6657 hoi4 = 9597 hoi4 = 11582 hoi4 = 11565 } # La Rochelle -> land, land, land, land
 	link = { vic2 = 445 hoi4 = 620 hoi4 = 6618 hoi4 = 625 } # Limoges -> land, land, land
 	link = { vic2 = 448 hoi4 = 590 hoi4 = 6789 hoi4 = 769 hoi4 = 9732 hoi4 = 9748 hoi4 = 9593 } # Clermont-Ferrand -> land, land, land, land, land, land
-	link = { vic2 = 452 hoi4 = 3594 hoi4 = 3770 hoi4 = 6786 hoi4 = 11593 } # St-Étienne -> land, land, land, land
+	link = { vic2 = 452 hoi4 = 3594 hoi4 = 3770 hoi4 = 6786 hoi4 = 11593 } # St-ï¿½tienne -> land, land, land, land
 	link = { vic2 = 451 vic2 = 3681 hoi4 = 6613 hoi4 = 9590 hoi4 = 6639 } # MANY-TO-MANY: Lyon, Annecy -> land, land, land
 	link = { vic2 = 466 hoi4 = 6784 } # Sciamberi -> land
 	link = { vic2 = 465 hoi4 = 778 hoi4 = 9603 hoi4 = 11573 hoi4 = 6609 hoi4 = 9745 } # Tignes -> land, land, land, land, land
-	link = { vic2 = 432 vic2 = 433 hoi4 = 9642 hoi4 = 3666 hoi4 = 6698 hoi4 = 698 } # MANY-TO-MANY: Besançon, Nevers -> land, land, land, land
+	link = { vic2 = 432 vic2 = 433 hoi4 = 9642 hoi4 = 3666 hoi4 = 6698 hoi4 = 698 } # MANY-TO-MANY: Besanï¿½on, Nevers -> land, land, land, land
 	link = { vic2 = 410 hoi4 = 6529 hoi4 = 678 } # Colmar -> land, land
-	link = { vic2 = 414 hoi4 = 521 hoi4 = 11642 hoi4 = 11516 } # Épinal -> land, land, land
+	link = { vic2 = 414 hoi4 = 521 hoi4 = 11642 hoi4 = 11516 } # ï¿½pinal -> land, land, land
 	link = { vic2 = 409 hoi4 = 9503 hoi4 = 1346 hoi4 = 549 } # Strasbourg -> land, land, land
 	link = { vic2 = 431 vic2 = 3312 hoi4 = 11794 hoi4 = 3650 hoi4 = 641 hoi4 = 6668 hoi4 = 3646 } # MANY-TO-MANY: Chalon, Lons -> land, land, land, land, land
 	link = { vic2 = 428 hoi4 = 3652 hoi4 = 648 hoi4 = 11628 hoi4 = 9625 hoi4 = 817 } # Dijon -> land, land, land, land, land
@@ -1362,7 +1360,7 @@
 	link = { vic2 = 441 hoi4 = 3671 hoi4 = 9492 hoi4 = 9478 hoi4 = 11596 hoi4 = 669 } # Tours -> land, land, land, land, land
 	link = { vic2 = 440 hoi4 = 6533 hoi4 = 11631 } # Blois -> land, land
 	link = { vic2 = 439 hoi4 = 3655 hoi4 = 11611 } # Bourges -> land, land
-	link = { vic2 = 438 hoi4 = 512 hoi4 = 3493 hoi4 = 6688 hoi4 = 6518 hoi4 = 9644 } # Orléans -> land, land, land, land, land
+	link = { vic2 = 438 hoi4 = 512 hoi4 = 3493 hoi4 = 6688 hoi4 = 6518 hoi4 = 9644 } # Orlï¿½ans -> land, land, land, land, land
 	link = { vic2 = 429 hoi4 = 3681 hoi4 = 3669 } # Auxerre -> land, land
 	link = { vic2 = 407 vic2 = 2622 hoi4 = 6531 hoi4 = 9658 hoi4 = 680 hoi4 = 3533 hoi4 = 9505 } # MANY-TO-MANY: Chaumont, Bar-le-Duc -> land, land, land, land, land
 	link = { vic2 = 411 hoi4 = 11488 hoi4 = 6545 hoi4 = 5291 } # Nancy -> land, land, land
@@ -1381,8 +1379,8 @@
 	link = { vic2 = 421 hoi4 = 9525 hoi4 = 6548 } # St Brieuc -> land, land
 	link = { vic2 = 424 hoi4 = 9495 hoi4 = 11508 } # Rennes -> land, land
 	link = { vic2 = 418 vic2 = 3408 hoi4 = 6449 hoi4 = 9550 hoi4 = 3579 hoi4 = 11535 hoi4 = 6599 } # MANY-TO-MANY: Caen, Cherbourg -> land, land, land, land, land
-	link = { vic2 = 417 hoi4 = 11521 hoi4 = 539 hoi4 = 553 } # Alençon -> land, land, land
-	link = { vic2 = 416 hoi4 = 3549 hoi4 = 9578 } # Évreux -> land, land
+	link = { vic2 = 417 hoi4 = 11521 hoi4 = 539 hoi4 = 553 } # Alenï¿½on -> land, land, land
+	link = { vic2 = 416 hoi4 = 3549 hoi4 = 9578 } # ï¿½vreux -> land, land
 	link = { vic2 = 415 hoi4 = 11563 hoi4 = 9434 hoi4 = 6569 } # Le Havre -> land, land, land
 	link = { vic2 = 402 hoi4 = 485 hoi4 = 11420 hoi4 = 454 } # Amiens -> land, land, land
 	link = { vic2 = 2570 hoi4 = 6585 } # Beauvais -> land
@@ -1392,11 +1390,11 @@
 	link = { vic2 = 401 hoi4 = 3476 hoi4 = 6504 } # Arras -> land, land
 	link = { vic2 = 400 vic2 = 3314 hoi4 = 575 hoi4 = 11548 hoi4 = 9500 } # MANY-TO-MANY: Dunkerque, Boulogne -> land, land, land
 	link = { vic2 = 399 hoi4 = 11483 hoi4 = 3536 } # Lille -> land, land
-	link = { vic2 = 3317 vic2 = 3250 vic2 = 607 vic2 = 608 hoi4 = 6666 hoi4 = 9622 hoi4 = 11590 } # MANY-TO-MANY: Fort Walbach, Fribourg, Geneva, Neuchâtel -> land, land, land
+	link = { vic2 = 3317 vic2 = 3250 vic2 = 607 vic2 = 608 hoi4 = 6666 hoi4 = 9622 hoi4 = 11590 } # MANY-TO-MANY: Fort Walbach, Fribourg, Geneva, Neuchï¿½tel -> land, land, land
 	link = { vic2 = 2568 hoi4 = 3641 hoi4 = 9600 } # Lugano -> land, land
-	link = { vic2 = 611 vic2 = 2669 hoi4 = 3660 hoi4 = 658 hoi4 = 3662 } # MANY-TO-MANY: Chur, Sünders -> land, land, land
-	link = { vic2 = 603 hoi4 = 663 hoi4 = 11623 hoi4 = 661 } # Zürich -> land, land, land
-	link = { vic2 = 397 hoi4 = 6583 } # Luxembourg -> land
+	link = { vic2 = 611 vic2 = 2669 hoi4 = 3660 hoi4 = 658 hoi4 = 3662 } # MANY-TO-MANY: Chur, Sï¿½nders -> land, land, land
+	link = { vic2 = 603 hoi4 = 663 hoi4 = 11623 hoi4 = 661 } # Zï¿½rich -> land, land, land
+	link = { vic2 = 397 hoi4 = 6583 hoi4 = 13375 } # Luxembourg -> land
 	link = { vic2 = 398 vic2 = 3377 hoi4 = 9418 hoi4 = 11407 } # MANY-TO-MANY: Arlon, Bunj -> land, land
 	link = { vic2 = 392 hoi4 = 3516 hoi4 = 13081 hoi4 = 9444 } # Namur -> land, land, land
 	link = { vic2 = 394 hoi4 = 9536 } # Charleroi -> land
@@ -1405,7 +1403,7 @@
 	link = { vic2 = 389 hoi4 = 6560 } # Gent -> land
 	link = { vic2 = 387 vic2 = 3343 hoi4 = 516 hoi4 = 13068 } # MANY-TO-MANY: Bruxelles, Leuven -> land, land
 	link = { vic2 = 390 hoi4 = 6598 hoi4 = 11419 } # Antwerpen -> land, land
-	link = { vic2 = 395 hoi4 = 11519 hoi4 = 6537 } # Liège -> land, land
+	link = { vic2 = 395 hoi4 = 11519 hoi4 = 6537 } # Liï¿½ge -> land, land
 	link = { vic2 = 396 hoi4 = 3488 } # Eupen-Malmedy -> land
 	link = { vic2 = 381 hoi4 = 11562 hoi4 = 6500 } # Limburg -> land, land
 	link = { vic2 = 391 vic2 = 3383 vic2 = 3344 hoi4 = 9574 } # Hasselt, Turnhout, Terneuzen -> land
@@ -1422,11 +1420,11 @@
 	link = { vic2 = 383 hoi4 = 11318 } # Groningen -> land
 	link = { vic2 = 1743 hoi4 = 9281 } # Nordhorn -> land
 	link = { vic2 = 369 hoi4 = 6389 hoi4 = 3231 hoi4 = 3368 hoi4 = 6257 } # Kiel -> land, land, land, land
-	link = { vic2 = 530 hoi4 = 11331 } # Lübeck -> land
+	link = { vic2 = 530 hoi4 = 11331 } # Lï¿½beck -> land
 	link = { vic2 = 529 hoi4 = 9320 } # Lauenburg -> land
 	link = { vic2 = 528 vic2 = 2640 hoi4 = 9347 } # Hamburg, Gwadar -> land
 	link = { vic2 = 544 hoi4 = 11305 hoi4 = 9294 hoi4 = 11276 hoi4 = 268 hoi4 = 321 hoi4 = 293 } # Schwerin -> land, land, land, land, land, land
-	link = { vic2 = 3561 hoi4 = 13257 } # Rügen -> land
+	link = { vic2 = 3561 hoi4 = 13257 } # Rï¿½gen -> land
 	link = { vic2 = 548 hoi4 = 9388 } # Stralsund -> land
 	link = { vic2 = 547 hoi4 = 3340 hoi4 = 349 } # Greifswald -> land, land
 	link = { vic2 = 545 hoi4 = 3258 } # Neustrelitz -> land
@@ -1436,7 +1434,7 @@
 	link = { vic2 = 549 hoi4 = 6521 hoi4 = 3499 hoi4 = 9428 } # Berlin -> land, land, land
 	link = { vic2 = 556 hoi4 = 11545 hoi4 = 6441 } # Halle -> land, land
 	link = { vic2 = 559 hoi4 = 3535 hoi4 = 11481 } # Leipzig -> land, land
-	link = { vic2 = 687 vic2 = 3417 hoi4 = 9535 hoi4 = 3514 } # MANY-TO-MANY: Görlitz, Drossen -> land, land
+	link = { vic2 = 687 vic2 = 3417 hoi4 = 9535 hoi4 = 3514 } # MANY-TO-MANY: Gï¿½rlitz, Drossen -> land, land
 	link = { vic2 = 558 vic2 = 3416 hoi4 = 514 hoi4 = 573 hoi4 = 6559 } # MANY-TO-MANY: Dresden, Bautzen -> land, land, land
 	link = { vic2 = 560 vic2 = 3255 hoi4 = 9441 hoi4 = 9471 } # MANY-TO-MANY: Chemnitz, Gera -> land, land
 	link = { vic2 = 531 hoi4 = 6349 hoi4 = 374 hoi4 = 3271 } # Stade -> land, land, land
@@ -1446,13 +1444,13 @@
 	link = { vic2 = 542 hoi4 = 11264 hoi4 = 11233 } # Lingen -> land, land
 	link = { vic2 = 541 hoi4 = 247 } # Cloppenburg -> land
 	link = { vic2 = 535 hoi4 = 3234 hoi4 = 3395 } # Nienburg -> land, land
-	link = { vic2 = 532 hoi4 = 6263 hoi4 = 6298 hoi4 = 9264 hoi4 = 6218 hoi4 = 6325 } # Lüneburg -> land, land, land, land, land
+	link = { vic2 = 532 hoi4 = 6263 hoi4 = 6298 hoi4 = 9264 hoi4 = 6218 hoi4 = 6325 } # Lï¿½neburg -> land, land, land, land, land
 	link = { vic2 = 557 hoi4 = 9238 hoi4 = 11359 hoi4 = 9456 hoi4 = 9375 } # Stendal -> land, land, land, land
-	link = { vic2 = 534 vic2 = 3254 hoi4 = 6377 hoi4 = 11493 hoi4 = 526 hoi4 = 405 } # MANY-TO-MANY: Hannover, Bückeburg -> land, land, land, land
+	link = { vic2 = 534 vic2 = 3254 hoi4 = 6377 hoi4 = 11493 hoi4 = 526 hoi4 = 405 } # MANY-TO-MANY: Hannover, Bï¿½ckeburg -> land, land, land, land
 	link = { vic2 = 553 hoi4 = 3522 hoi4 = 6487 hoi4 = 11468 } # Magdeburg -> land, land, land
 	link = { vic2 = 555 hoi4 = 9560 hoi4 = 6582 } # Dessau -> land, land
 	link = { vic2 = 536 hoi4 = 6513 hoi4 = 11402 } # Braunschweig -> land, land
-	link = { vic2 = 537 hoi4 = 3561 hoi4 = 9524 hoi4 = 425 } # Göttingen -> land, land, land
+	link = { vic2 = 537 hoi4 = 3561 hoi4 = 9524 hoi4 = 425 } # Gï¿½ttingen -> land, land, land
 	link = { vic2 = 554 vic2 = 3256 hoi4 = 6524 hoi4 = 3500 hoi4 = 538 hoi4 = 6501 } # MANY-TO-MANY: Erfurt, Sondershausen -> land, land, land, land
 	link = { vic2 = 3425 vic2 = 561 hoi4 = 9497 hoi4 = 482 } # MANY-TO-MANY: Altenburg, Weimar -> land, land
 	link = { vic2 = 562 hoi4 = 13116 } # Gotha -> land
@@ -1460,50 +1458,50 @@
 	link = { vic2 = 3682 hoi4 = 3474 } # Rudolstadt -> land
 	link = { vic2 = 598 hoi4 = 9416 hoi4 = 11404 hoi4 = 586 } # Bayreuth -> land, land, land
 	link = { vic2 = 602 hoi4 = 571 hoi4 = 3571 hoi4 = 3299 hoi4 = 3541 } # Regensburg -> land, land, land, land
-	link = { vic2 = 597 hoi4 = 11417 hoi4 = 9572 hoi4 = 9557 } # Würzburg -> land, land, land
-	link = { vic2 = 538 hoi4 = 11388 } # Osnabrück -> land
+	link = { vic2 = 597 hoi4 = 11417 hoi4 = 9572 hoi4 = 9557 } # Wï¿½rzburg -> land, land, land
+	link = { vic2 = 538 hoi4 = 11388 } # Osnabrï¿½ck -> land
 	link = { vic2 = 585 hoi4 = 3355 } # Detmold -> land
 	link = { vic2 = 582 hoi4 = 9509 hoi4 = 11431 hoi4 = 564 } # Bielefeld -> land, land, land
-	link = { vic2 = 581 hoi4 = 11346 hoi4 = 6622 hoi4 = 3512 hoi4 = 6535 } # Münster -> land, land, land, land
+	link = { vic2 = 581 hoi4 = 11346 hoi4 = 6622 hoi4 = 3512 hoi4 = 6535 } # Mï¿½nster -> land, land, land, land
 	link = { vic2 = 580 hoi4 = 495 } # Dortmund -> land
 	link = { vic2 = 566 hoi4 = 6549 hoi4 = 11445 } # Kassel -> land, land
 	link = { vic2 = 584 vic2 = 3257 vic2 = 3267 hoi4 = 9443 hoi4 = 11533 hoi4 = 3524 } # MANY-TO-MANY: Korbach, Waldeck, Paderborn -> land, land, land
 	link = { vic2 = 583 hoi4 = 3398 hoi4 = 9547 } # Siegen -> land, land
-	link = { vic2 = 578 vic2 = 3265 hoi4 = 6469 } # Düsseldorf, Essen -> land
+	link = { vic2 = 578 vic2 = 3265 hoi4 = 6469 } # Dï¿½sseldorf, Essen -> land
 	link = { vic2 = 577 hoi4 = 3444 hoi4 = 9522 } # Kleve -> land, land
 	link = { vic2 = 576 hoi4 = 3547 } # Aachen -> land
-	link = { vic2 = 575 hoi4 = 587 } # Köln -> land
+	link = { vic2 = 575 hoi4 = 587 } # Kï¿½ln -> land
 	link = { vic2 = 2561 hoi4 = 6570 hoi4 = 9482 } # Siegburg -> land, land
 	link = { vic2 = 572 vic2 = 3379 hoi4 = 11435 hoi4 = 11470 hoi4 = 9575 } # MANY-TO-MANY: Trier, Bitburg -> land, land, land
 	link = { vic2 = 574 hoi4 = 11494 hoi4 = 3423 } # Koblenz -> land, land
-	link = { vic2 = 579 hoi4 = 529 hoi4 = 13297 } # Chiloé -> land, land
+	link = { vic2 = 579 hoi4 = 529 hoi4 = 13297 } # Chiloï¿½ -> land, land
 	link = { vic2 = 565 hoi4 = 6444 hoi4 = 9486 } # Wiesbaden -> land, land
-	link = { vic2 = 567 vic2 = 3270 hoi4 = 3397 } # Gießen, Wetzlar -> land
+	link = { vic2 = 567 vic2 = 3270 hoi4 = 3397 } # Gieï¿½en, Wetzlar -> land
 	link = { vic2 = 568 vic2 = 596 hoi4 = 6594 } # Fulda, Aschaffenburg -> land
 	link = { vic2 = 564 hoi4 = 6488 hoi4 = 589 } # Frankfurt -> land, land
 	link = { vic2 = 2560 hoi4 = 3574 } # Darmstadt -> land
 	link = { vic2 = 570 hoi4 = 11560 } # Mainz -> land
 	link = { vic2 = 571 hoi4 = 563 hoi4 = 11547 hoi4 = 3558 } # Kaiserslautern -> land, land, land
-	link = { vic2 = 573 hoi4 = 11531 } # Saarbrücken -> land
+	link = { vic2 = 573 hoi4 = 11531 } # Saarbrï¿½cken -> land
 	link = { vic2 = 569 vic2 = 3481 hoi4 = 6568 hoi4 = 6581 } # MANY-TO-MANY: Mannheim, Heidelberg -> land, land
 	link = { vic2 = 586 hoi4 = 6542 hoi4 = 3530 } # Karlsruhe -> land, land
 	link = { vic2 = 587 hoi4 = 11640 hoi4 = 6712 hoi4 = 3692 } # Freiburg -> land, land, land
 	link = { vic2 = 588 hoi4 = 694 hoi4 = 6934 hoi4 = 3679 } # Konstanz -> land, land, land
-	link = { vic2 = 591 hoi4 = 11486 } # Tübingen -> land
+	link = { vic2 = 591 hoi4 = 11486 } # Tï¿½bingen -> land
 	link = { vic2 = 594 hoi4 = 519 } # Sigmaringen -> land
 	link = { vic2 = 590 hoi4 = 6555 hoi4 = 9545 } # Heilbronn -> land, land
 	link = { vic2 = 589 hoi4 = 9517 hoi4 = 11499 } # Stuttgart -> land, land
 	link = { vic2 = 593 hoi4 = 3690 hoi4 = 9655 } # Ulm -> land, land
 	link = { vic2 = 592 hoi4 = 9666 hoi4 = 708 hoi4 = 6693 hoi4 = 11638 } # Augsburg -> land, land, land, land
-	link = { vic2 = 595 hoi4 = 11544 hoi4 = 11529 hoi4 = 6540 hoi4 = 561 } # Nürnberg -> land, land, land, land
+	link = { vic2 = 595 hoi4 = 11544 hoi4 = 11529 hoi4 = 6540 hoi4 = 561 } # Nï¿½rnberg -> land, land, land, land
 	link = { vic2 = 601 hoi4 = 3705 } # Ingolstadt -> land
-	link = { vic2 = 599 hoi4 = 692 hoi4 = 11653 hoi4 = 11620 hoi4 = 9652 hoi4 = 707 hoi4 = 6725 hoi4 = 3688 } # München -> land, land, land, land, land, land, land
+	link = { vic2 = 599 hoi4 = 692 hoi4 = 11653 hoi4 = 11620 hoi4 = 9652 hoi4 = 707 hoi4 = 6725 hoi4 = 3688 } # Mï¿½nchen -> land, land, land, land, land, land, land
 	link = { vic2 = 600 hoi4 = 9681 hoi4 = 9515 } # Landshut -> land, land
 	link = { vic2 = 546 hoi4 = 6282 hoi4 = 6334 hoi4 = 6390 hoi4 = 537 hoi4 = 6309 } # Stettin -> land, land, land, land, land
 	link = { vic2 = 679 hoi4 = 9334 hoi4 = 9361 hoi4 = 9277 hoi4 = 9306 } # Kolberg -> land, land, land, land
-	link = { vic2 = 680 vic2 = 3469 hoi4 = 11372 hoi4 = 11343 hoi4 = 11316 hoi4 = 11288 } # MANY-TO-MANY: Köslin, Flatow -> land, land, land, land
-	link = { vic2 = 692 vic2 = 3281 hoi4 = 11260 hoi4 = 9252 hoi4 = 388 hoi4 = 11232 } # MANY-TO-MANY: Deutsch Krone, Île Sainte-Marie -> land, land, land, land
-	link = { vic2 = 681 vic2 = 3337 hoi4 = 3473 hoi4 = 3572 hoi4 = 444 hoi4 = 3438 hoi4 = 11478 hoi4 = 6236 hoi4 = 9387 hoi4 = 6595 } # MANY-TO-MANY: Küstrin, Bunzlau -> land, land, land, land, land, land, land, land
+	link = { vic2 = 680 vic2 = 3469 hoi4 = 11372 hoi4 = 11343 hoi4 = 11316 hoi4 = 11288 } # MANY-TO-MANY: Kï¿½slin, Flatow -> land, land, land, land
+	link = { vic2 = 692 vic2 = 3281 hoi4 = 11260 hoi4 = 9252 hoi4 = 388 hoi4 = 11232 } # MANY-TO-MANY: Deutsch Krone, ï¿½le Sainte-Marie -> land, land, land, land
+	link = { vic2 = 681 vic2 = 3337 hoi4 = 3473 hoi4 = 3572 hoi4 = 444 hoi4 = 3438 hoi4 = 11478 hoi4 = 6236 hoi4 = 9387 hoi4 = 6595 } # MANY-TO-MANY: Kï¿½strin, Bunzlau -> land, land, land, land, land, land, land, land
 	link = { vic2 = 682 hoi4 = 552 hoi4 = 6512 hoi4 = 9570 } # Breslau -> land, land, land
 	link = { vic2 = 628 hoi4 = 3418 hoi4 = 11432 hoi4 = 469 hoi4 = 11401 hoi4 = 11414 } # Aussig -> land, land, land, land, land
 	link = { vic2 = 627 hoi4 = 6470 hoi4 = 3585 } # Karlsbad -> land, land
@@ -1511,11 +1509,11 @@
 	link = { vic2 = 3333 hoi4 = 7857 hoi4 = 6592 hoi4 = 9541 } # Freiberg -> land, land, land
 	link = { vic2 = 629 hoi4 = 11497 hoi4 = 9555 hoi4 = 424 } # Pilsen -> land, land, land
 	link = { vic2 = 3334 hoi4 = 9429 hoi4 = 9569 hoi4 = 9421 hoi4 = 11556 hoi4 = 583 hoi4 = 494 hoi4 = 445 } # Kuttenberg -> land, land, land, land, land, land, land
-	link = { vic2 = 626 hoi4 = 9414 hoi4 = 3462 } # Königgrätz -> land, land
+	link = { vic2 = 626 hoi4 = 9414 hoi4 = 3462 } # Kï¿½niggrï¿½tz -> land, land
 	link = { vic2 = 625 vic2 = 3483 hoi4 = 6440 hoi4 = 11542 hoi4 = 6418 } # MANY-TO-MANY: Kladen, Prag -> land, land, land
 	link = { vic2 = 3335 hoi4 = 11511 hoi4 = 6576 hoi4 = 6562 hoi4 = 6590 hoi4 = 3583 hoi4 = 3414 hoi4 = 421 } # Zlin -> land, land, land, land, land, land, land
 	link = { vic2 = 3426 hoi4 = 557 } # Znaim -> land
-	link = { vic2 = 631 vic2 = 632 vic2 = 688 hoi4 = 569 hoi4 = 3553 hoi4 = 3569 } # MANY-TO-MANY: Brünn, Olmütz, Troppau -> land, land, land
+	link = { vic2 = 631 vic2 = 632 vic2 = 688 hoi4 = 569 hoi4 = 3553 hoi4 = 3569 } # MANY-TO-MANY: Brï¿½nn, Olmï¿½tz, Troppau -> land, land, land
 	link = { vic2 = 683 vic2 = 3418 hoi4 = 6485 hoi4 = 3545 hoi4 = 6534 hoi4 = 11517 hoi4 = 3485 } # MANY-TO-MANY: Waldenburg, Reichenau -> land, land, land, land, land
 	link = { vic2 = 684 vic2 = 3277 hoi4 = 9511 hoi4 = 9457 hoi4 = 11467 hoi4 = 479 hoi4 = 506 } # MANY-TO-MANY: Oppeln, Hultschin -> land, land, land, land, land
 	link = { vic2 = 701 hoi4 = 11558 hoi4 = 9532 hoi4 = 17 } # Gnesen -> land, land, land
@@ -1526,7 +1524,7 @@
 	link = { vic2 = 3328 vic2 = 3326 hoi4 = 9346 hoi4 = 11245 hoi4 = 3351 hoi4 = 3380 hoi4 = 6402 hoi4 = 13278 } # MANY-TO-MANY: Elbing, Acre -> land, land, land, land, land, land
 	link = { vic2 = 3329 hoi4 = 9327 hoi4 = 266 hoi4 = 9398 } # Osterode -> land, land, land
 	link = { vic2 = 3327 hoi4 = 11386 hoi4 = 9372 hoi4 = 6375 } # Allenstein -> land, land, land
-	link = { vic2 = 695 hoi4 = 6332 hoi4 = 11265 hoi4 = 395 hoi4 = 348 } # Königsberg -> land, land, land, land
+	link = { vic2 = 695 hoi4 = 6332 hoi4 = 11265 hoi4 = 395 hoi4 = 348 } # Kï¿½nigsberg -> land, land, land, land
 	link = { vic2 = 697 hoi4 = 3384 hoi4 = 281 } # Gumbinnen -> land, land
 	link = { vic2 = 614 vic2 = 3253 hoi4 = 6680 } # Bregenz, Liechtenstein -> land
 	link = { vic2 = 612 hoi4 = 673 hoi4 = 9633 hoi4 = 9636 hoi4 = 6678 hoi4 = 11618 hoi4 = 11634 } # Innsbruck -> land, land, land, land, land, land
@@ -1539,23 +1537,23 @@
 	link = { vic2 = 3286 vic2 = 623 vic2 = 3671 hoi4 = 11630 hoi4 = 3700 hoi4 = 686 } # MANY-TO-MANY: Steinamanger, Oberwart, Gschirnau -> land, land, land
 	link = { vic2 = 617 hoi4 = 6691 hoi4 = 9650 hoi4 = 9679 hoi4 = 6687 } # Judenburg -> land, land, land, land
 	link = { vic2 = 622 hoi4 = 3703 hoi4 = 6708 hoi4 = 3684 hoi4 = 9665 hoi4 = 732 } # Linz -> land, land, land, land, land
-	link = { vic2 = 620 hoi4 = 704 hoi4 = 11651 hoi4 = 6690 } # Sankt Pölten -> land, land, land
+	link = { vic2 = 620 hoi4 = 704 hoi4 = 11651 hoi4 = 6690 } # Sankt Pï¿½lten -> land, land, land
 	link = { vic2 = 621 hoi4 = 6723 hoi4 = 6552 } # Krems -> land, land
 	link = { vic2 = 619 hoi4 = 11666 hoi4 = 3718 hoi4 = 6739 hoi4 = 9527 } # Wien -> land, land, land, land
 	link = { vic2 = 689 vic2 = 2584 hoi4 = 9567 } # Teschen, Bielitz -> land
-	link = { vic2 = 633 hoi4 = 9692 hoi4 = 9539 } # Preßburg -> land, land
+	link = { vic2 = 633 hoi4 = 9692 hoi4 = 9539 } # Preï¿½burg -> land, land
 	link = { vic2 = 635 hoi4 = 11679 hoi4 = 3716 hoi4 = 6561 } # Komorn -> land, land, land
 	link = { vic2 = 637 hoi4 = 6573 hoi4 = 9537 hoi4 = 3565 } # Kaschau -> land, land, land
 	link = { vic2 = 634 hoi4 = 3484 hoi4 = 541 hoi4 = 11522 } # Trentschin -> land, land, land
 	link = { vic2 = 636 hoi4 = 11539 hoi4 = 11554 hoi4 = 581 hoi4 = 555 hoi4 = 3537 hoi4 = 9551 } # Neusohl -> land, land, land, land, land, land
 	link = { vic2 = 638 hoi4 = 3581 hoi4 = 3550 hoi4 = 6586 hoi4 = 6604 } # Eperies -> land, land, land, land
-	link = { vic2 = 950 vic2 = 3332 vic2 = 3673 hoi4 = 3548 hoi4 = 11691 hoi4 = 11536 hoi4 = 9563 hoi4 = 6571 } # MANY-TO-MANY: Ungwar, Bergsaß, Rauhau -> land, land, land, land, land
+	link = { vic2 = 950 vic2 = 3332 vic2 = 3673 hoi4 = 3548 hoi4 = 11691 hoi4 = 11536 hoi4 = 9563 hoi4 = 6571 } # MANY-TO-MANY: Ungwar, Bergsaï¿½, Rauhau -> land, land, land, land, land
 	link = { vic2 = 639 hoi4 = 11627 hoi4 = 3670 } # Egersee -> land, land
 	link = { vic2 = 642 hoi4 = 6720 hoi4 = 9676 hoi4 = 11663 } # Raab -> land, land, land
-	link = { vic2 = 643 hoi4 = 701 hoi4 = 6703 hoi4 = 3683 } # Stuhlweißenburg -> land, land, land
+	link = { vic2 = 643 hoi4 = 701 hoi4 = 6703 hoi4 = 3683 } # Stuhlweiï¿½enburg -> land, land, land
 	link = { vic2 = 2778 hoi4 = 13125 } # Lake Balaton -> lake
 	link = { vic2 = 644 hoi4 = 6685 hoi4 = 682 hoi4 = 3680 hoi4 = 9624 } # Ruppertsburg -> land, land, land, land
-	link = { vic2 = 640 hoi4 = 11610 hoi4 = 9643 } # Fünfkirchen -> land, land
+	link = { vic2 = 640 hoi4 = 11610 hoi4 = 9643 } # Fï¿½nfkirchen -> land, land
 	link = { vic2 = 645 vic2 = 3330 vic2 = 3672 hoi4 = 11625 hoi4 = 6670 } # MANY-TO-MANY: Ketschkemet, Maria-Theresiopel, Frankenstadt -> land, land
 	link = { vic2 = 649 hoi4 = 6700 hoi4 = 679 } # Szegedin -> land, land
 	link = { vic2 = 641 hoi4 = 9660 hoi4 = 716 hoi4 = 684 } # Pesth -> land, land, land
@@ -1584,60 +1582,60 @@
 	link = { vic2 = 787 hoi4 = 11741 hoi4 = 953 hoi4 = 982 } # Foca -> land, land, land
 	link = { vic2 = 2569 hoi4 = 11858 } # Niksik -> land
 	link = { vic2 = 2583 vic2 = 2582 vic2 = 3375 hoi4 = 9821 } # Cetinje, Cattaro, Roda -> land
-	link = { vic2 = 800 hoi4 = 9809 } # Ülgün -> land
+	link = { vic2 = 800 hoi4 = 9809 } # ï¿½lgï¿½n -> land
 	link = { vic2 = 2577 vic2 = 3420 hoi4 = 6913 } # Taslidja, Ipek -> land
 	link = { vic2 = 804 hoi4 = 3922 hoi4 = 937 } # Yeni Pazar -> land, land
 	link = { vic2 = 797 hoi4 = 3956 hoi4 = 9599 hoi4 = 3984 } # Cacak -> land, land, land
 	link = { vic2 = 796 hoi4 = 6998 } # Kragujevac -> land
-	link = { vic2 = 794 vic2 = 3374 hoi4 = 11586 hoi4 = 3609 hoi4 = 797 hoi4 = 11583 } # MANY-TO-MANY: Beograd, Šabac -> land, land, land, land
+	link = { vic2 = 794 vic2 = 3374 hoi4 = 11586 hoi4 = 3609 hoi4 = 797 hoi4 = 11583 } # MANY-TO-MANY: Beograd, ï¿½abac -> land, land, land, land
 	link = { vic2 = 791 hoi4 = 11580 } # Mitrowitz -> land
 	link = { vic2 = 2538 hoi4 = 619 hoi4 = 3623 hoi4 = 9621 hoi4 = 3617 } # Neusatz -> land, land, land, land
-	link = { vic2 = 792 vic2 = 3331 hoi4 = 3614 hoi4 = 11787 hoi4 = 6643 hoi4 = 614 } # MANY-TO-MANY: Pantschowa, Großkikinda -> land, land, land, land
+	link = { vic2 = 792 vic2 = 3331 hoi4 = 3614 hoi4 = 11787 hoi4 = 6643 hoi4 = 614 } # MANY-TO-MANY: Pantschowa, Groï¿½kikinda -> land, land, land, land
 	link = { vic2 = 795 vic2 = 3347 hoi4 = 9602 hoi4 = 6634 hoi4 = 630 hoi4 = 9756 } # MANY-TO-MANY: Bor, Jagodina -> land, land, land, land
-	link = { vic2 = 798 vic2 = 3346 hoi4 = 6953 hoi4 = 11887 hoi4 = 6970 hoi4 = 3939 } # MANY-TO-MANY: Nis, Ürgüp -> land, land, land, land
-	link = { vic2 = 799 vic2 = 3421 hoi4 = 9906 hoi4 = 11857 hoi4 = 11868 hoi4 = 11832 } # MANY-TO-MANY: Leskovçe, Presova -> land, land, land, land
+	link = { vic2 = 798 vic2 = 3346 hoi4 = 6953 hoi4 = 11887 hoi4 = 6970 hoi4 = 3939 } # MANY-TO-MANY: Nis, ï¿½rgï¿½p -> land, land, land, land
+	link = { vic2 = 799 vic2 = 3421 hoi4 = 9906 hoi4 = 11857 hoi4 = 11868 hoi4 = 11832 } # MANY-TO-MANY: Leskovï¿½e, Presova -> land, land, land, land
 	link = { vic2 = 802 hoi4 = 6940 hoi4 = 9874 hoi4 = 9890 } # Pristine -> land, land, land
-	link = { vic2 = 803 hoi4 = 9849 } # Pürzerrin -> land
+	link = { vic2 = 803 hoi4 = 9849 } # Pï¿½rzerrin -> land
 	link = { vic2 = 1780 vic2 = 3308 hoi4 = 833 hoi4 = 867 } # MANY-TO-MANY: Debar, Piskopoya -> land, land
-	link = { vic2 = 807 vic2 = 3291 hoi4 = 3865 hoi4 = 11856 hoi4 = 974 } # MANY-TO-MANY: Koçana, Kumanova -> land, land, land
-	link = { vic2 = 806 hoi4 = 3882 hoi4 = 3833 hoi4 = 907 hoi4 = 6886 } # Üsküb -> land, land, land, land
-	link = { vic2 = 851 hoi4 = 13255 } # Duraç -> land
+	link = { vic2 = 807 vic2 = 3291 hoi4 = 3865 hoi4 = 11856 hoi4 = 974 } # MANY-TO-MANY: Koï¿½ana, Kumanova -> land, land, land
+	link = { vic2 = 806 hoi4 = 3882 hoi4 = 3833 hoi4 = 907 hoi4 = 6886 } # ï¿½skï¿½b -> land, land, land, land
+	link = { vic2 = 851 hoi4 = 13255 } # Duraï¿½ -> land
 	link = { vic2 = 850 hoi4 = 9780 hoi4 = 3896 hoi4 = 11762 } # Iskodra -> land, land, land
 	link = { vic2 = 849 hoi4 = 9914 hoi4 = 9875 } # Terane -> land, land
 	link = { vic2 = 852 hoi4 = 11767 hoi4 = 3884 } # Avlonya -> land, land
 	link = { vic2 = 853 hoi4 = 3448 hoi4 = 6900 } # Ergiri -> land, land
-	link = { vic2 = 826 hoi4 = 10203 } # Kérkyra -> land
+	link = { vic2 = 826 hoi4 = 10203 } # Kï¿½rkyra -> land
 	link = { vic2 = 824 hoi4 = 9805 hoi4 = 3914 hoi4 = 9916 hoi4 = 914 } # Yanya -> land, land, land, land
-	link = { vic2 = 819 vic2 = 3307 hoi4 = 841 hoi4 = 9837 hoi4 = 13234 hoi4 = 13235 } # MANY-TO-MANY: Florina, Görice -> land, land, land, land
-	link = { vic2 = 3306 hoi4 = 3980 } # Miçova -> land
+	link = { vic2 = 819 vic2 = 3307 hoi4 = 841 hoi4 = 9837 hoi4 = 13234 hoi4 = 13235 } # MANY-TO-MANY: Florina, Gï¿½rice -> land, land, land, land
+	link = { vic2 = 3306 hoi4 = 3980 } # Miï¿½ova -> land
 	link = { vic2 = 820 hoi4 = 966 } # Gerebena -> land
 	link = { vic2 = 821 hoi4 = 3844 hoi4 = 936 } # Vodina -> land, land
-	link = { vic2 = 805 vic2 = 3342 hoi4 = 11818 hoi4 = 10163 hoi4 = 3526 } # MANY-TO-MANY: Selânik, Kilkis -> land, land, land
+	link = { vic2 = 805 vic2 = 3342 hoi4 = 11818 hoi4 = 10163 hoi4 = 3526 } # MANY-TO-MANY: Selï¿½nik, Kilkis -> land, land, land
 	link = { vic2 = 822 hoi4 = 895 hoi4 = 3936 } # Polyoroz -> land, land
 	link = { vic2 = 823 vic2 = 825 vic2 = 3613 hoi4 = 6990 hoi4 = 9930 hoi4 = 9791 } # MANY-TO-MANY: Siruz, Kavala, Thassos -> land, land, land
 	link = { vic2 = 829 hoi4 = 11774 hoi4 = 11905 } # Xanthe -> land, land
 	link = { vic2 = 832 hoi4 = 3973 } # Golos -> land
 	link = { vic2 = 831 hoi4 = 863 hoi4 = 6930 } # Yenisehir -> land, land
 	link = { vic2 = 833 hoi4 = 11786 } # Tirhala -> land
-	link = { vic2 = 837 hoi4 = 12001 hoi4 = 1205 } # Mesolóngi -> land, land
-	link = { vic2 = 827 hoi4 = 1106 } # Zákynthos -> land
-	link = { vic2 = 842 hoi4 = 4193 hoi4 = 7211 } # Pátra -> land, land
-	link = { vic2 = 841 hoi4 = 1173 } # Kalamáta -> land
-	link = { vic2 = 839 hoi4 = 4178 hoi4 = 11965 hoi4 = 4078 } # Spárti -> land, land, land
-	link = { vic2 = 840 hoi4 = 7096 } # Náfplio -> land
-	link = { vic2 = 834 hoi4 = 4109 hoi4 = 3988 } # Athína -> land, land
-	link = { vic2 = 835 hoi4 = 976 hoi4 = 1109 } # Thíva -> land, land
-	link = { vic2 = 836 hoi4 = 11895 hoi4 = 3864 } # Lamía -> land, land
-	link = { vic2 = 838 hoi4 = 7127 } # Chalkís -> land
-	link = { vic2 = 844 vic2 = 3571 hoi4 = 8435 } # Midilli, Sporádhes -> land
+	link = { vic2 = 837 hoi4 = 12001 hoi4 = 1205 } # Mesolï¿½ngi -> land, land
+	link = { vic2 = 827 hoi4 = 1106 } # Zï¿½kynthos -> land
+	link = { vic2 = 842 hoi4 = 4193 hoi4 = 7211 } # Pï¿½tra -> land, land
+	link = { vic2 = 841 hoi4 = 1173 } # Kalamï¿½ta -> land
+	link = { vic2 = 839 hoi4 = 4178 hoi4 = 11965 hoi4 = 4078 } # Spï¿½rti -> land, land, land
+	link = { vic2 = 840 hoi4 = 7096 } # Nï¿½fplio -> land
+	link = { vic2 = 834 hoi4 = 4109 hoi4 = 3988 } # Athï¿½na -> land, land
+	link = { vic2 = 835 hoi4 = 976 hoi4 = 1109 } # Thï¿½va -> land, land
+	link = { vic2 = 836 hoi4 = 11895 hoi4 = 3864 } # Lamï¿½a -> land, land
+	link = { vic2 = 838 hoi4 = 7127 } # Chalkï¿½s -> land
+	link = { vic2 = 844 vic2 = 3571 hoi4 = 8435 } # Midilli, Sporï¿½dhes -> land
 	link = { vic2 = 843 hoi4 = 6550 } # Samos -> land
-	link = { vic2 = 845 hoi4 = 3401 } # Kykládes -> land
+	link = { vic2 = 845 hoi4 = 3401 } # Kyklï¿½des -> land
 	link = { vic2 = 846 hoi4 = 10007 hoi4 = 7003 } # Dodekanez -> land, land
 	link = { vic2 = 847 hoi4 = 1164 hoi4 = 12058 } # Hanya -> land, land
 	link = { vic2 = 848 hoi4 = 9940 hoi4 = 4170 } # Kandiye -> land, land
 	link = { vic2 = 856 hoi4 = 7193 } # Limasol -> land
 	link = { vic2 = 855 vic2 = 857 vic2 = 2690 hoi4 = 11984 } # Lefkosa, Gazimagusa, Agrotur & Dikelya -> land
-	link = { vic2 = 808 hoi4 = 6857 hoi4 = 9818 } # Petriç -> land, land
+	link = { vic2 = 808 hoi4 = 6857 hoi4 = 9818 } # Petriï¿½ -> land, land
 	link = { vic2 = 809 vic2 = 3290 hoi4 = 949 hoi4 = 935 hoi4 = 3908 hoi4 = 3971 } # MANY-TO-MANY: Sofiya, Bosilegrad -> land, land, land, land
 	link = { vic2 = 810 hoi4 = 9771 hoi4 = 11754 hoi4 = 965 hoi4 = 793 } # Vidin -> land, land, land, land
 	link = { vic2 = 812 hoi4 = 3952 hoi4 = 3819 hoi4 = 3796 hoi4 = 9610 } # Pleven -> land, land, land, land
@@ -1647,7 +1645,7 @@
 	link = { vic2 = 814 hoi4 = 9783 } # Varna -> land
 	link = { vic2 = 817 hoi4 = 9888 hoi4 = 9919 hoi4 = 9902 } # Burgas -> land, land, land
 	link = { vic2 = 816 vic2 = 3373 hoi4 = 6952 hoi4 = 6982 hoi4 = 6814 hoi4 = 6967 } # MANY-TO-MANY: Stara Zagora, Filibe -> land, land, land, land
-	link = { vic2 = 815 vic2 = 3304 vic2 = 3305 hoi4 = 6923 hoi4 = 11813 hoi4 = 893 hoi4 = 878 hoi4 = 9862 hoi4 = 3937 } # MANY-TO-MANY: Kircaali, Gümülcine, Christmas Island -> land, land, land, land, land, land
+	link = { vic2 = 815 vic2 = 3304 vic2 = 3305 hoi4 = 6923 hoi4 = 11813 hoi4 = 893 hoi4 = 878 hoi4 = 9862 hoi4 = 3937 } # MANY-TO-MANY: Kircaali, Gï¿½mï¿½lcine, Christmas Island -> land, land, land, land, land, land
 	link = { vic2 = 674 vic2 = 3371 hoi4 = 657 } # Constanta, Mangalia -> land
 	link = { vic2 = 675 hoi4 = 3076 hoi4 = 687 hoi4 = 9635 } # Tulcea -> land, land, land
 	link = { vic2 = 678 vic2 = 3372 vic2 = 677 hoi4 = 3701 hoi4 = 6727 hoi4 = 9683 hoi4 = 3704 hoi4 = 6743 } # MANY-TO-MANY: Izmail, Sulina, Akerman -> land, land, land, land, land
@@ -1656,7 +1654,7 @@
 	link = { vic2 = 664 hoi4 = 9617 hoi4 = 818 hoi4 = 6658 } # Bucuresti -> land, land, land
 	link = { vic2 = 666 hoi4 = 3630 hoi4 = 11657 hoi4 = 11588 hoi4 = 6652 } # Craiova -> land, land, land, land
 	link = { vic2 = 652 hoi4 = 6682 hoi4 = 646 hoi4 = 9606 hoi4 = 11608 } # Temeschburg -> land, land, land, land
-	link = { vic2 = 647 hoi4 = 6697 hoi4 = 3696 hoi4 = 696 hoi4 = 3709 hoi4 = 9640 } # Großwardein -> land, land, land, land, land
+	link = { vic2 = 647 hoi4 = 6697 hoi4 = 3696 hoi4 = 696 hoi4 = 3709 hoi4 = 9640 } # Groï¿½wardein -> land, land, land, land, land
 	link = { vic2 = 651 hoi4 = 9687 hoi4 = 713 hoi4 = 746 } # Sathmar -> land, land, land
 	link = { vic2 = 661 vic2 = 3422 hoi4 = 11676 hoi4 = 9704 hoi4 = 727 hoi4 = 6731 hoi4 = 9672 hoi4 = 6714 } # MANY-TO-MANY: Bistritz, Frauenbach -> land, land, land, land, land, land
 	link = { vic2 = 663 hoi4 = 11689 hoi4 = 6761 } # Sotschen -> land, land
@@ -1667,10 +1665,10 @@
 	link = { vic2 = 672 hoi4 = 11672 hoi4 = 3741 hoi4 = 744 hoi4 = 3728 hoi4 = 11655 hoi4 = 9701 hoi4 = 11652 } # Bacau -> land, land, land, land, land, land, land
 	link = { vic2 = 668 hoi4 = 3663 hoi4 = 9651 hoi4 = 11619 hoi4 = 11636 } # Braila -> land, land, land, land
 	link = { vic2 = 667 hoi4 = 6695 hoi4 = 3639 hoi4 = 3636 hoi4 = 660 } # Targuviste -> land, land, land, land
-	link = { vic2 = 665 hoi4 = 6667 hoi4 = 3645 hoi4 = 11605 hoi4 = 637 } # Târgu Jiu -> land, land, land, land
+	link = { vic2 = 665 hoi4 = 6667 hoi4 = 3645 hoi4 = 11605 hoi4 = 637 } # Tï¿½rgu Jiu -> land, land, land, land
 	link = { vic2 = 653 hoi4 = 11592 hoi4 = 3649 hoi4 = 662 } # Reschitz -> land, land, land
 	link = { vic2 = 656 hoi4 = 9619 hoi4 = 3665 } # Diemrich -> land, land
-	link = { vic2 = 655 hoi4 = 693 hoi4 = 11622 hoi4 = 676 } # Weißenburg -> land, land, land
+	link = { vic2 = 655 hoi4 = 693 hoi4 = 11622 hoi4 = 676 } # Weiï¿½enburg -> land, land, land
 	link = { vic2 = 654 hoi4 = 6711 hoi4 = 3694 } # Klausenburg -> land, land
 	link = { vic2 = 657 hoi4 = 11639 hoi4 = 6679 } # Hermannstadt -> land, land
 	link = { vic2 = 659 hoi4 = 690 hoi4 = 6709 hoi4 = 3676 } # Kronstadt -> land, land, land
@@ -1684,14 +1682,14 @@
 	link = { vic2 = 704 vic2 = 3318 hoi4 = 417 } # Neu Sandez, Arwa -> land
 	link = { vic2 = 714 hoi4 = 11413 } # Tarnau -> land
 	link = { vic2 = 3285 hoi4 = 9412 } # Frauenstadt -> land
-	link = { vic2 = 703 hoi4 = 9427 hoi4 = 11398 } # Kraków -> land, land
+	link = { vic2 = 703 hoi4 = 9427 hoi4 = 11398 } # Krakï¿½w -> land, land
 	link = { vic2 = 685 hoi4 = 6464 hoi4 = 13205 } # Kattowitz -> land, land
 	link = { vic2 = 716 hoi4 = 11430 hoi4 = 3497 } # Keljce -> land, land
-	link = { vic2 = 712 hoi4 = 9508 hoi4 = 11428 hoi4 = 3586 hoi4 = 11532 } # Lódz -> land, land, land, land
-	link = { vic2 = 3336 hoi4 = 6462 hoi4 = 3283 } # Lüben -> land, land
+	link = { vic2 = 712 hoi4 = 9508 hoi4 = 11428 hoi4 = 3586 hoi4 = 11532 } # Lï¿½dz -> land, land, land, land
+	link = { vic2 = 3336 hoi4 = 6462 hoi4 = 3283 } # Lï¿½ben -> land, land
 	link = { vic2 = 717 hoi4 = 9439 hoi4 = 9546 hoi4 = 11515 hoi4 = 6401 hoi4 = 584 } # Kalish -> land, land, land, land, land
 	link = { vic2 = 710 hoi4 = 493 hoi4 = 548 hoi4 = 9400 hoi4 = 3482 hoi4 = 11492 } # Skierniewice -> land, land, land, land, land
-	link = { vic2 = 706 hoi4 = 3544 hoi4 = 6511 hoi4 = 12562 hoi4 = 524 hoi4 = 467 } # Varšava -> land, land, land, land, land
+	link = { vic2 = 706 hoi4 = 3544 hoi4 = 6511 hoi4 = 12562 hoi4 = 524 hoi4 = 467 } # Varï¿½ava -> land, land, land, land, land
 	link = { vic2 = 713 hoi4 = 6416 hoi4 = 3458 hoi4 = 562 } # Radom -> land, land, land
 	link = { vic2 = 715 hoi4 = 11399 hoi4 = 9521 hoi4 = 6580 hoi4 = 9452 hoi4 = 3559 } # Ljublin -> land, land, land, land, land
 	link = { vic2 = 711 hoi4 = 9544 hoi4 = 3521 hoi4 = 6484 hoi4 = 11466 hoi4 = 402 } # Sedlets -> land, land, land, land, land
@@ -1703,7 +1701,6 @@
 	link = { vic2 = 719 vic2 = 3341 hoi4 = 11301 hoi4 = 290 hoi4 = 11247 hoi4 = 347 } # MANY-TO-MANY: Bialystok, Augustow -> land, land, land, land
 	link = { vic2 = 939 hoi4 = 6359 hoi4 = 9359 hoi4 = 9304 hoi4 = 11341 hoi4 = 3309 } # Pinsk -> land, land, land, land, land
 	link = { vic2 = 938 hoi4 = 3366 hoi4 = 6413 hoi4 = 6340 } # Lida -> land, land, land
-	link = { vic2 = 3364 } # Sanmen -> DROPPED
 	link = { vic2 = 3619 hoi4 = 11342 hoi4 = 9295 } # Shvenchonelyay -> land, land
 	link = { vic2 = 947 hoi4 = 233 hoi4 = 11391 } # Pastavy -> land, land
 	link = { vic2 = 3621 hoi4 = 9341 hoi4 = 358 hoi4 = 406 } # Vileyka -> land, land, land
@@ -1714,7 +1711,6 @@
 	link = { vic2 = 709 hoi4 = 11274 hoi4 = 11329 hoi4 = 11385 } # Lomzha -> land, land, land
 	link = { vic2 = 708 hoi4 = 6259 hoi4 = 6321 hoi4 = 3230 hoi4 = 6567 hoi4 = 9290 hoi4 = 9316 } # Plotsk -> land, land, land, land, land, land
 	link = { vic2 = 694 hoi4 = 3295 hoi4 = 6347 } # Thorn -> land, land
-	link = { vic2 = 693 } # Bouvet Island -> DROPPED
 	link = { vic2 = 362 hoi4 = 11312 hoi4 = 6407 hoi4 = 3272 hoi4 = 6281 } # Mariyampole -> land, land, land, land
 	link = { vic2 = 361 hoi4 = 6296 hoi4 = 327 } # Kovno -> land, land
 	link = { vic2 = 3603 hoi4 = 3255 hoi4 = 11358 } # Jekabpils -> land, land
@@ -1722,10 +1718,9 @@
 	link = { vic2 = 364 hoi4 = 9483 hoi4 = 3337 hoi4 = 6229 hoi4 = 6360 hoi4 = 6376 } # Shyaulyai -> land, land, land, land, land
 	link = { vic2 = 698 hoi4 = 3288 } # Memel -> land
 	link = { vic2 = 3366 hoi4 = 9499 hoi4 = 6314 hoi4 = 3354 hoi4 = 9731 } # Palanga -> land, land, land, land
-	link = { vic2 = 365 } # Mahé -> DROPPED
 	link = { vic2 = 357 hoi4 = 265 hoi4 = 6342 } # Mitau -> land, land
 	link = { vic2 = 356 vic2 = 3365 hoi4 = 310 hoi4 = 341 hoi4 = 6459 hoi4 = 9275 hoi4 = 222 hoi4 = 319 hoi4 = 3298 } # MANY-TO-MANY: Dinaburg, Neustadt -> land, land, land, land, land, land, land
-	link = { vic2 = 355 vic2 = 3424 hoi4 = 9317 hoi4 = 9240 hoi4 = 9501 hoi4 = 10323 hoi4 = 7482 hoi4 = 11222 hoi4 = 10493 hoi4 = 11302 hoi4 = 3388 } # MANY-TO-MANY: Wolmar, Salismünde -> land, land, land, land, land, land, land, land, land
+	link = { vic2 = 355 vic2 = 3424 hoi4 = 9317 hoi4 = 9240 hoi4 = 9501 hoi4 = 10323 hoi4 = 7482 hoi4 = 11222 hoi4 = 10493 hoi4 = 11302 hoi4 = 3388 } # MANY-TO-MANY: Wolmar, Salismï¿½nde -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 354 hoi4 = 9340 hoi4 = 6222 } # Riga -> land, land
 	link = { vic2 = 358 vic2 = 3423 hoi4 = 6322 hoi4 = 3525 hoi4 = 3194 hoi4 = 11246 hoi4 = 3296 } # MANY-TO-MANY: Windau, Kolken -> land, land, land, land, land
 	link = { vic2 = 359 hoi4 = 3319 hoi4 = 9262 } # Libau -> land, land
@@ -1733,16 +1728,16 @@
 	link = { vic2 = 351 hoi4 = 11291 hoi4 = 3174 hoi4 = 6381 hoi4 = 308 hoi4 = 6178 } # Pernau -> land, land, land, land, land
 	link = { vic2 = 350 hoi4 = 11127 hoi4 = 11443 hoi4 = 11057 hoi4 = 6099 hoi4 = 4640 } # Narwa -> land, land, land, land, land
 	link = { vic2 = 349 hoi4 = 3152 hoi4 = 567 hoi4 = 83 hoi4 = 3074 hoi4 = 496 hoi4 = 9079 hoi4 = 11426 } # Reval -> land, land, land, land, land, land, land
-	link = { vic2 = 3617 hoi4 = 6201 } # Dagö -> land
-	link = { vic2 = 353 hoi4 = 185 } # Ösel -> land
-	link = { vic2 = 2713 hoi4 = 13127 } # Peipsi Järv -> lake
+	link = { vic2 = 3617 hoi4 = 6201 } # Dagï¿½ -> land
+	link = { vic2 = 353 hoi4 = 185 } # ï¿½sel -> land
+	link = { vic2 = 2713 hoi4 = 13127 } # Peipsi Jï¿½rv -> lake
 	link = { vic2 = 370 hoi4 = 11366 hoi4 = 317 } # Flensburg -> land, land
 	link = { vic2 = 371 vic2 = 368 hoi4 = 11251 hoi4 = 332 hoi4 = 13258 } # MANY-TO-MANY: Apenrade, Queen Charlotte Islands -> land, land, land
 	link = { vic2 = 2557 hoi4 = 399 hoi4 = 3277 hoi4 = 13263 hoi4 = 3341 hoi4 = 13262 } # Ribe -> land, land, land, land, land
 	link = { vic2 = 366 hoi4 = 6364 hoi4 = 13259 } # Arhus -> land, land
 	link = { vic2 = 367 hoi4 = 3206 hoi4 = 6235 hoi4 = 394 hoi4 = 316 } # Alborg -> land, land, land, land
 	link = { vic2 = 373 hoi4 = 3325 hoi4 = 3374 hoi4 = 13260 } # Odense -> land, land, land
-	link = { vic2 = 372 hoi4 = 6287 hoi4 = 6393 hoi4 = 3260 } # København -> land, land, land
+	link = { vic2 = 372 hoi4 = 6287 hoi4 = 6393 hoi4 = 3260 } # Kï¿½benhavn -> land, land, land
 	link = { vic2 = 3667 hoi4 = 13261 hoi4 = 3305 } # Lolland -> land, land
 	link = { vic2 = 374 hoi4 = 6361 } # Bornholm -> land
 	link = { vic2 = 313 hoi4 = 6115 hoi4 = 3171 hoi4 = 11184 hoi4 = 11078 } # Christiania -> land, land, land, land
@@ -1753,36 +1748,36 @@
 	link = { vic2 = 3490 hoi4 = 3192 hoi4 = 137 hoi4 = 6176 hoi4 = 53 } # Stavanger -> land, land, land, land
 	link = { vic2 = 310 hoi4 = 3049 hoi4 = 11367 hoi4 = 9296 hoi4 = 11176 hoi4 = 9196 hoi4 = 3129 hoi4 = 11101 } # Christiansand -> land, land, land, land, land, land, land
 	link = { vic2 = 309 hoi4 = 122 hoi4 = 6145 hoi4 = 3114 hoi4 = 65 hoi4 = 9170 hoi4 = 11198 hoi4 = 9047 hoi4 = 6216 hoi4 = 3188 hoi4 = 199 hoi4 = 3090 } # Bergen -> land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 308 hoi4 = 3180 hoi4 = 188 hoi4 = 102 hoi4 = 9127 hoi4 = 11100 hoi4 = 9216 hoi4 = 3093 hoi4 = 3096 } # Ålesund -> land, land, land, land, land, land, land, land
+	link = { vic2 = 308 hoi4 = 3180 hoi4 = 188 hoi4 = 102 hoi4 = 9127 hoi4 = 11100 hoi4 = 9216 hoi4 = 3093 hoi4 = 3096 } # ï¿½lesund -> land, land, land, land, land, land, land, land
 	link = { vic2 = 305 hoi4 = 3022 hoi4 = 3018 hoi4 = 6116 hoi4 = 21 hoi4 = 6118 hoi4 = 11206 hoi4 = 3183 hoi4 = 9139 hoi4 = 11118 hoi4 = 6038 hoi4 = 115 hoi4 = 9132 hoi4 = 3098 hoi4 = 11173 hoi4 = 9069 hoi4 = 6173 hoi4 = 6041 hoi4 = 107 } # Trondhjem -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 306 vic2 = 3412 hoi4 = 9126 hoi4 = 6214 hoi4 = 6071 hoi4 = 173 hoi4 = 3048 hoi4 = 6111 hoi4 = 3088 hoi4 = 3126 hoi4 = 6187 hoi4 = 9208 hoi4 = 38 hoi4 = 3132 hoi4 = 3034 hoi4 = 192 hoi4 = 11157 hoi4 = 13272 } # MANY-TO-MANY: Bodø, Jan Mayen -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 306 vic2 = 3412 hoi4 = 9126 hoi4 = 6214 hoi4 = 6071 hoi4 = 173 hoi4 = 3048 hoi4 = 6111 hoi4 = 3088 hoi4 = 3126 hoi4 = 6187 hoi4 = 9208 hoi4 = 38 hoi4 = 3132 hoi4 = 3034 hoi4 = 192 hoi4 = 11157 hoi4 = 13272 } # MANY-TO-MANY: Bodï¿½, Jan Mayen -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 307 hoi4 = 6079 hoi4 = 6107 hoi4 = 9191 hoi4 = 11169 hoi4 = 128 hoi4 = 3040 hoi4 = 11077 hoi4 = 22 hoi4 = 3016 hoi4 = 2995 hoi4 = 76 hoi4 = 9128 hoi4 = 11104 hoi4 = 9089 hoi4 = 9064 hoi4 = 9042 hoi4 = 6015 hoi4 = 3058 hoi4 = 3082 hoi4 = 11050 hoi4 = 6130 hoi4 = 91 hoi4 = 3145 hoi4 = 11090 hoi4 = 11034 hoi4 = 64 hoi4 = 11063 hoi4 = 6092 hoi4 = 9116 hoi4 = 44 } # Hammerfest -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 321 vic2 = 3338 hoi4 = 6165 hoi4 = 6125 hoi4 = 9147 hoi4 = 9108 hoi4 = 6083 hoi4 = 6024 hoi4 = 3062 hoi4 = 11190 hoi4 = 3003 hoi4 = 9211 hoi4 = 11152 hoi4 = 9175 hoi4 = 11058 hoi4 = 11112 hoi4 = 11102 hoi4 = 58 hoi4 = 6155 hoi4 = 190 hoi4 = 9178 hoi4 = 3179 hoi4 = 13119 hoi4 = 148 hoi4 = 3104 hoi4 = 3054 hoi4 = 6074 hoi4 = 9186 hoi4 = 9226 hoi4 = 11073 hoi4 = 201 hoi4 = 6168 hoi4 = 61 hoi4 = 6170 hoi4 = 6208 hoi4 = 151 hoi4 = 11208 hoi4 = 11155 hoi4 = 3095 hoi4 = 6206 hoi4 = 101 hoi4 = 6055 hoi4 = 9083 hoi4 = 11060 } # MANY-TO-MANY: Luleå, Kiruna -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, lake, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 320 hoi4 = 6132 hoi4 = 3113 hoi4 = 11201 hoi4 = 9143 hoi4 = 6161 hoi4 = 9220 hoi4 = 11067 hoi4 = 9093 hoi4 = 118 hoi4 = 11120 hoi4 = 6067 hoi4 = 3173 hoi4 = 6200 hoi4 = 3100 hoi4 = 109 hoi4 = 11 hoi4 = 3138 hoi4 = 145 hoi4 = 11069 hoi4 = 184 hoi4 = 3044 hoi4 = 9134 hoi4 = 9095 hoi4 = 6152 hoi4 = 11026 } # Umeå -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 321 vic2 = 3338 hoi4 = 6165 hoi4 = 6125 hoi4 = 9147 hoi4 = 9108 hoi4 = 6083 hoi4 = 6024 hoi4 = 3062 hoi4 = 11190 hoi4 = 3003 hoi4 = 9211 hoi4 = 11152 hoi4 = 9175 hoi4 = 11058 hoi4 = 11112 hoi4 = 11102 hoi4 = 58 hoi4 = 6155 hoi4 = 190 hoi4 = 9178 hoi4 = 3179 hoi4 = 13119 hoi4 = 148 hoi4 = 3104 hoi4 = 3054 hoi4 = 6074 hoi4 = 9186 hoi4 = 9226 hoi4 = 11073 hoi4 = 201 hoi4 = 6168 hoi4 = 61 hoi4 = 6170 hoi4 = 6208 hoi4 = 151 hoi4 = 11208 hoi4 = 11155 hoi4 = 3095 hoi4 = 6206 hoi4 = 101 hoi4 = 6055 hoi4 = 9083 hoi4 = 11060 } # MANY-TO-MANY: Luleï¿½, Kiruna -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, lake, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 320 hoi4 = 6132 hoi4 = 3113 hoi4 = 11201 hoi4 = 9143 hoi4 = 6161 hoi4 = 9220 hoi4 = 11067 hoi4 = 9093 hoi4 = 118 hoi4 = 11120 hoi4 = 6067 hoi4 = 3173 hoi4 = 6200 hoi4 = 3100 hoi4 = 109 hoi4 = 11 hoi4 = 3138 hoi4 = 145 hoi4 = 11069 hoi4 = 184 hoi4 = 3044 hoi4 = 9134 hoi4 = 9095 hoi4 = 6152 hoi4 = 11026 } # Umeï¿½ -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 318 hoi4 = 9088 hoi4 = 130 hoi4 = 205 hoi4 = 9151 hoi4 = 9035 hoi4 = 11123 hoi4 = 182 hoi4 = 11185 hoi4 = 6063 hoi4 = 11129 hoi4 = 11148 hoi4 = 9141 } # Sundsvall -> land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 319 hoi4 = 11049 hoi4 = 9229 hoi4 = 6129 hoi4 = 9154 hoi4 = 6126 hoi4 = 3108 hoi4 = 46 hoi4 = 3039 hoi4 = 9171 hoi4 = 11187 hoi4 = 6185 hoi4 = 11052 hoi4 = 168 hoi4 = 3162 hoi4 = 9066 hoi4 = 11116 hoi4 = 3111 hoi4 = 6207 hoi4 = 202 hoi4 = 9148 hoi4 = 113 hoi4 = 3191 hoi4 = 6010 hoi4 = 11053 } # Östersund -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 2703 vic2 = 2704 hoi4 = 13117 hoi4 = 13096 hoi4 = 13095 hoi4 = 13099 hoi4 = 13097 hoi4 = 13098 } # MANY-TO-MANY: Vänern, Vättern -> lake, lake, lake, lake, lake, lake
-	link = { vic2 = 317 hoi4 = 11147 hoi4 = 11040 hoi4 = 125 hoi4 = 11209 hoi4 = 6023 hoi4 = 9051 hoi4 = 49 hoi4 = 3045 hoi4 = 11091 hoi4 = 9117 } # Gävle -> land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 319 hoi4 = 11049 hoi4 = 9229 hoi4 = 6129 hoi4 = 9154 hoi4 = 6126 hoi4 = 3108 hoi4 = 46 hoi4 = 3039 hoi4 = 9171 hoi4 = 11187 hoi4 = 6185 hoi4 = 11052 hoi4 = 168 hoi4 = 3162 hoi4 = 9066 hoi4 = 11116 hoi4 = 3111 hoi4 = 6207 hoi4 = 202 hoi4 = 9148 hoi4 = 113 hoi4 = 3191 hoi4 = 6010 hoi4 = 11053 } # ï¿½stersund -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 2703 vic2 = 2704 hoi4 = 13117 hoi4 = 13096 hoi4 = 13095 hoi4 = 13099 hoi4 = 13097 hoi4 = 13098 } # MANY-TO-MANY: Vï¿½nern, Vï¿½ttern -> lake, lake, lake, lake, lake, lake
+	link = { vic2 = 317 hoi4 = 11147 hoi4 = 11040 hoi4 = 125 hoi4 = 11209 hoi4 = 6023 hoi4 = 9051 hoi4 = 49 hoi4 = 3045 hoi4 = 11091 hoi4 = 9117 } # Gï¿½vle -> land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 323 hoi4 = 156 hoi4 = 6093 hoi4 = 9173 hoi4 = 6147 hoi4 = 3005 hoi4 = 6123 hoi4 = 9068 hoi4 = 77 hoi4 = 3128 hoi4 = 3070 hoi4 = 114 hoi4 = 11044 hoi4 = 11197 hoi4 = 9193 hoi4 = 3148 hoi4 = 9182 } # Falun -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 316 hoi4 = 11151 hoi4 = 3007 } # Frederiksstad -> land, land
 	link = { vic2 = 328 hoi4 = 11114 hoi4 = 9138 hoi4 = 6028 hoi4 = 147 hoi4 = 69 hoi4 = 11070 hoi4 = 9054 hoi4 = 3141 hoi4 = 9218 hoi4 = 6195 } # Karlstad -> land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 329 hoi4 = 383 hoi4 = 6310 hoi4 = 171 } # Göteborg -> land, land, land
-	link = { vic2 = 330 hoi4 = 3386 hoi4 = 6406 hoi4 = 6331 hoi4 = 295 hoi4 = 3286 hoi4 = 3375 hoi4 = 3063 } # Borås -> land, land, land, land, land, land, land
-	link = { vic2 = 334 hoi4 = 9279 hoi4 = 9362 hoi4 = 6412 hoi4 = 3307 hoi4 = 6345 hoi4 = 11376 } # Malmö -> land, land, land, land, land, land
+	link = { vic2 = 329 hoi4 = 383 hoi4 = 6310 hoi4 = 171 } # Gï¿½teborg -> land, land, land
+	link = { vic2 = 330 hoi4 = 3386 hoi4 = 6406 hoi4 = 6331 hoi4 = 295 hoi4 = 3286 hoi4 = 3375 hoi4 = 3063 } # Borï¿½s -> land, land, land, land, land, land, land
+	link = { vic2 = 334 hoi4 = 9279 hoi4 = 9362 hoi4 = 6412 hoi4 = 3307 hoi4 = 6345 hoi4 = 11376 } # Malmï¿½ -> land, land, land, land, land, land
 	link = { vic2 = 335 hoi4 = 11215 hoi4 = 11327 hoi4 = 11160 hoi4 = 9300 hoi4 = 6120 } # Karlskrona -> land, land, land, land, land
-	link = { vic2 = 332 vic2 = 3562 hoi4 = 6148 hoi4 = 299 hoi4 = 329 hoi4 = 3229 hoi4 = 11390 hoi4 = 211 hoi4 = 13264 } # MANY-TO-MANY: Kalmar, Öland -> land, land, land, land, land, land, land
-	link = { vic2 = 333 hoi4 = 9251 hoi4 = 11231 hoi4 = 9410 hoi4 = 11280 hoi4 = 363 hoi4 = 242 hoi4 = 11311 hoi4 = 9329 hoi4 = 9406 } # Växjö -> land, land, land, land, land, land, land, land, land
+	link = { vic2 = 332 vic2 = 3562 hoi4 = 6148 hoi4 = 299 hoi4 = 329 hoi4 = 3229 hoi4 = 11390 hoi4 = 211 hoi4 = 13264 } # MANY-TO-MANY: Kalmar, ï¿½land -> land, land, land, land, land, land, land
+	link = { vic2 = 333 hoi4 = 9251 hoi4 = 11231 hoi4 = 9410 hoi4 = 11280 hoi4 = 363 hoi4 = 242 hoi4 = 11311 hoi4 = 9329 hoi4 = 9406 } # Vï¿½xjï¿½ -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 331 hoi4 = 6258 hoi4 = 408 } # Gotland -> land, land
-	link = { vic2 = 325 hoi4 = 11380 hoi4 = 6311 hoi4 = 6397 hoi4 = 11289 hoi4 = 9393 hoi4 = 9308 hoi4 = 13265 } # Norrköping -> land, land, land, land, land, land, land
-	link = { vic2 = 327 hoi4 = 6164 hoi4 = 6188 hoi4 = 9209 hoi4 = 6084 } # Örebro -> land, land, land, land
-	link = { vic2 = 326 hoi4 = 11188 hoi4 = 9109 hoi4 = 11082 hoi4 = 9185 hoi4 = 35 hoi4 = 3106 hoi4 = 6127 } # Västerås -> land, land, land, land, land, land, land
+	link = { vic2 = 325 hoi4 = 11380 hoi4 = 6311 hoi4 = 6397 hoi4 = 11289 hoi4 = 9393 hoi4 = 9308 hoi4 = 13265 } # Norrkï¿½ping -> land, land, land, land, land, land, land
+	link = { vic2 = 327 hoi4 = 6164 hoi4 = 6188 hoi4 = 9209 hoi4 = 6084 } # ï¿½rebro -> land, land, land, land
+	link = { vic2 = 326 hoi4 = 11188 hoi4 = 9109 hoi4 = 11082 hoi4 = 9185 hoi4 = 35 hoi4 = 3106 hoi4 = 6127 } # Vï¿½sterï¿½s -> land, land, land, land, land, land, land
 	link = { vic2 = 322 hoi4 = 6050 hoi4 = 6209 hoi4 = 161 } # Stockholm -> land, land, land
 	link = { vic2 = 324 hoi4 = 9149 hoi4 = 3182 hoi4 = 11278 hoi4 = 11163 } # Uppsala -> land, land, land, land
-	link = { vic2 = 348 hoi4 = 9228 } # Åland Islands -> land
+	link = { vic2 = 348 hoi4 = 9228 } # ï¿½land Islands -> land
 	link = { vic2 = 343 hoi4 = 11105 hoi4 = 6108 hoi4 = 11211 hoi4 = 9129 hoi4 = 6144 hoi4 = 6009 hoi4 = 204 } # Helsinki -> land, land, land, land, land, land, land
 	link = { vic2 = 345 hoi4 = 3083 hoi4 = 6066 hoi4 = 9194 hoi4 = 9094 hoi4 = 3009 hoi4 = 32 hoi4 = 3117 hoi4 = 169 } # Turku -> land, land, land, land, land, land, land, land
 	link = { vic2 = 347 hoi4 = 3137 hoi4 = 11172 hoi4 = 3025 hoi4 = 6047 } # Tampere -> land, land, land, land
-	link = { vic2 = 344 hoi4 = 9167 hoi4 = 11066 hoi4 = 67 hoi4 = 6163 hoi4 = 9160 } # Hämeenlinna -> land, land, land, land, land
+	link = { vic2 = 344 hoi4 = 9167 hoi4 = 11066 hoi4 = 67 hoi4 = 6163 hoi4 = 9160 } # Hï¿½meenlinna -> land, land, land, land, land
 	link = { vic2 = 340 hoi4 = 3061 hoi4 = 3161 hoi4 = 9183 hoi4 = 11056 hoi4 = 6082 hoi4 = 6186 } # Kotka -> land, land, land, land, land, land
 	link = { vic2 = 339 hoi4 = 9206 hoi4 = 9100 hoi4 = 3060 hoi4 = 9150 hoi4 = 9105 hoi4 = 11162 hoi4 = 3050 hoi4 = 3187 hoi4 = 6150 hoi4 = 3133 hoi4 = 11046 hoi4 = 11156 hoi4 = 6153 hoi4 = 9176 hoi4 = 6052 } # Viipuri -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 341 hoi4 = 11043 hoi4 = 165 hoi4 = 3013 hoi4 = 3131 hoi4 = 52 hoi4 = 139 hoi4 = 37 hoi4 = 136 hoi4 = 9163 hoi4 = 9056 hoi4 = 11138 hoi4 = 9073 hoi4 = 6033 } # Mikkeli -> land, land, land, land, land, land, land, land, land, land, land, land, land
@@ -1792,7 +1787,7 @@
 	link = { vic2 = 337 hoi4 = 3073 hoi4 = 6134 hoi4 = 3149 hoi4 = 11079 hoi4 = 11024 hoi4 = 7 hoi4 = 9233 hoi4 = 6045 } # Kajaani -> land, land, land, land, land, land, land, land
 	link = { vic2 = 338 vic2 = 3339 hoi4 = 11125 hoi4 = 11164 hoi4 = 30 hoi4 = 9223 hoi4 = 6179 hoi4 = 3156 hoi4 = 11030 hoi4 = 6128 hoi4 = 3158 hoi4 = 3097 hoi4 = 103 hoi4 = 6061 hoi4 = 3069 hoi4 = 167 hoi4 = 203 hoi4 = 11130 hoi4 = 11115 hoi4 = 124 hoi4 = 3193 hoi4 = 3055 hoi4 = 162 hoi4 = 6087 hoi4 = 9189 hoi4 = 6076 hoi4 = 2992 hoi4 = 6142 hoi4 = 3107 hoi4 = 11167 hoi4 = 11204 hoi4 = 9112 hoi4 = 6137 } # MANY-TO-MANY: Tornio, Rovaniemi -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 982 hoi4 = 11142 hoi4 = 6012 hoi4 = 6183 hoi4 = 9140 } # Pechenga -> land, land, land, land
-	link = { vic2 = 3685 vic2 = 3686 vic2 = 3687 hoi4 = 13115 hoi4 = 13114 hoi4 = 13109 hoi4 = 13108 hoi4 = 13111 hoi4 = 13112 hoi4 = 13113 hoi4 = 13110 hoi4 = 13104 hoi4 = 13105 hoi4 = 13103 hoi4 = 13106 hoi4 = 13107 hoi4 = 13100 hoi4 = 13101 hoi4 = 13102 } # MANY-TO-MANY: Saimaa, Päijänne, Nasijarv -> lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake
+	link = { vic2 = 3685 vic2 = 3686 vic2 = 3687 hoi4 = 13115 hoi4 = 13114 hoi4 = 13109 hoi4 = 13108 hoi4 = 13111 hoi4 = 13112 hoi4 = 13113 hoi4 = 13110 hoi4 = 13104 hoi4 = 13105 hoi4 = 13103 hoi4 = 13106 hoi4 = 13107 hoi4 = 13100 hoi4 = 13101 hoi4 = 13102 } # MANY-TO-MANY: Saimaa, Pï¿½ijï¿½nne, Nasijarv -> lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake
 	link = { vic2 = 2714 vic2 = 3688 hoi4 = 2332 } # Lake Ladoga, Lake Ilmen -> lake
 	link = { vic2 = 859 hoi4 = 849 hoi4 = 3879 } # Gallipoli -> land, land
 	link = { vic2 = 828 vic2 = 3302 vic2 = 3303 vic2 = 3470 hoi4 = 3893 hoi4 = 11842 } # MANY-TO-MANY: Adrianople, Kirklareli, Vasilikoz, Kesan -> land, land
@@ -1813,7 +1808,7 @@
 	link = { vic2 = 887 vic2 = 3293 hoi4 = 6976 hoi4 = 9886 hoi4 = 11853 hoi4 = 652 hoi4 = 6991 hoi4 = 789 } # MANY-TO-MANY: Erzurum, Bayburt -> land, land, land, land, land, land
 	link = { vic2 = 885 hoi4 = 12376 hoi4 = 10472 hoi4 = 4583 } # Kars -> land, land, land
 	link = { vic2 = 890 vic2 = 3536 vic2 = 3537 hoi4 = 7470 hoi4 = 6935 hoi4 = 864 } # MANY-TO-MANY: Van, Dogubeyazit, Mus -> land, land, land
-	link = { vic2 = 892 hoi4 = 1463 hoi4 = 12476 } # Hakkâri -> land, land
+	link = { vic2 = 892 hoi4 = 1463 hoi4 = 12476 } # Hakkï¿½ri -> land, land
 	link = { vic2 = 2414 vic2 = 3294 hoi4 = 12416 hoi4 = 4512 hoi4 = 12387 hoi4 = 7530 } # MANY-TO-MANY: Cizre, al-Malikiyah -> land, land, land, land
 	link = { vic2 = 893 vic2 = 3530 vic2 = 3533 vic2 = 3531 hoi4 = 11739 hoi4 = 10497 hoi4 = 11759 } # MANY-TO-MANY: Diyarbakir, Silvan, Kalan, Divrigi -> land, land, land
 	link = { vic2 = 891 hoi4 = 12318 hoi4 = 11880 hoi4 = 9858 hoi4 = 10399 } # Bitlis -> land, land, land, land
@@ -1840,7 +1835,7 @@
 	link = { vic2 = 865 hoi4 = 6864 hoi4 = 9887 } # Canakkale -> land, land
 	link = { vic2 = 864 hoi4 = 6912 hoi4 = 11778 hoi4 = 9799 hoi4 = 785 } # Karesi -> land, land, land, land
 	link = { vic2 = 863 vic2 = 3301 hoi4 = 947 hoi4 = 11867 hoi4 = 3786 hoi4 = 3851 hoi4 = 6871 } # MANY-TO-MANY: Bursa, Mudanya -> land, land, land, land, land
-	link = { vic2 = 2587 hoi4 = 3134 hoi4 = 3170 hoi4 = 116 hoi4 = 9179 hoi4 = 11196 hoi4 = 11117 hoi4 = 6157 hoi4 = 11183 hoi4 = 6117 hoi4 = 142 } # Kóla -> land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 2587 hoi4 = 3134 hoi4 = 3170 hoi4 = 116 hoi4 = 9179 hoi4 = 11196 hoi4 = 11117 hoi4 = 6157 hoi4 = 11183 hoi4 = 6117 hoi4 = 142 } # Kï¿½la -> land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 983 hoi4 = 6181 hoi4 = 3121 hoi4 = 9162 hoi4 = 3008 hoi4 = 6029 hoi4 = 86 hoi4 = 9115 hoi4 = 98 hoi4 = 9217 hoi4 = 9165 hoi4 = 9215 hoi4 = 11140 hoi4 = 6140 hoi4 = 9059 hoi4 = 6194 hoi4 = 3012 hoi4 = 9201 hoi4 = 11031 hoi4 = 178 hoi4 = 9039 hoi4 = 9203 hoi4 = 74 hoi4 = 11128 hoi4 = 15 hoi4 = 11088 } # Kandalaksha -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 984 hoi4 = 11096 hoi4 = 36 hoi4 = 11045 hoi4 = 9195 hoi4 = 3189 hoi4 = 176 hoi4 = 9198 hoi4 = 11181 hoi4 = 9123 hoi4 = 11085 hoi4 = 197 hoi4 = 9074 hoi4 = 6175 hoi4 = 3067 hoi4 = 9119 hoi4 = 9158 hoi4 = 6098 hoi4 = 11054 hoi4 = 80 hoi4 = 2998 hoi4 = 157 hoi4 = 11146 hoi4 = 11175 hoi4 = 3071 hoi4 = 6021 hoi4 = 3078 hoi4 = 9045 hoi4 = 94 hoi4 = 170 hoi4 = 134 hoi4 = 6096 } # Kem -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 2588 hoi4 = 3080 hoi4 = 9248 hoi4 = 3092 hoi4 = 11038 hoi4 = 9055 hoi4 = 6159 hoi4 = 3086 hoi4 = 140 hoi4 = 3130 hoi4 = 6102 } # Onega -> land, land, land, land, land, land, land, land, land, land
@@ -1852,7 +1847,7 @@
 	link = { vic2 = 997 hoi4 = 11202 hoi4 = 9120 hoi4 = 126 hoi4 = 9408 hoi4 = 104 hoi4 = 3053 hoi4 = 11097 hoi4 = 95 } # Gdov -> land, land, land, land, land, land, land, land
 	link = { vic2 = 1006 hoi4 = 6242 hoi4 = 6324 hoi4 = 415 hoi4 = 3310 hoi4 = 3333 hoi4 = 11259 hoi4 = 9353 hoi4 = 9254 hoi4 = 9331 hoi4 = 11304 hoi4 = 9319 hoi4 = 11392 } # Pskov -> land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1003 hoi4 = 117 hoi4 = 6154 hoi4 = 11109 hoi4 = 11072 hoi4 = 11139 hoi4 = 3072 hoi4 = 6035 hoi4 = 3110 hoi4 = 6086 hoi4 = 71 hoi4 = 11191 hoi4 = 9212 hoi4 = 6225 hoi4 = 320 hoi4 = 9234 hoi4 = 3089 } # Novgorod -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 946 hoi4 = 6371 hoi4 = 6326 hoi4 = 3219 hoi4 = 6249 hoi4 = 6220 hoi4 = 3267 } # Lépel -> land, land, land, land, land, land
+	link = { vic2 = 946 hoi4 = 6371 hoi4 = 6326 hoi4 = 3219 hoi4 = 6249 hoi4 = 6220 hoi4 = 3267 } # Lï¿½pel -> land, land, land, land, land, land
 	link = { vic2 = 718 hoi4 = 11370 hoi4 = 11216 hoi4 = 360 hoi4 = 386 hoi4 = 216 hoi4 = 294 } # Minsk -> land, land, land, land, land, land
 	link = { vic2 = 941 hoi4 = 11313 hoi4 = 3759 hoi4 = 304 hoi4 = 331 hoi4 = 215 } # Slutsk -> land, land, land, land, land
 	link = { vic2 = 942 hoi4 = 3203 hoi4 = 6232 hoi4 = 9554 hoi4 = 3507 hoi4 = 11453 hoi4 = 6556 hoi4 = 6319 hoi4 = 9249 hoi4 = 3293 } # Mozyr -> land, land, land, land, land, land, land, land, land
@@ -1866,10 +1861,10 @@
 	link = { vic2 = 961 hoi4 = 458 hoi4 = 11438 hoi4 = 3494 hoi4 = 11454 hoi4 = 488 hoi4 = 3468 hoi4 = 3452 hoi4 = 409 hoi4 = 434 hoi4 = 6597 } # Cherkassy -> land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 958 hoi4 = 525 hoi4 = 3543 hoi4 = 504 hoi4 = 11557 hoi4 = 489 } # Kiev -> land, land, land, land, land
 	link = { vic2 = 962 hoi4 = 3542 hoi4 = 6589 hoi4 = 546 hoi4 = 3568 hoi4 = 9506 hoi4 = 3480 hoi4 = 6532 hoi4 = 6458 hoi4 = 582 hoi4 = 9543 hoi4 = 11489 hoi4 = 6508 hoi4 = 9477 hoi4 = 6565 hoi4 = 522 hoi4 = 11553 hoi4 = 9566 hoi4 = 3225 hoi4 = 238 } # Chernigov -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
-	link = { vic2 = 949 hoi4 = 9288 hoi4 = 9342 hoi4 = 11355 hoi4 = 6344 } # Gómel -> land, land, land, land
+	link = { vic2 = 949 hoi4 = 9288 hoi4 = 9342 hoi4 = 11355 hoi4 = 6344 } # Gï¿½mel -> land, land, land, land
 	link = { vic2 = 1016 hoi4 = 3335 hoi4 = 398 hoi4 = 6305 hoi4 = 3390 hoi4 = 6252 hoi4 = 3226 hoi4 = 9301 hoi4 = 3364 hoi4 = 343 hoi4 = 315 hoi4 = 11229 hoi4 = 11298 hoi4 = 11325 hoi4 = 371 } # Klintsy -> land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 948 hoi4 = 6292 hoi4 = 342 hoi4 = 9289 hoi4 = 3378 hoi4 = 6373 hoi4 = 3350 hoi4 = 11322 } # Mogilyov -> land, land, land, land, land, land, land
-	link = { vic2 = 944 hoi4 = 9247 hoi4 = 289 hoi4 = 6354 hoi4 = 11271 hoi4 = 6233 hoi4 = 9371 hoi4 = 9396 hoi4 = 11383 hoi4 = 11230 } # Órsha -> land, land, land, land, land, land, land, land, land
+	link = { vic2 = 944 hoi4 = 9247 hoi4 = 289 hoi4 = 6354 hoi4 = 11271 hoi4 = 6233 hoi4 = 9371 hoi4 = 9396 hoi4 = 11383 hoi4 = 11230 } # ï¿½rsha -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 943 hoi4 = 306 hoi4 = 11290 hoi4 = 223 hoi4 = 9351 hoi4 = 3278 hoi4 = 236 hoi4 = 11336 hoi4 = 3297 hoi4 = 3210 hoi4 = 3362 hoi4 = 6387 hoi4 = 9399 } # Smolensk -> land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 945 hoi4 = 11241 hoi4 = 9323 hoi4 = 323 hoi4 = 11220 hoi4 = 3331 hoi4 = 9241 } # Vitebsk -> land, land, land, land, land, land
 	link = { vic2 = 1007 hoi4 = 354 hoi4 = 6293 hoi4 = 11353 hoi4 = 3247 hoi4 = 3313 hoi4 = 6273 hoi4 = 11272 hoi4 = 6400 hoi4 = 9287 hoi4 = 3235 hoi4 = 3344 hoi4 = 248 hoi4 = 11234 hoi4 = 207 hoi4 = 387 hoi4 = 9386 } # Velikiye Luki -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
@@ -1887,11 +1882,11 @@
 	link = { vic2 = 972 hoi4 = 11437 hoi4 = 11422 hoi4 = 9419 hoi4 = 9433 hoi4 = 6423 } # Yekaterinoslav -> land, land, land, land, land
 	link = { vic2 = 965 hoi4 = 568 hoi4 = 737 hoi4 = 721 hoi4 = 9712 } # Kherson -> land, land, land, land
 	link = { vic2 = 973 hoi4 = 6596 hoi4 = 11700 hoi4 = 6771 hoi4 = 767 hoi4 = 3573 hoi4 = 588 } # Melitopol -> land, land, land, land, land, land
-	link = { vic2 = 964 vic2 = 3437 vic2 = 3436 hoi4 = 11649 hoi4 = 705 hoi4 = 6724 hoi4 = 3722 hoi4 = 9718 } # MANY-TO-MANY: Simferopol, Dzhankóy, Yevpatoriya -> land, land, land, land, land
-	link = { vic2 = 967 vic2 = 3438 vic2 = 3439 hoi4 = 3686 hoi4 = 6704 hoi4 = 9677 } # MANY-TO-MANY: Sevastopol, Yálta, Feodosiya -> land, land, land
+	link = { vic2 = 964 vic2 = 3437 vic2 = 3436 hoi4 = 11649 hoi4 = 705 hoi4 = 6724 hoi4 = 3722 hoi4 = 9718 } # MANY-TO-MANY: Simferopol, Dzhankï¿½y, Yevpatoriya -> land, land, land, land, land
+	link = { vic2 = 967 vic2 = 3438 vic2 = 3439 hoi4 = 3686 hoi4 = 6704 hoi4 = 9677 } # MANY-TO-MANY: Sevastopol, Yï¿½lta, Feodosiya -> land, land, land
 	link = { vic2 = 966 hoi4 = 9680 } # Kerch -> land
 	link = { vic2 = 1049 vic2 = 3392 hoi4 = 6741 hoi4 = 11668 hoi4 = 11729 hoi4 = 3760 hoi4 = 717 hoi4 = 9663 hoi4 = 3698 hoi4 = 719 } # MANY-TO-MANY: Anapa, Gelendzhik -> land, land, land, land, land, land, land, land
-	link = { vic2 = 3683 hoi4 = 3531 hoi4 = 11461 hoi4 = 6530 hoi4 = 502 hoi4 = 3466 hoi4 = 6474 hoi4 = 3479 } # Bakhmut -> land, land, land, land, land, land, land
+	link = { vic2 = 3683 hoi4 = 3987 hoi4 = 9983 hoi4 = 10082 } # Tozeur -> land, land, land
 	link = { vic2 = 976 hoi4 = 6420 hoi4 = 3421 hoi4 = 6776 hoi4 = 3449 hoi4 = 6493 } # Mariupol -> land, land, land, land, land
 	link = { vic2 = 975 hoi4 = 9729 hoi4 = 9571 hoi4 = 3767 hoi4 = 429 hoi4 = 3399 hoi4 = 11405 } # Berdyansk -> land, land, land, land, land, land
 	link = { vic2 = 974 hoi4 = 11452 hoi4 = 453 hoi4 = 472 hoi4 = 486 } # Aleksandrovsk -> land, land, land, land
@@ -1933,7 +1928,7 @@
 	link = { vic2 = 1107 hoi4 = 4473 hoi4 = 12434 } # Lankaran -> land, land
 	link = { vic2 = 1102 vic2 = 3386 hoi4 = 7661 hoi4 = 1536 hoi4 = 7495 hoi4 = 4614 } # MANY-TO-MANY: Baku, Shamakhi -> land, land, land, land
 	link = { vic2 = 1103 vic2 = 3385 hoi4 = 4458 hoi4 = 4545 } # MANY-TO-MANY: Siyazen, Quba -> land, land
-	link = { vic2 = 2779 vic2 = 3630 vic2 = 3640 hoi4 = 1271 hoi4 = 1050 hoi4 = 843 hoi4 = 1496 } # MANY-TO-MANY: Caspian Sea, Garabogazköi Basin, Lake Sevan -> lake, lake, lake, lake
+	link = { vic2 = 2779 vic2 = 3630 vic2 = 3640 hoi4 = 1271 hoi4 = 1050 hoi4 = 843 hoi4 = 1496 } # MANY-TO-MANY: Caspian Sea, Garabogazkï¿½i Basin, Lake Sevan -> lake, lake, lake, lake
 	link = { vic2 = 1052 vic2 = 3384 vic2 = 3387 hoi4 = 1450 hoi4 = 3711 hoi4 = 7624 hoi4 = 4463 hoi4 = 9645 } # MANY-TO-MANY: Derbent, Kurakh, Urkarakh -> land, land, land, land, land
 	link = { vic2 = 1053 vic2 = 3388 vic2 = 3389 vic2 = 3390 vic2 = 3429 vic2 = 3316 vic2 = 3532 hoi4 = 6689 hoi4 = 7554 hoi4 = 1455 hoi4 = 3668 hoi4 = 6701 } # MANY-TO-MANY: Gunib, Petrovsk, al-Qa'im, Grozny, Telavi, Ilisu, Sinjar -> land, land, land, land, land
 	link = { vic2 = 1057 hoi4 = 700 hoi4 = 6748 hoi4 = 6730 hoi4 = 3682 hoi4 = 728 } # Kizylyar -> land, land, land, land, land
@@ -2014,7 +2009,7 @@
 	link = { vic2 = 1195 hoi4 = 1459 } # Tashkent -> land
 	link = { vic2 = 1199 hoi4 = 7775 hoi4 = 4629 hoi4 = 7682 } # Samarkand -> land, land, land
 	link = { vic2 = 1200 hoi4 = 10671 hoi4 = 7639 hoi4 = 1573 hoi4 = 12722 hoi4 = 12239 } # Qarshi -> land, land, land, land, land
-	link = { vic2 = 1206 hoi4 = 1632 hoi4 = 9605 hoi4 = 756 } # Çärjew -> land, land, land
+	link = { vic2 = 1206 hoi4 = 1632 hoi4 = 9605 hoi4 = 756 } # ï¿½ï¿½rjew -> land, land, land
 	link = { vic2 = 1207 vic2 = 3519 vic2 = 3521 vic2 = 3520 vic2 = 3522 hoi4 = 12250 hoi4 = 1384 hoi4 = 10205 hoi4 = 12218 hoi4 = 7224 hoi4 = 4542 hoi4 = 1216 } # MANY-TO-MANY: Dushanbe Qurghon, Kulab, Qala-i Khumb, Gharm, Hissar -> land, land, land, land, land, land, land
 	link = { vic2 = 1201 hoi4 = 1919 hoi4 = 11687 hoi4 = 10187 hoi4 = 12430 } # Khojand -> land, land, land, land
 	link = { vic2 = 1203 hoi4 = 2058 hoi4 = 12581 hoi4 = 1483 } # Osh -> land, land, land
@@ -2112,7 +2107,7 @@
 	link = { vic2 = 905 hoi4 = 10087 hoi4 = 1088 } # Latakia -> land, land
 	link = { vic2 = 914 vic2 = 912 vic2 = 3361 hoi4 = 1108 } # Trablos, Baalbeck, Byblos -> land
 	link = { vic2 = 913 hoi4 = 792 } # Beirut -> land
-	link = { vic2 = 915 vic2 = 3360 hoi4 = 11919 } # Sidon, Puerto Carreño -> land
+	link = { vic2 = 915 vic2 = 3360 hoi4 = 11919 } # Sidon, Puerto Carreï¿½o -> land
 	link = { vic2 = 923 hoi4 = 10106 hoi4 = 10804 hoi4 = 1938 hoi4 = 1600 } # Mosul -> land, land, land, land
 	link = { vic2 = 924 hoi4 = 10811 hoi4 = 3916 hoi4 = 5014 } # Zakho -> land, land, land
 	link = { vic2 = 925 hoi4 = 6826 hoi4 = 8123 } # Sulaymania -> land, land
@@ -2120,8 +2115,8 @@
 	link = { vic2 = 930 hoi4 = 7977 hoi4 = 78 } # Kut -> land, land
 	link = { vic2 = 933 hoi4 = 2004 hoi4 = 12726 } # Nasiriyya -> land, land
 	link = { vic2 = 932 hoi4 = 2089 } # Basra -> land
-	link = { vic2 = 935 hoi4 = 8085 } # Kuwait -> land
-	link = { vic2 = 934 vic2 = 3404 vic2 = 3292 hoi4 = 12879 hoi4 = 8001 hoi4 = 10744 hoi4 = 10876 hoi4 = 7994 } # MANY-TO-MANY: Diwaniyah, al-Salman, Fallujah -> land, land, land, land, land
+	link = { vic2 = 935 hoi4 = 8085 hoi4 = 13366 hoi4 = 13367 } # Kuwait -> land
+	link = { vic2 = 934 vic2 = 3404 vic2 = 3689 vic2 = 3292 hoi4 = 12879 hoi4 = 8001 hoi4 = 10744 hoi4 = 10876 hoi4 = 7994 hoi4 = 13368 } # MANY-TO-MANY: Diwaniyah, al-Salman, Fallujah -> land, land, land, land, land
 	link = { vic2 = 926 hoi4 = 2097 hoi4 = 12046 } # Baghdad -> land, land
 	link = { vic2 = 929 hoi4 = 12839 } # Karbala -> land
 	link = { vic2 = 927 hoi4 = 12372 hoi4 = 3795 } # Samarra -> land, land
@@ -2140,7 +2135,7 @@
 	link = { vic2 = 1154 hoi4 = 1033 hoi4 = 12101 hoi4 = 2095 hoi4 = 8092 } # Tabuk -> land, land, land, land
 	link = { vic2 = 1156 vic2 = 2639 hoi4 = 10901 hoi4 = 8101 hoi4 = 10815 hoi4 = 12455 hoi4 = 2027 hoi4 = 5099 hoi4 = 7970 } # MANY-TO-MANY: Kaf, al-Qurayyat -> land, land, land, land, land, land, land
 	link = { vic2 = 1158 hoi4 = 5058 hoi4 = 4974 hoi4 = 12749 } # al-Nefud -> land, land, land
-	link = { vic2 = 1163 vic2 = 3278 hoi4 = 1955 hoi4 = 10850 hoi4 = 12702 } # MANY-TO-MANY: Qatif, Manifa -> land, land, land
+	link = { vic2 = 1163 vic2 = 3690 vic2 = 3278 hoi4 = 1955 hoi4 = 10850 hoi4 = 12702 } # MANY-TO-MANY: Qatif, Manifa -> land, land, land
 	link = { vic2 = 1160 hoi4 = 5027 hoi4 = 2057 hoi4 = 4968 hoi4 = 10892 hoi4 = 10923 } # Hail -> land, land, land, land, land
 	link = { vic2 = 1153 hoi4 = 7934 hoi4 = 10835 hoi4 = 12758 hoi4 = 4981 hoi4 = 10748 } # Medina -> land, land, land, land, land
 	link = { vic2 = 1152 hoi4 = 12883 hoi4 = 2033 } # Jeddah -> land, land
@@ -2153,8 +2148,8 @@
 	link = { vic2 = 1164 hoi4 = 5024 hoi4 = 10791 } # Hufuf -> land, land
 	link = { vic2 = 1162 hoi4 = 13313 } # Bahrain -> land
 	link = { vic2 = 1165 hoi4 = 8051 } # Doha -> land
-	link = { vic2 = 1167 vic2 = 3515 hoi4 = 2048 hoi4 = 8108 hoi4 = 7960 } # MANY-TO-MANY: Abu Dhabi, Dubai -> land, land, land
-	link = { vic2 = 1168 hoi4 = 10904 } # Sharjah -> land
+	link = { vic2 = 1167 vic2 = 3515 vic2 = 3691 hoi4 = 2048 hoi4 = 8108 hoi4 = 7960 } # MANY-TO-MANY: Abu Dhabi, Dubai -> land, land, land
+	link = { vic2 = 1168 hoi4 = 10904 hoi4 = 13369 } # Sharjah -> land
 	link = { vic2 = 1169 vic2 = 2664 hoi4 = 4993 } # Sohar, al-Khasab -> land
 	link = { vic2 = 1170 hoi4 = 5049 } # Nizwa -> land
 	link = { vic2 = 1166 hoi4 = 10760 } # Muscat -> land
@@ -2165,9 +2160,9 @@
 	link = { vic2 = 1173 vic2 = 3273 hoi4 = 2029 hoi4 = 4976 } # MANY-TO-MANY: Mukalla, Rumah -> land, land
 	link = { vic2 = 1177 hoi4 = 8000 } # Socotra -> land
 	link = { vic2 = 1178 vic2 = 1179 hoi4 = 10840 hoi4 = 1920 hoi4 = 4924 } # MANY-TO-MANY: Sana'a, al-Hudaydah -> land, land, land
-	link = { vic2 = 1180 hoi4 = 10752 hoi4 = 1973 } # Marib -> land, land
+	link = { vic2 = 1180 vic2 = 3692 hoi4 = 10752 hoi4 = 1973 } # Marib -> land, land
 	link = { vic2 = 1412 vic2 = 3572 hoi4 = 5074 } # Aden, Lahij -> land
-	link = { vic2 = 1176 hoi4 = 12821 } # Bayda -> land
+	link = { vic2 = 1176 hoi4 = 12821 hoi4 = 13374 } # Bayda -> land
 	link = { vic2 = 1681 hoi4 = 10013 } # Wazzan -> land
 	link = { vic2 = 1685 hoi4 = 10070 hoi4 = 1194 } # ar-Ribat -> land, land
 	link = { vic2 = 1682 hoi4 = 4084 hoi4 = 1079 hoi4 = 7100 } # Miknas -> land, land, land
@@ -2197,12 +2192,12 @@
 	link = { vic2 = 1706 hoi4 = 1013 hoi4 = 9964 hoi4 = 11923 } # Mustaghanim -> land, land, land
 	link = { vic2 = 1703 hoi4 = 12760 hoi4 = 4146 } # al-Madiya -> land, land
 	link = { vic2 = 1713 hoi4 = 9960 hoi4 = 4018 hoi4 = 12020 hoi4 = 7040 hoi4 = 1128 hoi4 = 7149 hoi4 = 7033 } # al-Aghwat -> land, land, land, land, land, land, land
-	link = { vic2 = 1700 hoi4 = 1145 hoi4 = 11939 } # Béjaïa -> land, land
+	link = { vic2 = 1700 hoi4 = 1145 hoi4 = 11939 } # Bï¿½jaï¿½a -> land, land
 	link = { vic2 = 1702 hoi4 = 4131 hoi4 = 13077 hoi4 = 7065 } # Satif -> land, land, land
 	link = { vic2 = 1717 vic2 = 1813 vic2 = 1701 hoi4 = 7166 hoi4 = 4046 hoi4 = 10078 hoi4 = 12051 } # MANY-TO-MANY: Bouira, Tizi Ouzou, Bougie -> land, land, land, land
 	link = { vic2 = 1708 hoi4 = 11953 hoi4 = 9976 hoi4 = 1058 } # Qacentina -> land, land, land
 	link = { vic2 = 1710 hoi4 = 12034 hoi4 = 1141 hoi4 = 10059 } # Tibeskert -> land, land, land
-	link = { vic2 = 1726 vic2 = 1721 vic2 = 1709 hoi4 = 4163 hoi4 = 9994 hoi4 = 1160 hoi4 = 7081 } # MANY-TO-MANY: Binzart, al-Taarif, Bône -> land, land, land, land
+	link = { vic2 = 1726 vic2 = 1721 vic2 = 1709 hoi4 = 4163 hoi4 = 9994 hoi4 = 1160 hoi4 = 7081 } # MANY-TO-MANY: Binzart, al-Taarif, Bï¿½ne -> land, land, land, land
 	link = { vic2 = 1725 hoi4 = 11969 hoi4 = 7180 hoi4 = 10091 } # Tunis -> land, land, land
 	link = { vic2 = 1727 hoi4 = 4061 hoi4 = 1046 hoi4 = 7077 hoi4 = 1037 hoi4 = 11935 } # Gafsa -> land, land, land, land, land
 	link = { vic2 = 1728 hoi4 = 11921 hoi4 = 4129 hoi4 = 7162 hoi4 = 10026 } # Sfax -> land, land, land, land
@@ -2292,7 +2287,7 @@
 	link = { vic2 = 1974 hoi4 = 8207 } # Mayumbe -> land
 	link = { vic2 = 1981 hoi4 = 6008 hoi4 = 3109 } # Impfondo -> land, land
 	link = { vic2 = 1980 hoi4 = 2192 } # Djambala -> land
-	link = { vic2 = 1977 vic2 = 1983 hoi4 = 8193 } # Nkuna, Boma -> land
+	link = { vic2 = 1977 vic2 = 1983 hoi4 = 8193 hoi4 = 13365 } # Nkuna, Boma -> land
 	link = { vic2 = 2624 vic2 = 1978 hoi4 = 12975 } # Loango, Madingou -> land
 	link = { vic2 = 1731 hoi4 = 1149 } # Tarabulus -> land
 	link = { vic2 = 1733 hoi4 = 12039 hoi4 = 1189 hoi4 = 4194 hoi4 = 7209 hoi4 = 9980 } # Misratah -> land, land, land, land, land
@@ -2369,8 +2364,8 @@
 	link = { vic2 = 1911 vic2 = 1910 hoi4 = 12787 } # Kintampo, Kumasi -> land
 	link = { vic2 = 1912 hoi4 = 8096 } # Wa -> land
 	link = { vic2 = 1913 vic2 = 1916 hoi4 = 8039 } # Tamale, Yendi -> land
-	link = { vic2 = 1954 hoi4 = 13015 } # São Tomé -> land
-	link = { vic2 = 1955 hoi4 = 1903 } # Fernando Pó -> land
+	link = { vic2 = 1954 hoi4 = 13015 } # Sï¿½o Tomï¿½ -> land
+	link = { vic2 = 1955 hoi4 = 1903 } # Fernando Pï¿½ -> land
 	link = { vic2 = 1973 hoi4 = 8244 } # Bata -> land
 	link = { vic2 = 1923 vic2 = 1926 vic2 = 1924 hoi4 = 2050 } # Lagos, Ibadan, Abeokuta -> land
 	link = { vic2 = 1925 hoi4 = 12731 } # Oyo Ile -> land
@@ -2409,7 +2404,6 @@
 	link = { vic2 = 3596 hoi4 = 2009 hoi4 = 13243 } # Asosa -> land, land
 	link = { vic2 = 3595 hoi4 = 13244 hoi4 = 13245 } # Illuabor -> land, land
 	link = { vic2 = 1864 hoi4 = 8019 hoi4 = 8062 hoi4 = 13247 hoi4 = 13246 } # Borana -> land, land, land, land
-	link = { vic2 = 1862 } # Kythira -> DROPPED
 	link = { vic2 = 3591 hoi4 = 7912 } # Kaffa -> land
 	link = { vic2 = 1860 hoi4 = 10734 } # Sidama -> land
 	link = { vic2 = 1861 hoi4 = 13239 } # Habro -> land
@@ -2442,8 +2436,8 @@
 	link = { vic2 = 3551 vic2 = 3610 hoi4 = 7133 } # Lake Mwitanzige, Wadelai -> land
 	link = { vic2 = 2019 hoi4 = 12989 } # Entebbe -> land
 	link = { vic2 = 2020 hoi4 = 7088 hoi4 = 3854 } # Mbarara -> land, land
-	link = { vic2 = 2034 hoi4 = 9962 } # Kigali -> land
-	link = { vic2 = 2035 hoi4 = 2220 } # Usumbura -> land
+	link = { vic2 = 2034 hoi4 = 9962 hoi4 = 13364 } # Kigali -> land
+	link = { vic2 = 2035 hoi4 = 2220 hoi4 = 13363 } # Usumbura -> land
 	link = { vic2 = 2044 vic2 = 3674 hoi4 = 4171 hoi4 = 10932 } # MANY-TO-MANY: Mwanza, Bukoba -> land, land
 	link = { vic2 = 2047 hoi4 = 2206 hoi4 = 11017 hoi4 = 5224 } # Arusha -> land, land, land
 	link = { vic2 = 2037 hoi4 = 8183 } # Tanga -> land
@@ -2460,7 +2454,7 @@
 	link = { vic2 = 1995 hoi4 = 7931 hoi4 = 12824 hoi4 = 10883 hoi4 = 12741 } # Gemena -> land, land, land, land
 	link = { vic2 = 1996 hoi4 = 1950 hoi4 = 12808 hoi4 = 2073 hoi4 = 12847 } # Kisangani -> land, land, land, land
 	link = { vic2 = 1997 hoi4 = 12783 hoi4 = 2154 hoi4 = 6027 } # Mungbane -> land, land, land
-	link = { vic2 = 1993 hoi4 = 988 hoi4 = 10071 hoi4 = 7219 } # Irebu -> land, land, land
+	link = { vic2 = 1993 hoi4 = 988 hoi4 = 10071 hoi4 = 7219 hoi4 = 13370 } # Irebu -> land, land, land
 	link = { vic2 = 1994 hoi4 = 8016 hoi4 = 12775 } # Nsheng -> land, land
 	link = { vic2 = 1992 hoi4 = 8048 hoi4 = 10951 } # Basoko -> land, land
 	link = { vic2 = 1991 hoi4 = 1181 hoi4 = 4941 } # Rusozi -> land, land
@@ -2474,14 +2468,14 @@
 	link = { vic2 = 3238 vic2 = 3104 hoi4 = 13173 hoi4 = 2255 } # MANY-TO-MANY: Lake Mweru, Lake Nyasa -> lake, lake
 	link = { vic2 = 1987 vic2 = 3296 hoi4 = 191 hoi4 = 4515 hoi4 = 1817 } # MANY-TO-MANY: Likasi, Lubumbashi -> land, land, land
 	link = { vic2 = 2001 hoi4 = 8219 } # Mbanza -> land
-	link = { vic2 = 2010 hoi4 = 7548 } # Saurimo -> land
+	link = { vic2 = 2010 hoi4 = 7548 hoi4 = 13371 } # Saurimo -> land
 	link = { vic2 = 2011 hoi4 = 8054 } # Kubanda -> land
-	link = { vic2 = 1999 vic2 = 2002 hoi4 = 8248 hoi4 = 5158 } # MANY-TO-MANY: Luanda, Quibala -> land, land
+	link = { vic2 = 1999 vic2 = 2002 hoi4 = 8248 hoi4 = 5158 hoi4 = 13373 } # MANY-TO-MANY: Luanda, Quibala -> land, land
 	link = { vic2 = 2009 hoi4 = 12981 } # Malanje -> land
 	link = { vic2 = 2003 hoi4 = 12958 } # Benguela -> land
-	link = { vic2 = 2004 hoi4 = 12985 } # Moçâmedes -> land
+	link = { vic2 = 2004 hoi4 = 12985 } # Moï¿½ï¿½medes -> land
 	link = { vic2 = 2005 hoi4 = 8202 hoi4 = 8138 } # Huambo -> land, land
-	link = { vic2 = 2006 hoi4 = 10966 hoi4 = 2126 } # Kuito -> land, land
+	link = { vic2 = 2006 hoi4 = 10966 hoi4 = 2126 hoi4 = 13372 } # Kuito -> land, land
 	link = { vic2 = 2008 hoi4 = 12391 } # Ondjiva -> land
 	link = { vic2 = 2007 hoi4 = 4735 hoi4 = 1552 } # Mavinga -> land, land
 	link = { vic2 = 2017 hoi4 = 10594 } # Mwansabombwe -> land
@@ -2543,7 +2537,7 @@
 	link = { vic2 = 2057 hoi4 = 2120 } # Sofala -> land
 	link = { vic2 = 2059 hoi4 = 12971 } # Quelimane -> land
 	link = { vic2 = 2061 hoi4 = 5164 } # Angoche -> land
-	link = { vic2 = 2060 hoi4 = 2123 } # Moçambique -> land
+	link = { vic2 = 2060 hoi4 = 2123 } # Moï¿½ambique -> land
 	link = { vic2 = 2065 vic2 = 2064 hoi4 = 2180 } # Milange, Nampula -> land
 	link = { vic2 = 2063 vic2 = 3678 hoi4 = 2202 hoi4 = 2217 } # MANY-TO-MANY: Ibo, Pemba -> land, land
 	link = { vic2 = 2581 hoi4 = 10972 hoi4 = 2159 } # Chiconono -> land, land
@@ -2561,7 +2555,7 @@
 	link = { vic2 = 2117 hoi4 = 2200 hoi4 = 8246 } # Ampanihy -> land, land
 	link = { vic2 = 2126 hoi4 = 13017 hoi4 = 2165 } # Bourbon -> land, land
 	link = { vic2 = 2125 hoi4 = 13018 } # Mauritius -> land
-	link = { vic2 = 2128 vic2 = 3414 hoi4 = 13019 } # Diego Garcia, Îles Kerguelen -> land
+	link = { vic2 = 2128 vic2 = 3414 hoi4 = 13019 } # Diego Garcia, ï¿½les Kerguelen -> land
 	link = { vic2 = 3232 hoi4 = 13120 } # Lake Urmia -> lake
 	link = { vic2 = 1109 vic2 = 3504 hoi4 = 1636 hoi4 = 4755 } # MANY-TO-MANY: Khvoy, Marand -> land, land
 	link = { vic2 = 1110 hoi4 = 7604 hoi4 = 1822 } # Chihriq -> land, land
@@ -2763,7 +2757,7 @@
 	link = { vic2 = 1488 hoi4 = 5076 hoi4 = 12596 hoi4 = 1698 hoi4 = 12820 hoi4 = 1778 hoi4 = 7971 hoi4 = 2028 hoi4 = 5100 } # Kanchow -> land, land, land, land, land, land, land, land
 	link = { vic2 = 1556 hoi4 = 10834 hoi4 = 7997 hoi4 = 10796 hoi4 = 10865 hoi4 = 12890 } # Golmot -> land, land, land, land, land
 	link = { vic2 = 3234 hoi4 = 13146 } # Tsinghai Lake -> lake
-	link = { vic2 = 1557 hoi4 = 10750 hoi4 = 12846 hoi4 = 4536 hoi4 = 12815 hoi4 = 11448 hoi4 = 7270 hoi4 = 10490 hoi4 = 2053 hoi4 = 2099 } # Sining -> land, land, land, land, land, land, land, land, land
+	link = { vic2 = 1557 hoi4 = 10750 hoi4 = 12846 hoi4 = 4536 hoi4 = 12815 hoi4 = 11448 hoi4 = 7270 hoi4 = 10490 hoi4 = 2053 hoi4 = 2099 hoi4 = 13380 hoi4 = 13381 } # Sining -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 2607 hoi4 = 1943 hoi4 = 2074 hoi4 = 10315 hoi4 = 12864 hoi4 = 10885 } # Charklik -> land, land, land, land, land
 	link = { vic2 = 1597 hoi4 = 1703 hoi4 = 4682 hoi4 = 4828 hoi4 = 7949 hoi4 = 12119 } # Aksu -> land, land, land, land, land
 	link = { vic2 = 1208 vic2 = 3518 hoi4 = 12805 hoi4 = 10417 hoi4 = 8027 } # MANY-TO-MANY: Murghob, Qaleh-ye Wamar -> land, land, land
@@ -2908,8 +2902,8 @@
 	link = { vic2 = 1485 vic2 = 2406 hoi4 = 1091 hoi4 = 12068 } # MANY-TO-MANY: Tainan, Penghu -> land, land
 	link = { vic2 = 2562 hoi4 = 4096 hoi4 = 12027 hoi4 = 1175 hoi4 = 11914 hoi4 = 9955 } # Taitung -> land, land, land, land, land
 	link = { vic2 = 2681 hoi4 = 7186 hoi4 = 7214 hoi4 = 11959 } # Taipeh -> land, land, land
-	link = { vic2 = 1481 hoi4 = 1150 } # Lüshun -> land
-	link = { vic2 = 1613 vic2 = 3663 hoi4 = 3900 hoi4 = 1052 hoi4 = 3830 hoi4 = 900 hoi4 = 881 hoi4 = 6969 hoi4 = 3955 hoi4 = 9768 hoi4 = 6937 hoi4 = 11801 hoi4 = 10331 hoi4 = 814 hoi4 = 9905 hoi4 = 3814 hoi4 = 6898 hoi4 = 934 hoi4 = 6852 hoi4 = 4514 hoi4 = 9927 hoi4 = 11855 hoi4 = 3881 hoi4 = 9873 hoi4 = 7633 hoi4 = 972 hoi4 = 7575 hoi4 = 3978 hoi4 = 10429 hoi4 = 1508 hoi4 = 10426 hoi4 = 3828 } # MANY-TO-MANY: Chengte, Tangshan -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
+	link = { vic2 = 1481 hoi4 = 1150 } # Lï¿½shun -> land
+	link = { vic2 = 1613 vic2 = 3663 hoi4 = 3900 hoi4 = 1052 hoi4 = 3830 hoi4 = 900 hoi4 = 881 hoi4 = 6969 hoi4 = 3955 hoi4 = 9768 hoi4 = 6937 hoi4 = 11801 hoi4 = 10331 hoi4 = 814 hoi4 = 9905 hoi4 = 3814 hoi4 = 6898 hoi4 = 934 hoi4 = 6852 hoi4 = 4514 hoi4 = 9927 hoi4 = 11855 hoi4 = 3881 hoi4 = 9873 hoi4 = 7633 hoi4 = 972 hoi4 = 7575 hoi4 = 3978 hoi4 = 10429 hoi4 = 1508 hoi4 = 10426 hoi4 = 3828 hoi4 = 13379 } # MANY-TO-MANY: Chengte, Tangshan -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1480 hoi4 = 11815 hoi4 = 9835 hoi4 = 3934 hoi4 = 9788 hoi4 = 6837 hoi4 = 11764 hoi4 = 11886 hoi4 = 6893 } # Chinchow -> land, land, land, land, land, land, land, land
 	link = { vic2 = 1479 hoi4 = 11771 hoi4 = 836 hoi4 = 892 hoi4 = 9781 hoi4 = 987 hoi4 = 6951 hoi4 = 846 hoi4 = 11808 hoi4 = 6868 hoi4 = 9885 hoi4 = 6804 hoi4 = 6910 hoi4 = 3849 hoi4 = 3895 hoi4 = 3839 hoi4 = 6860 hoi4 = 3970 hoi4 = 6981 hoi4 = 9854 hoi4 = 6918 hoi4 = 3783 hoi4 = 6851 hoi4 = 964 } # Mukden -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1533 hoi4 = 9831 hoi4 = 11836 hoi4 = 3877 hoi4 = 1638 hoi4 = 11903 hoi4 = 12478 hoi4 = 12469 hoi4 = 12337 hoi4 = 1499 hoi4 = 930 hoi4 = 4642 hoi4 = 4633 hoi4 = 4503 hoi4 = 7582 hoi4 = 1645 hoi4 = 4506 hoi4 = 4561 hoi4 = 12485 hoi4 = 1502 hoi4 = 1627 hoi4 = 7812 hoi4 = 1558 } # Tongliao -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land
@@ -2980,8 +2974,8 @@
 	link = { vic2 = 1678 vic2 = 3645 hoi4 = 11932 hoi4 = 10124 } # MANY-TO-MANY: Okinawa, Sakishima -> land, land
 	link = { vic2 = 2525 vic2 = 1654 vic2 = 3573 hoi4 = 13025 } # Marcus, Bonin, Izu -> land
 	link = { vic2 = 2524 hoi4 = 13026 } # Wake -> land
-	link = { vic2 = 2521 hoi4 = 3995 hoi4 = 13024 hoi4 = 13023 } # Saipán -> land, land, land
-	link = { vic2 = 2517 hoi4 = 12140 } # Guaján -> land
+	link = { vic2 = 2521 hoi4 = 3995 hoi4 = 13024 hoi4 = 13023 } # Saipï¿½n -> land, land, land
+	link = { vic2 = 2517 hoi4 = 12140 } # Guajï¿½n -> land
 	link = { vic2 = 1373 hoi4 = 1157 hoi4 = 7093 hoi4 = 9948 hoi4 = 7015 } # Lang Son -> land, land, land, land
 	link = { vic2 = 1371 hoi4 = 12008 hoi4 = 1073 hoi4 = 7518 hoi4 = 12065 } # Cao Bang -> land, land, land, land
 	link = { vic2 = 1372 hoi4 = 4529 hoi4 = 10075 hoi4 = 12319 hoi4 = 10103 hoi4 = 12075 } # Son La -> land, land, land, land, land
@@ -2995,14 +2989,14 @@
 	link = { vic2 = 1361 hoi4 = 1520 hoi4 = 4260 hoi4 = 10326 hoi4 = 10195 hoi4 = 4539 } # Savannakhet -> land, land, land, land, land
 	link = { vic2 = 1375 hoi4 = 4379 } # Hue -> land
 	link = { vic2 = 1362 hoi4 = 12210 hoi4 = 1374 hoi4 = 10238 hoi4 = 7426 hoi4 = 4554 hoi4 = 1577 } # Salavan -> land, land, land, land, land, land
-	link = { vic2 = 1363 hoi4 = 1592 hoi4 = 1563 } # Pakse -> land, land
+	link = { vic2 = 1363 hoi4 = 1592 hoi4 = 1563 hoi4 = 13411 } # Pakse -> land, land
 	link = { vic2 = 1377 hoi4 = 10309 hoi4 = 7229 hoi4 = 10137 hoi4 = 4255 } # Da Nang -> land, land, land, land
 	link = { vic2 = 1379 hoi4 = 4334 hoi4 = 1300 hoi4 = 4405 } # Qui Nhon -> land, land, land
 	link = { vic2 = 1378 hoi4 = 1400 hoi4 = 4363 hoi4 = 1248 hoi4 = 1328 hoi4 = 10180 hoi4 = 7380 hoi4 = 1605 hoi4 = 12109 hoi4 = 10162 } # Pleiku -> land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1381 hoi4 = 10232 hoi4 = 12204 hoi4 = 1285 hoi4 = 7271 hoi4 = 12176 hoi4 = 7347 hoi4 = 7238 } # Dong Quai -> land, land, land, land, land, land, land
 	link = { vic2 = 1380 hoi4 = 4401 hoi4 = 12232 } # Saigon -> land, land
 	link = { vic2 = 1383 hoi4 = 7331 hoi4 = 4341 hoi4 = 7303 hoi4 = 1423 } # Vinhlong -> land, land, land, land
-	link = { vic2 = 1382 hoi4 = 4223 hoi4 = 4284 hoi4 = 12133 hoi4 = 12288 hoi4 = 1396 hoi4 = 10261 } # Hà Tiên -> land, land, land, land, land, land
+	link = { vic2 = 1382 hoi4 = 4223 hoi4 = 4284 hoi4 = 12133 hoi4 = 12288 hoi4 = 1396 hoi4 = 10261 } # Hï¿½ Tiï¿½n -> land, land, land, land, land, land
 	link = { vic2 = 1367 hoi4 = 7404 hoi4 = 4359 hoi4 = 7432 hoi4 = 10317 } # Kampot -> land, land, land, land
 	link = { vic2 = 1364 hoi4 = 7319 hoi4 = 12191 hoi4 = 1324 hoi4 = 4639 hoi4 = 12260 hoi4 = 7376 hoi4 = 10289 hoi4 = 4330 } # Phnom Penh -> land, land, land, land, land, land, land, land
 	link = { vic2 = 1368 hoi4 = 7645 hoi4 = 10453 hoi4 = 12167 hoi4 = 4596 hoi4 = 1620 hoi4 = 12150 hoi4 = 10204 hoi4 = 12447 hoi4 = 12475 } # Stongtreng -> land, land, land, land, land, land, land, land, land
@@ -3035,28 +3029,28 @@
 	link = { vic2 = 1463 hoi4 = 4241 hoi4 = 7445 hoi4 = 1234 hoi4 = 12158 hoi4 = 4266 hoi4 = 12116 hoi4 = 7284 hoi4 = 10328 hoi4 = 1407 hoi4 = 1379 hoi4 = 12245 hoi4 = 12188 hoi4 = 12160 hoi4 = 1293 } # Butuan -> land, land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1392 hoi4 = 4297 hoi4 = 1279 hoi4 = 12131 } # Pattani -> land, land, land
 	link = { vic2 = 1389 hoi4 = 12144 hoi4 = 1291 } # Alor Setar -> land, land
-	link = { vic2 = 1388 hoi4 = 7342 } # Penang -> land
+	link = { vic2 = 1388 hoi4 = 7342 hoi4 = 13408 } # Penang -> land
 	link = { vic2 = 2575 vic2 = 8 hoi4 = 12215 hoi4 = 1376 hoi4 = 1364 hoi4 = 4310 } # MANY-TO-MANY: Ipoh, Kuala Kelantan -> land, land, land, land
-	link = { vic2 = 1391 hoi4 = 7329 hoi4 = 12199 hoi4 = 10227 hoi4 = 4355 hoi4 = 1348 } # Kota Kubang Labu -> land, land, land, land, land
+	link = { vic2 = 1391 hoi4 = 7329 hoi4 = 12199 hoi4 = 10227 hoi4 = 4355 hoi4 = 1348 hoi4 = 13410 } # Kota Kubang Labu -> land, land, land, land, land
 	link = { vic2 = 1390 hoi4 = 1392 hoi4 = 12271 hoi4 = 4367 hoi4 = 7399 hoi4 = 12255 hoi4 = 4384 } # Kuantan -> land, land, land, land, land, land
-	link = { vic2 = 1387 hoi4 = 10297 hoi4 = 4412 } # Kelang -> land, land
+	link = { vic2 = 1387 hoi4 = 10297 hoi4 = 4412 hoi4 = 13409 } # Kelang -> land, land
 	link = { vic2 = 1386 hoi4 = 7427 } # Malacca -> land
-	link = { vic2 = 1385 hoi4 = 10313 hoi4 = 4424 } # Tanjung Puteri -> land, land
+	link = { vic2 = 1385 hoi4 = 10313 hoi4 = 4424 hoi4 = 13376 } # Tanjung Puteri -> land, land
 	link = { vic2 = 1384 hoi4 = 12299 } # Singapore -> land
 	link = { vic2 = 2576 hoi4 = 13298 } # Natuna -> land
 	link = { vic2 = 1394 hoi4 = 1208 } # Kuching -> land
 	link = { vic2 = 3585 hoi4 = 12905 hoi4 = 4216 } # Simanggang -> land, land
 	link = { vic2 = 3586 hoi4 = 10285 hoi4 = 10269 hoi4 = 8091 } # Marudi -> land, land, land
-	link = { vic2 = 1395 hoi4 = 2117 hoi4 = 4396 hoi4 = 12283 hoi4 = 7443 } # Bintulu -> land, land, land, land
+	link = { vic2 = 1395 hoi4 = 2117 hoi4 = 4396 hoi4 = 12283 hoi4 = 7443 hoi4 = 13377 hoi4 = 13378 } # Bintulu -> land, land, land, land
 	link = { vic2 = 3587 hoi4 = 1335 } # Limbang -> land
 	link = { vic2 = 1393 hoi4 = 7387 hoi4 = 7371 } # Brunei -> land, land
 	link = { vic2 = 1396 vic2 = 3413 hoi4 = 10212 hoi4 = 12171 hoi4 = 12186 hoi4 = 4338 } # MANY-TO-MANY: Api, Spratly Islands -> land, land, land, land
 	link = { vic2 = 1397 hoi4 = 10240 hoi4 = 12228 hoi4 = 10199 hoi4 = 1306 hoi4 = 7358 hoi4 = 10143 hoi4 = 4282 } # Sandakan -> land, land, land, land, land, land, land
-	link = { vic2 = 1405 hoi4 = 10509 hoi4 = 7658 } # Kota Radja -> land, land
-	link = { vic2 = 1407 hoi4 = 12488 } # Tapaktoean -> land
+	link = { vic2 = 1405 hoi4 = 10509 hoi4 = 7658 hoi4 = 13398 } # Kota Radja -> land, land
+	link = { vic2 = 1407 hoi4 = 12488 hoi4 = 13399 hoi4 = 13401 } # Tapaktoean -> land
 	link = { vic2 = 1409 vic2 = 3295 hoi4 = 10522 hoi4 = 8360 hoi4 = 4446 } # MANY-TO-MANY: Siboga, Pematang Siantar -> land, land, land
-	link = { vic2 = 1411 hoi4 = 12126 hoi4 = 1428 } # Nias -> land, land
-	link = { vic2 = 1406 hoi4 = 4652 hoi4 = 1648 hoi4 = 7673 } # Medan -> land, land, land
+	link = { vic2 = 1411 hoi4 = 12126 hoi4 = 1428 hoi4 = 13395 hoi4 = 13396 hoi4 = 13397 } # Nias -> land, land
+	link = { vic2 = 1406 hoi4 = 4652 hoi4 = 1648 hoi4 = 7673 hoi4 = 13402 } # Medan -> land, land, land
 	link = { vic2 = 1408 hoi4 = 10382 hoi4 = 10354 hoi4 = 1460 hoi4 = 7368 } # Padang -> land, land, land, land
 	link = { vic2 = 1401 hoi4 = 1277 hoi4 = 7463 hoi4 = 12302 hoi4 = 7327 hoi4 = 12181 hoi4 = 12168 } # Siak -> land, land, land, land, land, land
 	link = { vic2 = 1400 hoi4 = 10225 hoi4 = 12184 hoi4 = 10209 hoi4 = 12343 } # Indragiri -> land, land, land, land
@@ -3067,15 +3061,15 @@
 	link = { vic2 = 1404 hoi4 = 4211 hoi4 = 7396 hoi4 = 7384 } # Bangka -> land, land, land
 	link = { vic2 = 1403 hoi4 = 4320 hoi4 = 1313 hoi4 = 12209 hoi4 = 4361 hoi4 = 1342 hoi4 = 12165 } # The Lampongs -> land, land, land, land, land, land
 	link = { vic2 = 1413 hoi4 = 7381 hoi4 = 10279 hoi4 = 12249 } # Batavia -> land, land, land
-	link = { vic2 = 1414 hoi4 = 10307 hoi4 = 4406 hoi4 = 1398 hoi4 = 1425 hoi4 = 4621 hoi4 = 7421 } # Preanger -> land, land, land, land, land, land
+	link = { vic2 = 1414 hoi4 = 10307 hoi4 = 4406 hoi4 = 1398 hoi4 = 1425 hoi4 = 4621 hoi4 = 7421 hoi4 = 13382 } # Preanger -> land, land, land, land, land, land
 	link = { vic2 = 1415 hoi4 = 7223 hoi4 = 1386 } # Tjeribon -> land, land
-	link = { vic2 = 1416 hoi4 = 7642 hoi4 = 4434 hoi4 = 10135 hoi4 = 12277 } # Jogjakarta -> land, land, land, land
-	link = { vic2 = 1417 hoi4 = 1413 } # Semarang -> land
+	link = { vic2 = 1416 hoi4 = 7642 hoi4 = 4434 hoi4 = 10135 hoi4 = 12277 hoi4 = 13404 hoi4 = 13406 hoi4 = 13407 } # Jogjakarta -> land, land, land, land
+	link = { vic2 = 1417 hoi4 = 1413 hoi4 = 13405 } # Semarang -> land
 	link = { vic2 = 1419 hoi4 = 10491 hoi4 = 1209 } # Soerakarta -> land, land
-	link = { vic2 = 1418 hoi4 = 4608 hoi4 = 4390 hoi4 = 12293 } # Soerabaja -> land, land, land
-	link = { vic2 = 1421 hoi4 = 4306 } # Madoera -> land
+	link = { vic2 = 1418 hoi4 = 4608 hoi4 = 4390 hoi4 = 12293 hoi4 = 13403 } # Soerabaja -> land, land, land
+	link = { vic2 = 1421 hoi4 = 4306 hoi4 = 13383 hoi4 = 13384 } # Madoera -> land
 	link = { vic2 = 1420 hoi4 = 12472 hoi4 = 10479 hoi4 = 7654 } # Probolinggo -> land, land, land
-	link = { vic2 = 1438 hoi4 = 4273 } # Karangasam -> land
+	link = { vic2 = 1438 hoi4 = 4273 hoi4 = 13385 hoi4 = 13386 } # Karangasam -> land
 	link = { vic2 = 1426 hoi4 = 1316 } # Pontianak -> land
 	link = { vic2 = 10 hoi4 = 4279 } # San Khew Jong -> land
 	link = { vic2 = 2665 hoi4 = 12129 } # Sambas -> land
@@ -3106,12 +3100,12 @@
 	link = { vic2 = 1452 hoi4 = 7542 } # Biak -> land
 	link = { vic2 = 1454 hoi4 = 12371 hoi4 = 7570 hoi4 = 10396 hoi4 = 10990 hoi4 = 10436 hoi4 = 8235 hoi4 = 8250 hoi4 = 7529 hoi4 = 10369 hoi4 = 4509 hoi4 = 4552 hoi4 = 1546 hoi4 = 7269 } # Jayapura -> land, land, land, land, land, land, land, land, land, land, land, land, land
 	link = { vic2 = 1560 hoi4 = 4593 hoi4 = 7627 hoi4 = 1602 hoi4 = 1617 hoi4 = 10505 hoi4 = 1629 hoi4 = 12457 } # Merauke -> land, land, land, land, land, land, land
-	link = { vic2 = 1451 hoi4 = 4579 } # Aroe -> land
-	link = { vic2 = 1442 hoi4 = 7293 } # Lombok -> land
-	link = { vic2 = 1440 hoi4 = 10191 hoi4 = 12162 } # Soembawa -> land, land
-	link = { vic2 = 1441 hoi4 = 12219 hoi4 = 12234 } # Soemba -> land, land
+	link = { vic2 = 1451 hoi4 = 4579 hoi4 = 13400 } # Aroe -> land
+	link = { vic2 = 1442 hoi4 = 7293 hoi4 = 13387 } # Lombok -> land
+	link = { vic2 = 1440 hoi4 = 10191 hoi4 = 12162 hoi4 = 13388 hoi4 = 13389 hoi4 = 13390 hoi4 = 13391 } # Soembawa -> land, land
+	link = { vic2 = 1441 hoi4 = 12219 hoi4 = 12234 hoi4 = 13392 } # Soemba -> land, land
 	link = { vic2 = 1439 hoi4 = 4301 hoi4 = 7321 hoi4 = 10175 hoi4 = 1298 } # Roeteng -> land, land, land, land
-	link = { vic2 = 1444 hoi4 = 10219 hoi4 = 12151 } # Larantoeka -> land, land
+	link = { vic2 = 1444 hoi4 = 10219 hoi4 = 12151 hoi4 = 13393 hoi4 = 13394 } # Larantoeka -> land, land
 	link = { vic2 = 1446 hoi4 = 1326 hoi4 = 12190 hoi4 = 12178 hoi4 = 13001 } # Dili -> land, land, land, land
 	link = { vic2 = 1445 vic2 = 1443 hoi4 = 1339 hoi4 = 4358 hoi4 = 1355 } # MANY-TO-MANY: Koepang, Rote -> land, land, land
 	link = { vic2 = 2647 hoi4 = 12206 } # Lifau -> land
@@ -3192,10 +3186,10 @@
 	link = { vic2 = 2623 hoi4 = 13052 hoi4 = 13051 } # Midway Island -> land, land
 	link = { vic2 = 658 hoi4 = 4180 hoi4 = 12021 hoi4 = 10048 hoi4 = 7195 hoi4 = 7112 } # Hawai'i -> land, land, land, land, land
 	link = { vic2 = 2526 hoi4 = 13049 hoi4 = 13048 hoi4 = 13053 } # Palmyra and Line Islands -> land, land, land
-	link = { vic2 = 2547 hoi4 = 13050 } # Tokelau -> land
+	link = { vic2 = 2547 hoi4 = 13050 hoi4 = 13412 } # Tokelau -> land
 	link = { vic2 = 2546 vic2 = 801 vic2 = 2553 vic2 = 2551 vic2 = 2552 hoi4 = 10188 hoi4 = 12148 } # MANY-TO-MANY: Tongareva, Tahiti, Tuamotus, Marquesas, Pitcairn -> land, land
-	link = { vic2 = 2545 vic2 = 2540 vic2 = 2548 vic2 = 2520 hoi4 = 13080 } # Rarotonga, Tonga, Igdir, Taveuni -> land
-	link = { vic2 = 2542 vic2 = 3494 vic2 = 2543 vic2 = 2544 hoi4 = 7290 } # Wallis and Futuna, Rekohu, Apia, Pago Pago -> land
+	link = { vic2 = 2545 vic2 = 2540 vic2 = 2548 vic2 = 2520 hoi4 = 13080 hoi4 = 13412 } # Rarotonga, Tonga, Igdir, Taveuni -> land
+	link = { vic2 = 2542 vic2 = 3494 vic2 = 2543 vic2 = 2544 hoi4 = 7290 hoi4 = 13412 } # Wallis and Futuna, Rekohu, Apia, Pago Pago -> land
 	link = { vic2 = 2336 hoi4 = 1280 hoi4 = 13294 } # Rapa Nui -> land, land
 	link = { vic2 = 2244 hoi4 = 13005 hoi4 = 13002 } # Cocos Islands -> land, land
 	link = { vic2 = 3264 hoi4 = 10321 } # Nicobar Islands -> land
@@ -3208,5 +3202,327 @@
 	link = { vic2 = 3229 hoi4 = 13168 } # Reindeer Lake -> lake
 	link = { vic2 = 3228 hoi4 = 13167 } # Lake Athabasca -> lake
 	link = { vic2 = 3227 hoi4 = 8653 } # Great Slave Lake -> lake
-	link = { vic2 = 3547 vic2 = 3550 vic2 = 3553 vic2 = 3629 hoi4 = 13160 hoi4 = 13165 hoi4 = 13191 hoi4 = 8962 hoi4 = 13188 hoi4 = 13190 hoi4 = 13189 hoi4 = 2976 hoi4 = 3217 hoi4 = 5403 hoi4 = 13187 hoi4 = 13185 hoi4 = 13181 hoi4 = 13162 hoi4 = 13164 hoi4 = 13166 hoi4 = 13184 hoi4 = 13183 hoi4 = 13186 hoi4 = 13118 hoi4 = 13122 hoi4 = 13123 hoi4 = 5236 hoi4 = 13131 hoi4 = 13171 hoi4 = 13172 hoi4 = 13170 hoi4 = 13169 hoi4 = 13124 hoi4 = 13192 hoi4 = 4272 hoi4 = 13126 hoi4 = 5918 hoi4 = 13132 hoi4 = 13136 hoi4 = 13174 } # MANY-TO-MANY: Tonlé Sap, Lake Michikamau, Bodensee, Lake Dubawnt -> lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake
+	link = { vic2 = 3547 vic2 = 3550 vic2 = 3553 vic2 = 3629 hoi4 = 13160 hoi4 = 13165 hoi4 = 13191 hoi4 = 8962 hoi4 = 13188 hoi4 = 13190 hoi4 = 13189 hoi4 = 2976 hoi4 = 3217 hoi4 = 5403 hoi4 = 13187 hoi4 = 13185 hoi4 = 13181 hoi4 = 13162 hoi4 = 13164 hoi4 = 13166 hoi4 = 13184 hoi4 = 13183 hoi4 = 13186 hoi4 = 13118 hoi4 = 13122 hoi4 = 13123 hoi4 = 5236 hoi4 = 13131 hoi4 = 13171 hoi4 = 13172 hoi4 = 13170 hoi4 = 13169 hoi4 = 13124 hoi4 = 13192 hoi4 = 4272 hoi4 = 13126 hoi4 = 5918 hoi4 = 13132 hoi4 = 13136 hoi4 = 13174 } # MANY-TO-MANY: Tonlï¿½ Sap, Lake Michikamau, Bodensee, Lake Dubawnt -> lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake
+
+	# --- GFM provinces added by scripts/sync_gfm_province_mappings.py ---
+	link = { vic2 = 365 hoi4 = 6314 hoi4 = 9499 hoi4 = 9731 hoi4 = 3354 } # Palanga (GFM; vanilla name match)
+	link = { vic2 = 419 hoi4 = 540 hoi4 = 6526 hoi4 = 11406 hoi4 = 9562 hoi4 = 3463 } # Channel Islands (GFM; vanilla name match)
+	link = { vic2 = 693 hoi4 = 3380 hoi4 = 6402 } # Elbing (GFM; vanilla name match)
+	link = { vic2 = 1862 hoi4 = 7912 hoi4 = 13245 hoi4 = 13244 } # Bonga (GFM; vanilla name match)
+	link = { vic2 = 3364 hoi4 = 10058 hoi4 = 7146 hoi4 = 1168 } # Salcininkai -> land, land, land (GFM; nearest vic2 1610)
+	link = { vic2 = 3569 hoi4 = 5200 hoi4 = 12951 } # Fuerte Olimpo -> land, land (GFM; nearest vic2 2416)
+	link = { vic2 = 3693 hoi4 = 8105 hoi4 = 4963 } # Abarmurad -> land, land (GFM; nearest vic2 1835)
+	link = { vic2 = 3694 hoi4 = 12725 hoi4 = 2003 } # Suakin (GFM; vanilla name match)
+	link = { vic2 = 3695 hoi4 = 2088 hoi4 = 12862 hoi4 = 10784 } # Kassala (GFM; vanilla name match)
+	link = { vic2 = 3696 hoi4 = 12766 hoi4 = 13250 } # Asmat -> land, land (GFM; nearest vic2 1848)
+	link = { vic2 = 3697 hoi4 = 12856 } # Gallabat -> land (GFM; nearest vic2 1863)
+	link = { vic2 = 3698 hoi4 = 1914 hoi4 = 12887 hoi4 = 4918 } # ad-Damazin -> land, land, land (GFM; nearest vic2 1831)
+	link = { vic2 = 3699 hoi4 = 1914 hoi4 = 12887 hoi4 = 4918 } # Umm Ruwaba -> land, land, land (GFM; nearest vic2 1831)
+	link = { vic2 = 3700 hoi4 = 12744 hoi4 = 10851 } # Abu Jubayhah -> land, land (GFM; nearest vic2 1840)
+	link = { vic2 = 3701 hoi4 = 10827 } # al-Ubayyid -> land (GFM; nearest vic2 1839)
+	link = { vic2 = 3702 hoi4 = 5060 hoi4 = 8103 } # al-Junaynah -> land, land (GFM; nearest vic2 1842)
+	link = { vic2 = 3703 hoi4 = 1953 } # Leer -> land (GFM; nearest vic2 1845)
+	link = { vic2 = 3704 hoi4 = 7133 } # Bunia -> land (GFM; nearest vic2 3610)
+	link = { vic2 = 3705 hoi4 = 2645 hoi4 = 1705 hoi4 = 2622 hoi4 = 2671 hoi4 = 5480 hoi4 = 2596 hoi4 = 5286 hoi4 = 2570 } # Rutshuru -> sea, sea, sea, sea, sea, sea, sea, sea (GFM; nearest vic2 3242)
+	link = { vic2 = 3706 hoi4 = 10777 } # Ceelafweyn -> land (GFM; nearest vic2 1874)
+	link = { vic2 = 3707 hoi4 = 12759 hoi4 = 10833 hoi4 = 5068 hoi4 = 1905 hoi4 = 8094 hoi4 = 12814 hoi4 = 10921 } # Las Khorey -> land, land, land, land, land, land, land (GFM; nearest vic2 1873)
+	link = { vic2 = 3708 hoi4 = 12759 hoi4 = 10833 hoi4 = 5068 hoi4 = 1905 hoi4 = 8094 hoi4 = 12814 hoi4 = 10921 } # Gaalkacyo -> land, land, land, land, land, land, land (GFM; nearest vic2 1873)
+	link = { vic2 = 3709 hoi4 = 10928 hoi4 = 8164 hoi4 = 2063 } # Warsheikh -> land, land, land (GFM; nearest vic2 1868)
+	link = { vic2 = 3710 hoi4 = 10928 hoi4 = 8164 hoi4 = 2063 } # Jalalaqsi -> land, land, land (GFM; nearest vic2 1868)
+	link = { vic2 = 3711 hoi4 = 12941 hoi4 = 11014 } # Beledweyne -> land, land (GFM; nearest vic2 1870)
+	link = { vic2 = 3712 hoi4 = 10928 hoi4 = 8164 hoi4 = 2063 } # Barawe -> land, land, land (GFM; nearest vic2 1868)
+	link = { vic2 = 3713 hoi4 = 2171 } # Shigalo -> land (GFM; nearest vic2 2109)
+	link = { vic2 = 3714 hoi4 = 4851 } # Inyanga -> land (GFM; nearest vic2 2069)
+	link = { vic2 = 3715 hoi4 = 12963 hoi4 = 10525 } # Tsholotsho -> land, land (GFM; nearest vic2 2075)
+	link = { vic2 = 3716 hoi4 = 2216 } # Chirundu -> land (GFM; nearest vic2 2635)
+	link = { vic2 = 3717 hoi4 = 12519 hoi4 = 13217 } # Shakawe -> land, land (GFM; nearest vic2 2081)
+	link = { vic2 = 3718 hoi4 = 2216 } # Luangwa -> land (GFM; nearest vic2 2635)
+	link = { vic2 = 3719 hoi4 = 5199 } # Lusaka (GFM; vanilla name match)
+	link = { vic2 = 3720 hoi4 = 10930 hoi4 = 1846 } # Serenje -> land, land (GFM; nearest vic2 2016)
+	link = { vic2 = 3721 hoi4 = 5221 } # Chitimukulu -> land (GFM; nearest vic2 2018)
+	link = { vic2 = 3722 hoi4 = 10538 hoi4 = 697 } # Mongu (GFM; vanilla name match)
+	link = { vic2 = 3723 hoi4 = 5199 } # Kabompo -> land (GFM; nearest vic2 2012)
+	link = { vic2 = 3724 hoi4 = 13135 hoi4 = 2308 hoi4 = 13176 hoi4 = 13177 hoi4 = 4201 hoi4 = 2281 } # Solwezi -> lake, lake, lake, lake, lake, lake (GFM; nearest vic2 3628)
+	link = { vic2 = 3725 hoi4 = 1968 hoi4 = 12795 hoi4 = 1516 } # Mwinilunga -> land, land, land (GFM; nearest vic2 1988)
+	link = { vic2 = 3726 hoi4 = 10538 hoi4 = 697 } # Rivungo -> land, land (GFM; nearest vic2 2013)
+	link = { vic2 = 3727 hoi4 = 1968 hoi4 = 12795 hoi4 = 1516 } # Lumbala -> land, land, land (GFM; nearest vic2 1988)
+	link = { vic2 = 3728 hoi4 = 8054 } # Luena -> land (GFM; nearest vic2 2011)
+	link = { vic2 = 3729 hoi4 = 5199 } # Kangamba -> land (GFM; nearest vic2 2012)
+	link = { vic2 = 3730 hoi4 = 4735 hoi4 = 1552 } # Menongue -> land, land (GFM; nearest vic2 2007)
+	link = { vic2 = 3731 hoi4 = 12981 } # Sanguia -> land (GFM; nearest vic2 2009)
+	link = { vic2 = 3732 hoi4 = 12391 } # Kamakupa -> land (GFM; nearest vic2 2008)
+	link = { vic2 = 3733 hoi4 = 12391 } # Wambu -> land (GFM; nearest vic2 2008)
+	link = { vic2 = 3734 hoi4 = 8219 } # Mbumbi -> land (GFM; nearest vic2 2001)
+	link = { vic2 = 3735 hoi4 = 13139 hoi4 = 13178 } # Kaniola -> lake, lake (GFM; nearest vic2 3110)
+	link = { vic2 = 3736 hoi4 = 191 hoi4 = 4515 hoi4 = 1817 } # Kolwezi -> land, land, land (GFM; nearest vic2 1987)
+	link = { vic2 = 3737 hoi4 = 12907 hoi4 = 1929 } # Kamina -> land, land (GFM; nearest vic2 1989)
+	link = { vic2 = 3738 hoi4 = 13135 hoi4 = 2308 hoi4 = 13176 hoi4 = 13177 hoi4 = 4201 hoi4 = 2281 } # Kataki -> lake, lake, lake, lake, lake, lake (GFM; nearest vic2 3103)
+	link = { vic2 = 3739 hoi4 = 7548 } # Mabondo -> land (GFM; nearest vic2 2010)
+	link = { vic2 = 3740 hoi4 = 10025 hoi4 = 12945 hoi4 = 12896 } # Feshi -> land, land, land (GFM; nearest vic2 1985)
+	link = { vic2 = 3741 hoi4 = 8219 } # Monsol -> land (GFM; nearest vic2 2001)
+	link = { vic2 = 3742 hoi4 = 12830 hoi4 = 11108 } # Bokuda -> land, land (GFM; nearest vic2 1965)
+	link = { vic2 = 3743 hoi4 = 998 } # Gifu -> land (GFM; nearest vic2 1646)
+	link = { vic2 = 3744 hoi4 = 12975 } # Nkayi -> land (GFM; nearest vic2 1978)
+	link = { vic2 = 3745 hoi4 = 13210 } # Moanda (GFM; vanilla name match)
+	link = { vic2 = 3746 hoi4 = 9152 hoi4 = 2081 } # Massenya (GFM; vanilla name match)
+	link = { vic2 = 3747 hoi4 = 2080 } # Ngoila -> land (GFM; nearest vic2 1959)
+	link = { vic2 = 3748 hoi4 = 5054 } # Bertoua (GFM; vanilla name match)
+	link = { vic2 = 3749 hoi4 = 10956 hoi4 = 2214 hoi4 = 12999 } # Dzong -> land, land, land (GFM; nearest vic2 2413)
+	link = { vic2 = 3750 hoi4 = 13285 hoi4 = 13340 hoi4 = 13341 hoi4 = 13342 hoi4 = 13348 hoi4 = 13349 hoi4 = 12919 hoi4 = 13350 } # Pala -> land, land, land, land, land, land, land, land (GFM; nearest vic2 2403)
+	link = { vic2 = 3751 hoi4 = 11194 } # Garoua -> land (GFM; nearest vic2 1963)
+	link = { vic2 = 3752 hoi4 = 10831 } # Marwa -> land (GFM; nearest vic2 1934)
+	link = { vic2 = 3753 hoi4 = 6336 hoi4 = 9335 } # Mubi -> land, land (GFM; nearest vic2 385)
+	link = { vic2 = 3754 hoi4 = 1269 hoi4 = 4292 hoi4 = 1370 hoi4 = 10291 hoi4 = 7437 hoi4 = 1042 hoi4 = 1085 hoi4 = 4252 hoi4 = 10319 hoi4 = 12265 } # Bugotu -> land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 2534)
+	link = { vic2 = 3755 hoi4 = 8109 } # Gombe (GFM; vanilla name match)
+	link = { vic2 = 3756 hoi4 = 4972 } # Kano (GFM; vanilla name match)
+	link = { vic2 = 3757 hoi4 = 1969 } # Katsina (GFM; vanilla name match)
+	link = { vic2 = 3758 hoi4 = 1932 hoi4 = 2025 } # Namoda -> land, land (GFM; nearest vic2 1940)
+	link = { vic2 = 3759 hoi4 = 12731 } # Oyo Ile -> land (GFM; nearest vic2 1925)
+	link = { vic2 = 3760 hoi4 = 12731 } # Iseyin -> land (GFM; nearest vic2 1925)
+	link = { vic2 = 3761 hoi4 = 1975 } # Konni -> land (GFM; nearest vic2 1808)
+	link = { vic2 = 3762 hoi4 = 1975 } # Anzuru -> land (GFM; nearest vic2 1808)
+	link = { vic2 = 3763 hoi4 = 10862 } # Atimpoku -> land (GFM; nearest vic2 1908)
+	link = { vic2 = 3764 hoi4 = 8065 } # Merei -> land (GFM; nearest vic2 1898)
+	link = { vic2 = 3765 hoi4 = 8096 } # Wa (GFM; vanilla name match)
+	link = { vic2 = 3766 hoi4 = 8116 } # Tominian -> land (GFM; nearest vic2 1804)
+	link = { vic2 = 3767 hoi4 = 7983 } # Zebala -> land (GFM; nearest vic2 1906)
+	link = { vic2 = 3768 hoi4 = 5045 } # Tangrera -> land (GFM; nearest vic2 1798)
+	link = { vic2 = 3769 hoi4 = 10762 } # Odiene -> land (GFM; nearest vic2 1896)
+	link = { vic2 = 3770 hoi4 = 12751 } # Yanfolila -> land (GFM; nearest vic2 1794)
+	link = { vic2 = 3771 hoi4 = 8006 } # Tabou -> land (GFM; nearest vic2 1888)
+	link = { vic2 = 3772 hoi4 = 8006 } # Guiglo -> land (GFM; nearest vic2 1891)
+	link = { vic2 = 3773 hoi4 = 2038 } # Nzerekore -> land (GFM; nearest vic2 1885)
+	link = { vic2 = 3774 hoi4 = 2038 } # Kailahun -> land (GFM; nearest vic2 1885)
+	link = { vic2 = 3775 hoi4 = 10829 } # Kita (GFM; vanilla name match)
+	link = { vic2 = 3776 hoi4 = 10915 } # Nioro (GFM; vanilla name match)
+	link = { vic2 = 3777 hoi4 = 10812 } # Kubanni -> land (GFM; nearest vic2 1801)
+	link = { vic2 = 3778 hoi4 = 4957 } # Labe -> land (GFM; nearest vic2 1881)
+	link = { vic2 = 3779 hoi4 = 2100 } # Safalau -> land (GFM; nearest vic2 1791)
+	link = { vic2 = 3780 hoi4 = 12747 } # Kedougou -> land (GFM; nearest vic2 1878)
+	link = { vic2 = 3781 hoi4 = 10849 hoi4 = 10879 hoi4 = 10736 hoi4 = 13362 } # Saboucire -> land, land, land, land (GFM; nearest vic2 2275)
+	link = { vic2 = 3782 hoi4 = 12710 } # Diaorel -> land (GFM; nearest vic2 1789)
+	link = { vic2 = 3783 hoi4 = 12710 } # Mboro -> land (GFM; nearest vic2 1786)
+	link = { vic2 = 3784 hoi4 = 2100 } # Bakel (GFM; vanilla name match)
+	link = { vic2 = 3785 hoi4 = 1632 hoi4 = 9605 hoi4 = 756 } # Selibaby -> land, land, land (GFM; nearest vic2 1206)
+	link = { vic2 = 3786 hoi4 = 5034 } # Rosso (GFM; vanilla name match)
+	link = { vic2 = 3787 hoi4 = 12710 } # Ndiangue -> land (GFM; nearest vic2 1784)
+	link = { vic2 = 3788 hoi4 = 10788 hoi4 = 7930 hoi4 = 7954 } # Rharus -> land, land, land (GFM; nearest vic2 1805)
+	link = { vic2 = 3789 hoi4 = 12950 } # Nyimba -> land (GFM; nearest vic2 2054)
+	link = { vic2 = 3790 hoi4 = 12907 hoi4 = 1929 } # Kansamba -> land, land (GFM; nearest vic2 1989)
+	link = { vic2 = 3791 hoi4 = 10972 hoi4 = 2159 } # Lichinga -> land, land (GFM; nearest vic2 2581)
+	link = { vic2 = 3792 hoi4 = 12856 } # Waliso -> land (GFM; nearest vic2 1863)
+	link = { vic2 = 3793 hoi4 = 191 hoi4 = 4515 hoi4 = 1817 } # Nabwalya -> land, land, land (GFM; nearest vic2 3296)
+	link = { vic2 = 3794 hoi4 = 1932 hoi4 = 2025 } # Kontagora -> land, land (GFM; nearest vic2 1940)
+	link = { vic2 = 3795 hoi4 = 5221 } # Makambako -> land (GFM; nearest vic2 2018)
+	link = { vic2 = 3796 hoi4 = 8205 hoi4 = 12911 } # Morogoro (GFM; vanilla name match)
+	link = { vic2 = 3797 hoi4 = 2220 } # Kigoma -> land (GFM; nearest vic2 2035)
+	link = { vic2 = 3798 hoi4 = 5180 } # Tabora (GFM; vanilla name match)
+	link = { vic2 = 3799 hoi4 = 2196 } # Kibaya -> land (GFM; nearest vic2 2036)
+	link = { vic2 = 3800 hoi4 = 13135 hoi4 = 2308 hoi4 = 13176 hoi4 = 13177 hoi4 = 4201 hoi4 = 2281 } # Kikalengu -> lake, lake, lake, lake, lake, lake (GFM; nearest vic2 3628)
+	link = { vic2 = 3801 hoi4 = 9137 } # Bafoussam (GFM; vanilla name match)
+	link = { vic2 = 3802 hoi4 = 7088 hoi4 = 3854 } # Zvongombe -> land, land (GFM; nearest vic2 2020)
+	link = { vic2 = 3803 hoi4 = 2180 } # Sena (GFM; vanilla name match)
+	link = { vic2 = 3804 hoi4 = 5155 } # Nsanje -> land (GFM; nearest vic2 2053)
+	link = { vic2 = 3805 hoi4 = 12908 } # Zomba (GFM; vanilla name match)
+	link = { vic2 = 3806 hoi4 = 2180 } # Makanjila -> land (GFM; nearest vic2 2065)
+	link = { vic2 = 3807 hoi4 = 5155 } # Furankung -> land (GFM; nearest vic2 2055)
+	link = { vic2 = 3808 hoi4 = 7959 } # Tambaakundaa -> land (GFM; nearest vic2 1890)
+	link = { vic2 = 3809 hoi4 = 1909 hoi4 = 12802 } # Kaporo -> land, land (GFM; nearest vic2 1880)
+	link = { vic2 = 3810 hoi4 = 2094 } # Loko -> land (GFM; nearest vic2 1886)
+	link = { vic2 = 3811 hoi4 = 12851 } # Hombori -> land (GFM; nearest vic2 1902)
+	link = { vic2 = 3812 hoi4 = 12851 } # Ansongo -> land (GFM; nearest vic2 1902)
+	link = { vic2 = 3813 hoi4 = 12707 } # Gori -> land (GFM; nearest vic2 1809)
+	link = { vic2 = 3814 hoi4 = 2169 hoi4 = 13306 hoi4 = 8176 } # Botou -> land, land, land (GFM; nearest vic2 3559)
+	link = { vic2 = 3815 hoi4 = 1891 } # Nakoni -> land (GFM; nearest vic2 1948)
+	link = { vic2 = 3816 hoi4 = 8071 hoi4 = 10836 } # Dedugu -> land, land (GFM; nearest vic2 1901)
+	link = { vic2 = 3817 hoi4 = 7959 } # Koida -> land (GFM; nearest vic2 1890)
+	link = { vic2 = 3818 hoi4 = 8788 hoi4 = 5383 } # Boosaaso -> sea, sea (GFM; nearest vic2 2784)
+	link = { vic2 = 3819 hoi4 = 8788 hoi4 = 5383 } # Caluula -> sea, sea (GFM; nearest vic2 2784)
+	link = { vic2 = 3820 hoi4 = 12757 hoi4 = 12812 hoi4 = 12714 hoi4 = 13253 hoi4 = 13248 hoi4 = 4995 } # Barbara -> land, land, land, land, land, land (GFM; nearest vic2 1867)
+	link = { vic2 = 3821 hoi4 = 1960 hoi4 = 8052 hoi4 = 10739 } # Tina -> land, land, land (GFM; nearest vic2 1841)
+	link = { vic2 = 3822 hoi4 = 5084 } # Birao -> land (GFM; nearest vic2 1971)
+	link = { vic2 = 3823 hoi4 = 8191 hoi4 = 8160 } # Tayacome -> land, land (GFM; nearest vic2 2301)
+	link = { vic2 = 3824 hoi4 = 1974 } # Maingara -> land (GFM; nearest vic2 1968)
+	link = { vic2 = 3825 hoi4 = 4163 hoi4 = 9994 hoi4 = 1160 hoi4 = 7081 } # il-Kaf -> land, land, land, land (GFM; nearest vic2 1709)
+	link = { vic2 = 3826 hoi4 = 7166 hoi4 = 4046 hoi4 = 10078 hoi4 = 12051 } # Batna -> land, land, land, land (GFM; nearest vic2 1717)
+	link = { vic2 = 3827 hoi4 = 12888 hoi4 = 9943 hoi4 = 4970 } # Biskra (GFM; vanilla name match)
+	link = { vic2 = 3828 hoi4 = 1145 hoi4 = 11939 } # Aï¿½n Oussara -> land, land (GFM; nearest vic2 1700)
+	link = { vic2 = 3829 hoi4 = 2100 } # Bakel (GFM; vanilla name match)
+	link = { vic2 = 3830 hoi4 = 8015 } # Matam (GFM; vanilla name match)
+	link = { vic2 = 3831 hoi4 = 12747 } # Xexe -> land (GFM; nearest vic2 1878)
+	link = { vic2 = 3832 hoi4 = 12891 } # Bolama -> land (GFM; nearest vic2 1877)
+	link = { vic2 = 3833 hoi4 = 3474 } # Ras Bujadur -> land (GFM; nearest vic2 3682)
+	link = { vic2 = 3834 hoi4 = 5046 hoi4 = 7203 } # Guelmim -> land, land (GFM; nearest vic2 1694)
+	link = { vic2 = 3835 hoi4 = 1958 hoi4 = 8088 } # Tindouf (GFM; vanilla name match)
+	link = { vic2 = 3836 hoi4 = 10013 } # al-Husayma -> land (GFM; nearest vic2 1681)
+	link = { vic2 = 3837 hoi4 = 7908 hoi4 = 8046 hoi4 = 4933 hoi4 = 1207 hoi4 = 1152 } # Tafilalt -> land, land, land, land, land (GFM; nearest vic2 1698)
+	link = { vic2 = 3838 hoi4 = 1111 hoi4 = 989 hoi4 = 7116 } # Oujda -> land, land, land (GFM; nearest vic2 1684)
+	link = { vic2 = 3839 hoi4 = 10762 } # Sassandra (GFM; vanilla name match)
+	link = { vic2 = 3840 hoi4 = 12851 } # Wahiguya (GFM; vanilla name match)
+	link = { vic2 = 3841 hoi4 = 2103 hoi4 = 2059 } # Juzur Khuriya Muriya -> land, land (GFM; nearest vic2 1174)
+	link = { vic2 = 3842 hoi4 = 10884 hoi4 = 5004 hoi4 = 4962 hoi4 = 4117 hoi4 = 11940 hoi4 = 10037 hoi4 = 7154 } # Gdams -> land, land, land, land, land, land, land (GFM; nearest vic2 1744)
+	link = { vic2 = 3843 hoi4 = 13085 } # Dapaong -> land (GFM; nearest vic2 3544)
+	link = { vic2 = 3844 hoi4 = 8039 } # Bassar -> land (GFM; nearest vic2 1916)
+	link = { vic2 = 3845 hoi4 = 12787 } # Zabzugu -> land (GFM; nearest vic2 1910)
+	link = { vic2 = 3846 hoi4 = 8039 } # Ana -> land (GFM; nearest vic2 1916)
+	link = { vic2 = 3847 hoi4 = 10919 } # Chauru -> land (GFM; nearest vic2 1920)
+	link = { vic2 = 3848 hoi4 = 2050 } # Ketou -> land (GFM; nearest vic2 1924)
+	link = { vic2 = 3849 hoi4 = 10919 } # Bohicon -> land (GFM; nearest vic2 1920)
+	link = { vic2 = 3850 hoi4 = 10976 } # Badagry -> land (GFM; nearest vic2 2030)
+	link = { vic2 = 3851 hoi4 = 7959 } # Polowu -> land (GFM; nearest vic2 1889)
+	link = { vic2 = 3852 hoi4 = 7959 } # Tienie -> land (GFM; nearest vic2 1887)
+	link = { vic2 = 3853 hoi4 = 7959 } # Sahn -> land (GFM; nearest vic2 1887)
+	link = { vic2 = 3854 hoi4 = 2038 } # Mambo -> land (GFM; nearest vic2 1884)
+	link = { vic2 = 3855 hoi4 = 8073 hoi4 = 10786 hoi4 = 1923 hoi4 = 5006 } # al-Qunfudah -> land, land, land, land (GFM; nearest vic2 1155)
+	link = { vic2 = 3856 hoi4 = 5990 hoi4 = 5967 hoi4 = 5389 hoi4 = 5411 hoi4 = 6030 hoi4 = 5365 } # Gizan -> sea, sea, sea, sea, sea, sea (GFM; nearest vic2 2864)
+	link = { vic2 = 3857 hoi4 = 8073 hoi4 = 1923 hoi4 = 5006 hoi4 = 10786 } # Abha (GFM; vanilla name match)
+	link = { vic2 = 3858 hoi4 = 10752 hoi4 = 1973 } # Najran -> land, land (GFM; nearest vic2 1180)
+	link = { vic2 = 3859 hoi4 = 12821 } # Hisn al Abr -> land (GFM; nearest vic2 1176)
+	link = { vic2 = 3860 hoi4 = 10840 hoi4 = 1920 hoi4 = 4924 } # Baqim -> land, land, land (GFM; nearest vic2 1179)
+	link = { vic2 = 3861 hoi4 = 9511 hoi4 = 9457 hoi4 = 11467 hoi4 = 479 hoi4 = 506 } # Marayt -> land, land, land, land, land (GFM; nearest vic2 3277)
+	link = { vic2 = 3862 hoi4 = 11366 hoi4 = 317 } # Saywun -> land, land (GFM; nearest vic2 370)
+	link = { vic2 = 3863 hoi4 = 2029 hoi4 = 4976 } # al-Jwardan -> land, land (GFM; nearest vic2 1173)
+	link = { vic2 = 3864 hoi4 = 10752 hoi4 = 1973 } # Dhamar -> land, land (GFM; nearest vic2 3692)
+	link = { vic2 = 3865 hoi4 = 2029 hoi4 = 4976 } # al-Xihr -> land, land (GFM; nearest vic2 1173)
+	link = { vic2 = 3866 hoi4 = 12821 } # al-Irqah -> land (GFM; nearest vic2 1176)
+	link = { vic2 = 3867 hoi4 = 5074 } # Shams Ad Din -> land (GFM; nearest vic2 3572)
+	link = { vic2 = 3868 hoi4 = 13115 hoi4 = 13114 hoi4 = 13109 hoi4 = 13108 hoi4 = 13111 hoi4 = 13112 hoi4 = 13113 hoi4 = 13110 hoi4 = 13104 hoi4 = 13105 hoi4 = 13103 hoi4 = 13106 hoi4 = 13107 hoi4 = 13100 hoi4 = 13101 hoi4 = 13102 } # Dhubab -> lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake, lake (GFM; nearest vic2 3687)
+	link = { vic2 = 3869 hoi4 = 2048 hoi4 = 8108 hoi4 = 7960 } # Shaybah -> land, land, land (GFM; nearest vic2 1167)
+	link = { vic2 = 3870 hoi4 = 4985 hoi4 = 8124 } # Tadjoura -> land, land (GFM; nearest vic2 1875)
+	link = { vic2 = 3871 hoi4 = 10860 hoi4 = 5160 } # Kisii -> land, land (GFM; nearest vic2 2028)
+	link = { vic2 = 3872 hoi4 = 5210 } # Mombasa (GFM; vanilla name match)
+	link = { vic2 = 3873 hoi4 = 8183 } # Vuga -> land (GFM; nearest vic2 2037)
+	link = { vic2 = 3874 hoi4 = 8183 } # Pangani -> land (GFM; nearest vic2 2037)
+	link = { vic2 = 3875 hoi4 = 2196 } # Mzizima -> land (GFM; nearest vic2 2048)
+	link = { vic2 = 3876 hoi4 = 8205 hoi4 = 12911 } # Morogoro (GFM; vanilla name match)
+	link = { vic2 = 3877 hoi4 = 12944 } # Kisiwani -> land (GFM; nearest vic2 2039)
+	link = { vic2 = 3878 hoi4 = 2220 } # Buyogoma -> land (GFM; nearest vic2 2035)
+	link = { vic2 = 3879 hoi4 = 5210 } # Rukanga -> land (GFM; nearest vic2 2029)
+	link = { vic2 = 3880 hoi4 = 2038 } # Kissidugu -> land (GFM; nearest vic2 1885)
+	link = { vic2 = 3881 hoi4 = 2038 } # Sinko -> land (GFM; nearest vic2 1885)
+	link = { vic2 = 3882 hoi4 = 8214 } # Tonotha -> land (GFM; nearest vic2 2074)
+	link = { vic2 = 3883 hoi4 = 8008 } # Siguiri -> land (GFM; nearest vic2 1882)
+	link = { vic2 = 3884 hoi4 = 5177 } # Chimoio -> land (GFM; nearest vic2 3677)
+	link = { vic2 = 3885 hoi4 = 8058 } # Kaedi -> land (GFM; nearest vic2 1778)
+	link = { vic2 = 3886 hoi4 = 10915 } # Auru -> land (GFM; nearest vic2 1796)
+	link = { vic2 = 3887 hoi4 = 12787 } # Obuasi -> land (GFM; nearest vic2 1911)
+	link = { vic2 = 3888 hoi4 = 12742 } # Abura -> land (GFM; nearest vic2 1909)
+	link = { vic2 = 3889 hoi4 = 12785 } # Krobo -> land (GFM; nearest vic2 1907)
+	link = { vic2 = 3890 hoi4 = 4972 } # Keta -> land (GFM; nearest vic2 1945)
+	link = { vic2 = 3891 hoi4 = 12787 } # Sang -> land (GFM; nearest vic2 1910)
+	link = { vic2 = 3892 hoi4 = 8623 hoi4 = 5367 hoi4 = 8676 hoi4 = 2829 } # Bimbila -> sea, sea, sea, sea (GFM; nearest vic2 2846)
+	link = { vic2 = 3893 hoi4 = 8122 } # Sikasoko -> land (GFM; nearest vic2 1895)
+	link = { vic2 = 3894 hoi4 = 8034 } # Alagamo -> land (GFM; nearest vic2 1933)
+	link = { vic2 = 3895 hoi4 = 2229 hoi4 = 5154 } # Midellaram -> land, land (GFM; nearest vic2 2084)
+	link = { vic2 = 3896 hoi4 = 3123 } # Mandelia -> land (GFM; nearest vic2 1824)
+	link = { vic2 = 3897 hoi4 = 8178 } # Mbazwana -> land (GFM; nearest vic2 2113)
+	link = { vic2 = 3898 hoi4 = 1494 } # Phuthaditjhaba -> land (GFM; nearest vic2 2112)
+	link = { vic2 = 3899 hoi4 = 1494 } # Nyanyadu -> land (GFM; nearest vic2 2112)
+	link = { vic2 = 3900 hoi4 = 1468 } # Amanzimtoti -> land (GFM; nearest vic2 2111)
+	link = { vic2 = 3901 hoi4 = 1468 } # Kokstad -> land (GFM; nearest vic2 2111)
+	link = { vic2 = 3902 hoi4 = 1468 } # Matatiele -> land (GFM; nearest vic2 2111)
+	link = { vic2 = 3903 hoi4 = 1468 } # Lusikisiki -> land (GFM; nearest vic2 2111)
+	link = { vic2 = 3904 hoi4 = 563 hoi4 = 11547 hoi4 = 3558 } # Tlokweng -> land, land, land (GFM; nearest vic2 571)
+	link = { vic2 = 3905 hoi4 = 10400 } # Morokweng -> land (GFM; nearest vic2 2106)
+	link = { vic2 = 3906 hoi4 = 6421 } # Rudolstadt -> land (GFM; nearest vic2 563)
+	link = { vic2 = 3907 hoi4 = 502 hoi4 = 11461 hoi4 = 6530 hoi4 = 3479 } # Bakhmut -> land, land, land, land (GFM; split from former Kramatorsk / vic2 974)
+	link = { vic2 = 3908 hoi4 = 525 hoi4 = 3543 hoi4 = 504 hoi4 = 11557 hoi4 = 489 } # Priluki -> land, land, land, land, land (GFM; nearest vic2 958)
+	link = { vic2 = 3909 hoi4 = 9169 hoi4 = 11076 hoi4 = 6156 hoi4 = 9061 hoi4 = 3030 hoi4 = 9181 hoi4 = 6210 hoi4 = 3185 hoi4 = 3068 hoi4 = 193 hoi4 = 6146 hoi4 = 3125 hoi4 = 11199 hoi4 = 9104 hoi4 = 6078 hoi4 = 11141 hoi4 = 141 } # Lake Saimaa -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 342)
+	link = { vic2 = 3910 hoi4 = 11043 hoi4 = 165 hoi4 = 3013 hoi4 = 3131 hoi4 = 52 hoi4 = 139 hoi4 = 37 hoi4 = 136 hoi4 = 9163 hoi4 = 9056 hoi4 = 11138 hoi4 = 9073 hoi4 = 6033 } # Lake Pï¿½ijï¿½nne -> land, land, land, land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 341)
+	link = { vic2 = 3911 hoi4 = 9167 hoi4 = 11066 hoi4 = 67 hoi4 = 6163 hoi4 = 9160 } # Lake Nasijarv -> land, land, land, land, land (GFM; nearest vic2 344)
+	link = { vic2 = 3912 hoi4 = 117 hoi4 = 6154 hoi4 = 11109 hoi4 = 11072 hoi4 = 11139 hoi4 = 3072 hoi4 = 6035 hoi4 = 3110 hoi4 = 6086 hoi4 = 71 hoi4 = 11191 hoi4 = 9212 hoi4 = 6225 hoi4 = 320 hoi4 = 9234 hoi4 = 3089 } # Lake Ilmen -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 1003)
+	link = { vic2 = 3913 hoi4 = 13148 hoi4 = 13149 hoi4 = 13151 hoi4 = 13147 } # Shyganak -> lake, lake, lake, lake (GFM; nearest vic2 3106)
+	link = { vic2 = 3914 hoi4 = 12511 hoi4 = 1675 hoi4 = 5062 hoi4 = 12370 hoi4 = 1825 hoi4 = 4316 hoi4 = 4768 hoi4 = 4391 hoi4 = 4923 hoi4 = 4467 } # Kochkor -> land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 1190)
+	link = { vic2 = 3915 hoi4 = 13148 hoi4 = 13149 hoi4 = 13151 hoi4 = 13147 } # Artux -> lake, lake, lake, lake (GFM; nearest vic2 3233)
+	link = { vic2 = 3916 hoi4 = 2048 hoi4 = 8108 hoi4 = 7960 } # al-Ain -> land, land, land (GFM; nearest vic2 3515)
+	link = { vic2 = 3917 hoi4 = 9962 } # Kabale -> land (GFM; nearest vic2 2034)
+	link = { vic2 = 3918 hoi4 = 12817 } # Oyo Ile -> land (GFM; nearest vic2 1927)
+	link = { vic2 = 3919 hoi4 = 8245 } # Oyo Atiba -> land (GFM; nearest vic2 2049)
+	link = { vic2 = 3920 hoi4 = 12731 } # Iyesha -> land (GFM; nearest vic2 1925)
+	link = { vic2 = 3921 hoi4 = 12900 } # Ikoram -> land (GFM; nearest vic2 1930)
+	link = { vic2 = 3922 hoi4 = 10025 hoi4 = 12945 hoi4 = 12896 } # Bombala -> land, land, land (GFM; nearest vic2 1985)
+	link = { vic2 = 3923 hoi4 = 10025 hoi4 = 12945 hoi4 = 12896 } # Ngabe -> land, land, land (GFM; nearest vic2 1985)
+	link = { vic2 = 3924 hoi4 = 1091 hoi4 = 12068 } # Ngabe -> land, land (GFM; nearest vic2 1485)
+	link = { vic2 = 3925 hoi4 = 4401 hoi4 = 12232 } # Panduranga -> land, land (GFM; nearest vic2 1380)
+	link = { vic2 = 3926 hoi4 = 10820 } # Kaltungo -> land (GFM; nearest vic2 1944)
+	link = { vic2 = 3927 hoi4 = 10831 } # Gembu -> land (GFM; nearest vic2 1957)
+	link = { vic2 = 3928 hoi4 = 13135 hoi4 = 2308 hoi4 = 13176 hoi4 = 13177 hoi4 = 4201 hoi4 = 2281 } # Kangatosa -> lake, lake, lake, lake, lake, lake (GFM; nearest vic2 3236)
+	link = { vic2 = 3929 hoi4 = 1993 } # Pala -> land (GFM; nearest vic2 1819)
+	link = { vic2 = 3930 hoi4 = 48 hoi4 = 8914 hoi4 = 8978 hoi4 = 9077 hoi4 = 1482 } # Sodo -> sea, sea, sea, sea, sea (GFM; nearest vic2 2942)
+	link = { vic2 = 3931 hoi4 = 3748 hoi4 = 6753 hoi4 = 11678 hoi4 = 731 hoi4 = 9707 hoi4 = 11661 hoi4 = 6750 hoi4 = 11690 hoi4 = 11693 hoi4 = 9705 hoi4 = 11694 hoi4 = 9722 hoi4 = 11727 hoi4 = 6796 hoi4 = 3779 hoi4 = 775 hoi4 = 9742 hoi4 = 9688 hoi4 = 748 hoi4 = 11696 hoi4 = 9726 } # Lichinga -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 1050)
+	link = { vic2 = 3932 hoi4 = 3614 hoi4 = 11787 hoi4 = 6643 hoi4 = 614 } # Pozarevac -> land, land, land, land (GFM; nearest vic2 792)
+	link = { vic2 = 3933 hoi4 = 6998 } # Kruzevac -> land (GFM; nearest vic2 796)
+	link = { vic2 = 3934 hoi4 = 11586 hoi4 = 3609 hoi4 = 797 hoi4 = 11583 } # Loznica -> land, land, land, land (GFM; nearest vic2 3374)
+	link = { vic2 = 3935 hoi4 = 8244 } # Mitembie -> land (GFM; nearest vic2 1973)
+	link = { vic2 = 3936 hoi4 = 10948 hoi4 = 13210 } # Aconibe -> land, land (GFM; nearest vic2 1976)
+	link = { vic2 = 3937 hoi4 = 10775 } # Jijiga -> land (GFM; nearest vic2 1866)
+	link = { vic2 = 3938 hoi4 = 3580 hoi4 = 9260 hoi4 = 6304 hoi4 = 580 hoi4 = 6254 hoi4 = 6330 hoi4 = 3306 hoi4 = 9542 hoi4 = 11526 hoi4 = 6543 hoi4 = 558 hoi4 = 6603 hoi4 = 11244 hoi4 = 457 hoi4 = 3554 hoi4 = 288 } # Millerovo -> land, land, land, land, land, land, land, land, land, land, land, land, land, land, land, land (GFM; nearest vic2 977)
+	link = { vic2 = 3939 hoi4 = 9894 hoi4 = 11845 } # Gulu -> land, land (GFM; nearest vic2 3669)
+	link = { vic2 = 3940 hoi4 = 2206 hoi4 = 11017 hoi4 = 5224 } # Moshi -> land, land, land (GFM; nearest vic2 2047)
+	link = { vic2 = 3941 hoi4 = 2038 } # Kalinke -> land (GFM; nearest vic2 1884)
+	link = { vic2 = 3942 hoi4 = 1494 } # Magudu -> land (GFM; nearest vic2 2112)
+	link = { vic2 = 3943 hoi4 = 4851 } # Bulawayo (GFM; vanilla name match)
+	link = { vic2 = 3944 hoi4 = 13025 } # Izu-Bonin Trench -> land (GFM; nearest vic2 3573)
+	link = { vic2 = 3945 hoi4 = 2171 } # Moleke -> land (GFM; nearest vic2 2109)
+	link = { vic2 = 3946 hoi4 = 11773 hoi4 = 11874 hoi4 = 902 } # Oristano -> land, land, land (GFM; nearest vic2 765)
+	link = { vic2 = 3947 hoi4 = 1624 hoi4 = 4643 } # Dolores -> land, land (GFM; nearest vic2 2352)
+	link = { vic2 = 3948 hoi4 = 1624 hoi4 = 4643 } # K'la-Rome-Kï¿½ -> land, land (GFM; nearest vic2 2352)
+	link = { vic2 = 3949 hoi4 = 8229 } # Chod-Malal -> land (GFM; nearest vic2 2327)
+	link = { vic2 = 3950 hoi4 = 2169 hoi4 = 13306 hoi4 = 8176 } # Chï¿½ltel -> land, land, land (GFM; nearest vic2 3559)
+	link = { vic2 = 3951 hoi4 = 5010 } # Sululta -> land (GFM; nearest vic2 1859)
+	link = { vic2 = 3952 hoi4 = 5091 hoi4 = 5047 } # Edd -> land, land (GFM; nearest vic2 1849)
+	link = { vic2 = 3953 hoi4 = 5041 hoi4 = 13236 } # Dallol -> land, land (GFM; nearest vic2 1858)
+	link = { vic2 = 3954 hoi4 = 9197 hoi4 = 9164 hoi4 = 11068 hoi4 = 70 hoi4 = 11059 } # Volkhov River -> land, land, land, land, land (GFM; nearest vic2 2580)
+	link = { vic2 = 3955 hoi4 = 1951 } # Sogakope -> land (GFM; nearest vic2 1914)
+	link = { vic2 = 3956 hoi4 = 12787 } # Techiman -> land (GFM; nearest vic2 1911)
+	link = { vic2 = 3957 hoi4 = 12874 } # Materi -> land (GFM; nearest vic2 1922)
+	link = { vic2 = 3958 hoi4 = 2038 } # Falaba (GFM; vanilla name match)
+	link = { vic2 = 3959 hoi4 = 2094 } # Bo (GFM; vanilla name match)
+	link = { vic2 = 3960 hoi4 = 2094 } # Taiama -> land (GFM; nearest vic2 1886)
+	link = { vic2 = 3961 hoi4 = 4948 } # Soma -> land (GFM; nearest vic2 2573)
+	link = { vic2 = 3962 hoi4 = 12834 } # Seju o Sï¿½dhiou -> land (GFM; nearest vic2 1792)
+	link = { vic2 = 3963 hoi4 = 12891 } # Braia o Mansoa -> land (GFM; nearest vic2 1877)
+	link = { vic2 = 3964 hoi4 = 12891 } # Bolola o Buba -> land (GFM; nearest vic2 1877)
+	link = { vic2 = 3965 hoi4 = 8248 hoi4 = 5158 } # Bembe o Ambriz -> land, land (GFM; nearest vic2 1999)
+	link = { vic2 = 3966 hoi4 = 12858 hoi4 = 1909 } # Boffa (GFM; vanilla name match)
+	link = { vic2 = 3967 hoi4 = 10777 } # Barbara -> land (GFM; nearest vic2 1874)
+	link = { vic2 = 3968 hoi4 = 12834 } # Cacheu -> land (GFM; nearest vic2 1792)
+	link = { vic2 = 3969 hoi4 = 10566 hoi4 = 1688 } # Mashashane o Potgietersrus -> land, land (GFM; nearest vic2 2110)
+	link = { vic2 = 3970 hoi4 = 12944 } # Tungi -> land (GFM; nearest vic2 2039)
+	link = { vic2 = 3971 hoi4 = 7983 } # Kedugu -> land (GFM; nearest vic2 1905)
+	link = { vic2 = 3972 hoi4 = 7983 } # Banfora -> land (GFM; nearest vic2 1905)
+	link = { vic2 = 3973 hoi4 = 7973 } # Mapimi -> land (GFM; nearest vic2 2155)
+	link = { vic2 = 3974 hoi4 = 12835 hoi4 = 10769 hoi4 = 2060 hoi4 = 5015 } # Galeana -> land, land, land, land (GFM; nearest vic2 2149)
+	link = { vic2 = 3975 hoi4 = 13145 hoi4 = 13179 } # Juchitan -> lake, lake (GFM; nearest vic2 3638)
+	link = { vic2 = 3976 hoi4 = 13173 hoi4 = 2255 } # Nkhotakhota -> lake, lake (GFM; nearest vic2 3104)
+	link = { vic2 = 3977 hoi4 = 12908 } # Mfuwe -> land (GFM; nearest vic2 2066)
+	link = { vic2 = 3978 hoi4 = 12986 hoi4 = 13209 } # Lundazi -> land, land (GFM; nearest vic2 2067)
+	link = { vic2 = 3979 hoi4 = 12504 } # Mpinganjira -> land (GFM; nearest vic2 790)
+	link = { vic2 = 3980 hoi4 = 12719 } # Rumu -> land (GFM; nearest vic2 1969)
+	link = { vic2 = 3981 hoi4 = 3165 } # Kobur -> land (GFM; nearest vic2 1970)
+	link = { vic2 = 3982 hoi4 = 2094 } # Makeni -> land (GFM; nearest vic2 1886)
+	link = { vic2 = 3983 hoi4 = 5461 hoi4 = 5486 hoi4 = 8648 hoi4 = 5512 hoi4 = 8726 hoi4 = 8675 hoi4 = 1447 } # Selibaby -> sea, sea, sea, sea, sea, sea, sea (GFM; nearest vic2 2898)
+	link = { vic2 = 3984 hoi4 = 1897 hoi4 = 10771 hoi4 = 7943 } # Walata (GFM; vanilla name match)
+	link = { vic2 = 3985 hoi4 = 2100 } # Bakel (GFM; vanilla name match)
+	link = { vic2 = 3986 hoi4 = 7212 hoi4 = 4197 } # Marela -> land, land (GFM; nearest vic2 1639)
+
+	# --- GFM provinces added by scripts/sync_gfm_province_mappings.py ---
+	link = { vic2 = 934 hoi4 = 10744 hoi4 = 10876 hoi4 = 7994 hoi4 = 12879 hoi4 = 8001 hoi4 = 13368 } # Najaf (GFM; vanilla name match)
+	link = { vic2 = 1613 hoi4 = 814 hoi4 = 10331 hoi4 = 881 hoi4 = 6937 hoi4 = 11801 hoi4 = 7575 hoi4 = 972 hoi4 = 9873 hoi4 = 3830 hoi4 = 1052 hoi4 = 10426 hoi4 = 7633 hoi4 = 3881 hoi4 = 3814 hoi4 = 9905 hoi4 = 3900 hoi4 = 3828 hoi4 = 11855 hoi4 = 6898 hoi4 = 4514 hoi4 = 6852 hoi4 = 934 hoi4 = 9927 hoi4 = 9768 hoi4 = 6988 hoi4 = 13379 } # Chengde (GFM; vanilla name match)
+	link = { vic2 = 1977 hoi4 = 13361 } # Banyo -> land (GFM; nearest vic2 2532)
+	link = { vic2 = 1983 hoi4 = 10968 hoi4 = 13365 } # Boma (GFM; vanilla name match)
+	link = { vic2 = 1999 hoi4 = 8248 } # Luanda (GFM; vanilla name match)
+	link = { vic2 = 2002 hoi4 = 5158 hoi4 = 13373 } # Quibala (GFM; vanilla name match)
+	link = { vic2 = 2520 hoi4 = 4286 hoi4 = 7302 hoi4 = 12159 } # Taveuni (GFM; vanilla name match)
+	link = { vic2 = 2540 hoi4 = 8884 hoi4 = 8859 hoi4 = 8807 hoi4 = 8833 hoi4 = 8737 hoi4 = 8783 hoi4 = 8615 hoi4 = 8519 hoi4 = 5858 hoi4 = 5907 hoi4 = 5884 hoi4 = 7729 hoi4 = 8567 hoi4 = 8907 hoi4 = 8955 hoi4 = 8544 hoi4 = 8932 hoi4 = 8980 hoi4 = 9003 hoi4 = 9027 hoi4 = 8416 } # Tonga -> sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea (GFM; nearest vic2 3179)
+	link = { vic2 = 2542 hoi4 = 4286 hoi4 = 7302 hoi4 = 12159 } # Wallis And Futuna (GFM; vanilla name match)
+	link = { vic2 = 2543 hoi4 = 2914 hoi4 = 2938 hoi4 = 2867 hoi4 = 2891 hoi4 = 8285 hoi4 = 8311 hoi4 = 8390 hoi4 = 8337 hoi4 = 1487 hoi4 = 8364 hoi4 = 1260 hoi4 = 1711 hoi4 = 9081 hoi4 = 1040 hoi4 = 51 hoi4 = 259 hoi4 = 456 hoi4 = 835 hoi4 = 640 } # Apia -> sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea (GFM; nearest vic2 3177)
+	link = { vic2 = 2544 hoi4 = 13080 } # Pago Pago (GFM; vanilla name match)
+	link = { vic2 = 2545 hoi4 = 2302 hoi4 = 2352 hoi4 = 8695 hoi4 = 5526 hoi4 = 8634 hoi4 = 8660 hoi4 = 8686 hoi4 = 8711 hoi4 = 8493 hoi4 = 8761 hoi4 = 2250 hoi4 = 2276 hoi4 = 2328 hoi4 = 5500 hoi4 = 5474 hoi4 = 1936 } # Rarotonga -> sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea, sea (GFM; nearest vic2 3170)
+	link = { vic2 = 2548 hoi4 = 7290 hoi4 = 13412 } # Niue (GFM; vanilla name match)
+	link = { vic2 = 3292 hoi4 = 2097 hoi4 = 12046 } # Al Salman -> land, land (GFM; nearest vic2 926)
+	link = { vic2 = 3404 hoi4 = 2004 hoi4 = 12726 } # Al Salman -> land, land (GFM; nearest vic2 933)
+	link = { vic2 = 3494 hoi4 = 7729 hoi4 = 7277 hoi4 = 7052 hoi4 = 6848 hoi4 = 6654 hoi4 = 6266 hoi4 = 6466 hoi4 = 7504 } # Chatham Islands (GFM; vanilla name match)
+	link = { vic2 = 3663 hoi4 = 900 hoi4 = 12043 hoi4 = 11822 hoi4 = 6969 hoi4 = 3955 hoi4 = 9776 hoi4 = 952 hoi4 = 4495 hoi4 = 6904 hoi4 = 10397 hoi4 = 1489 hoi4 = 7674 hoi4 = 1590 hoi4 = 828 hoi4 = 7545 } # Tangshan (GFM; vanilla name match)
+	link = { vic2 = 3689 hoi4 = 2004 hoi4 = 12726 } # al-Bussayyah -> land, land (GFM; nearest vic2 933)
 }

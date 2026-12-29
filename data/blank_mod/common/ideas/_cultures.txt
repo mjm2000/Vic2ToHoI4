@@ -3429,5 +3429,995 @@ ideas = {
 			picture = culture_zulu
 			modifier = { }
 		}
+		culture_acadian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_acadian
+			modifier = { }
+		}
+		culture_afro_french = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_afro_french
+			modifier = { }
+		}
+		culture_alawites = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_alawites
+			modifier = { }
+		}
+		culture_aleut = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_aleut
+			modifier = { }
+		}
+		culture_andanamese = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_andanamese
+			modifier = { }
+		}
+		culture_anglo_indian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_anglo_indian
+			modifier = { }
+		}
+		culture_anishinaabe = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_anishinaabe
+			modifier = { }
+		}
+		culture_apache = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_apache
+			modifier = { }
+		}
+		culture_arawak = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_arawak
+			modifier = { }
+		}
+		culture_arpitan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_arpitan
+			modifier = { }
+		}
+		culture_athabaskan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_athabaskan
+			modifier = { }
+		}
+		culture_avars = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_avars
+			modifier = { }
+		}
+		culture_blackfoot = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_blackfoot
+			modifier = { }
+		}
+		culture_bolivian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_bolivian
+			modifier = { }
+		}
+		culture_cajun = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_cajun
+			modifier = { }
+		}
+		culture_californian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_californian
+			modifier = { }
+		}
+		culture_carib = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_carib
+			modifier = { }
+		}
+		culture_cheyenne = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_cheyenne
+			modifier = { }
+		}
+		culture_chilean = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_chilean
+			modifier = { }
+		}
+		culture_chipewyan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_chipewyan
+			modifier = { }
+		}
+		culture_choctaw = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_choctaw
+			modifier = { }
+		}
+		culture_coastal_indian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_coastal_indian
+			modifier = { }
+		}
+		culture_colombian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_colombian
+			modifier = { }
+		}
+		culture_comanche = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_comanche
+			modifier = { }
+		}
+		culture_copt = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_copt
+			modifier = { }
+		}
+		culture_cordobese = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_cordobese
+			modifier = { }
+		}
+		culture_cossack = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_cossack
+			modifier = { }
+		}
+		culture_crow = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_crow
+			modifier = { }
+		}
+		culture_cuyan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_cuyan
+			modifier = { }
+		}
+		culture_dargins = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_dargins
+			modifier = { }
+		}
+		culture_dayak = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_dayak
+			modifier = { }
+		}
+		culture_druzes = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_druzes
+			modifier = { }
+		}
+		culture_ecuadorian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_ecuadorian
+			modifier = { }
+		}
+		culture_formosan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_formosan
+			modifier = { }
+		}
+		culture_french_australian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_french_australian
+			modifier = { }
+		}
+		culture_frisian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_frisian
+			modifier = { }
+		}
+		culture_fuegian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_fuegian
+			modifier = { }
+		}
+		culture_gaucho = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_gaucho
+			modifier = { }
+		}
+		culture_griqua = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_griqua
+			modifier = { }
+		}
+		culture_haida = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_haida
+			modifier = { }
+		}
+		culture_han_chinese = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_han_chinese
+			modifier = { }
+		}
+		culture_hanhui = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_hanhui
+			modifier = { }
+		}
+		culture_innu = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_innu
+			modifier = { }
+		}
+		culture_iroquois = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_iroquois
+			modifier = { }
+		}
+		culture_karamanlides = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_karamanlides
+			modifier = { }
+		}
+		culture_kazakh = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_kazakh
+			modifier = { }
+		}
+		culture_khasi = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_khasi
+			modifier = { }
+		}
+		culture_khmu = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_khmu
+			modifier = { }
+		}
+		culture_lezgins = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_lezgins
+			modifier = { }
+		}
+		culture_libyan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_libyan
+			modifier = { }
+		}
+		culture_lurish = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_lurish
+			modifier = { }
+		}
+		culture_mindanao = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_mindanao
+			modifier = { }
+		}
+		culture_mishmi = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_mishmi
+			modifier = { }
+		}
+		culture_miskito = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_miskito
+			modifier = { }
+		}
+		culture_mixtec = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_mixtec
+			modifier = { }
+		}
+		culture_mullato = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_mullato
+			modifier = { }
+		}
+		culture_muscogee = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_muscogee
+			modifier = { }
+		}
+		culture_neolatin = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_neolatin
+			modifier = { }
+		}
+		culture_nez_perce = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_nez_perce
+			modifier = { }
+		}
+		culture_nicobarese = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_nicobarese
+			modifier = { }
+		}
+		culture_noculture = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_noculture
+			modifier = { }
+		}
+		culture_ossetian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_ossetian
+			modifier = { }
+		}
+		culture_pamiri = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_pamiri
+			modifier = { }
+		}
+		culture_paraguayan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_paraguayan
+			modifier = { }
+		}
+		culture_pawnee = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_pawnee
+			modifier = { }
+		}
+		culture_peruvian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_peruvian
+			modifier = { }
+		}
+		culture_plateau_indian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_plateau_indian
+			modifier = { }
+		}
+		culture_pomak = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_pomak
+			modifier = { }
+		}
+		culture_rhinelander = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_rhinelander
+			modifier = { }
+		}
+		culture_romansh = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_romansh
+			modifier = { }
+		}
+		culture_sardinian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_sardinian
+			modifier = { }
+		}
+		culture_sart = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_sart
+			modifier = { }
+		}
+		culture_scots_gaelic = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_scots_gaelic
+			modifier = { }
+		}
+		culture_seminole = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_seminole
+			modifier = { }
+		}
+		culture_shoshone = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_shoshone
+			modifier = { }
+		}
+		culture_syriac = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_syriac
+			modifier = { }
+		}
+		culture_tehuelche = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_tehuelche
+			modifier = { }
+		}
+		culture_tlingit = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_tlingit
+			modifier = { }
+		}
+		culture_ute = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_ute
+			modifier = { }
+		}
+		culture_venezuelan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_venezuelan
+			modifier = { }
+		}
+		culture_yanomami = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_yanomami
+			modifier = { }
+		}
+		culture_yaqui = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_yaqui
+			modifier = { }
+		}
+		culture_yazidis = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_yazidis
+			modifier = { }
+		}
+		culture_yupik = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_yupik
+			modifier = { }
+		}
+		culture_zzz_religion_adamites = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_adamites
+			modifier = { }
+		}
+		culture_zzz_religion_animist = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_animist
+			modifier = { }
+		}
+		culture_zzz_religion_arab_pagan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_arab_pagan
+			modifier = { }
+		}
+		culture_zzz_religion_arian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_arian
+			modifier = { }
+		}
+		culture_zzz_religion_aztec_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_aztec_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_baltic_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_baltic_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_bogomilist = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_bogomilist
+			modifier = { }
+		}
+		culture_zzz_religion_canaanite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_canaanite
+			modifier = { }
+		}
+		culture_zzz_religion_cathar = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_cathar
+			modifier = { }
+		}
+		culture_zzz_religion_catholic = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_catholic
+			modifier = { }
+		}
+		culture_zzz_religion_catholic_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_catholic_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_coptic = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_coptic
+			modifier = { }
+		}
+		culture_zzz_religion_cybelene = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_cybelene
+			modifier = { }
+		}
+		culture_zzz_religion_druidist = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_druidist
+			modifier = { }
+		}
+		culture_zzz_religion_druze = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_druze
+			modifier = { }
+		}
+		culture_zzz_religion_dummy_religion = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_dummy_religion
+			modifier = { }
+		}
+		culture_zzz_religion_finnish_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_finnish_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_fraticelli = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_fraticelli
+			modifier = { }
+		}
+		culture_zzz_religion_gelugpa = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_gelugpa
+			modifier = { }
+		}
+		culture_zzz_religion_german_pagan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_german_pagan
+			modifier = { }
+		}
+		culture_zzz_religion_gnostic = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_gnostic
+			modifier = { }
+		}
+		culture_zzz_religion_hellenic_pagan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_hellenic_pagan
+			modifier = { }
+		}
+		culture_zzz_religion_hetanism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_hetanism
+			modifier = { }
+		}
+		culture_zzz_religion_hindu = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_hindu
+			modifier = { }
+		}
+		culture_zzz_religion_hurufi = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_hurufi
+			modifier = { }
+		}
+		culture_zzz_religion_hussite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_hussite
+			modifier = { }
+		}
+		culture_zzz_religion_ibadi = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_ibadi
+			modifier = { }
+		}
+		culture_zzz_religion_iberian_pagan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_iberian_pagan
+			modifier = { }
+		}
+		culture_zzz_religion_iconoclast = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_iconoclast
+			modifier = { }
+		}
+		culture_zzz_religion_inca_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_inca_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_inti = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_inti
+			modifier = { }
+		}
+		culture_zzz_religion_jain = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_jain
+			modifier = { }
+		}
+		culture_zzz_religion_jewish = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_jewish
+			modifier = { }
+		}
+		culture_zzz_religion_jewish_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_jewish_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_karaite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_karaite
+			modifier = { }
+		}
+		culture_zzz_religion_kemetic = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_kemetic
+			modifier = { }
+		}
+		culture_zzz_religion_kharijite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_kharijite
+			modifier = { }
+		}
+		culture_zzz_religion_lollard = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_lollard
+			modifier = { }
+		}
+		culture_zzz_religion_mahayana = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mahayana
+			modifier = { }
+		}
+		culture_zzz_religion_manichean = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_manichean
+			modifier = { }
+		}
+		culture_zzz_religion_mardukism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mardukism
+			modifier = { }
+		}
+		culture_zzz_religion_mayan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mayan
+			modifier = { }
+		}
+		culture_zzz_religion_mazdaki = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mazdaki
+			modifier = { }
+		}
+		culture_zzz_religion_messalian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_messalian
+			modifier = { }
+		}
+		culture_zzz_religion_mithraism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mithraism
+			modifier = { }
+		}
+		culture_zzz_religion_monophysite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_monophysite
+			modifier = { }
+		}
+		culture_zzz_religion_monothelite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_monothelite
+			modifier = { }
+		}
+		culture_zzz_religion_mormon = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_mormon
+			modifier = { }
+		}
+		culture_zzz_religion_muism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_muism
+			modifier = { }
+		}
+		culture_zzz_religion_nahuatl = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_nahuatl
+			modifier = { }
+		}
+		culture_zzz_religion_nestorian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_nestorian
+			modifier = { }
+		}
+		culture_zzz_religion_noreligion = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_noreligion
+			modifier = { }
+		}
+		culture_zzz_religion_norse_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_norse_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_orthodox = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_orthodox
+			modifier = { }
+		}
+		culture_zzz_religion_orthodox_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_orthodox_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_paulician = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_paulician
+			modifier = { }
+		}
+		culture_zzz_religion_pre_schism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_pre_schism
+			modifier = { }
+		}
+		culture_zzz_religion_protestant = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_protestant
+			modifier = { }
+		}
+		culture_zzz_religion_protestant_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_protestant_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_samaritan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_samaritan
+			modifier = { }
+		}
+		culture_zzz_religion_scythian_pagan = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_scythian_pagan
+			modifier = { }
+		}
+		culture_zzz_religion_shamanism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_shamanism
+			modifier = { }
+		}
+		culture_zzz_religion_shiite = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_shiite
+			modifier = { }
+		}
+		culture_zzz_religion_shiite_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_shiite_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_shinto = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_shinto
+			modifier = { }
+		}
+		culture_zzz_religion_sikh = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_sikh
+			modifier = { }
+		}
+		culture_zzz_religion_slavic_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_slavic_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_sunni = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_sunni
+			modifier = { }
+		}
+		culture_zzz_religion_sunni_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_sunni_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_tengri_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_tengri_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_theravada = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_theravada
+			modifier = { }
+		}
+		culture_zzz_religion_tibet_bon = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_tibet_bon
+			modifier = { }
+		}
+		culture_zzz_religion_totemism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_totemism
+			modifier = { }
+		}
+		culture_zzz_religion_waldensian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_waldensian
+			modifier = { }
+		}
+		culture_zzz_religion_west_african_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_west_african_pagan_reformed
+			modifier = { }
+		}
+		culture_zzz_religion_yazidi = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_yazidi
+			modifier = { }
+		}
+		culture_zzz_religion_zamolxism = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_zamolxism
+			modifier = { }
+		}
+		culture_zzz_religion_zikri = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_zikri
+			modifier = { }
+		}
+		culture_zzz_religion_zoroastrian = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_zoroastrian
+			modifier = { }
+		}
+		culture_zzz_religion_zoroastrian_heresy = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_zoroastrian_heresy
+			modifier = { }
+		}
+		culture_zzz_religion_zun_pagan_reformed = {
+			removal_cost = -1
+			allowed = { always = no } allowed_civil_war = { always = yes }
+			picture = culture_zzz_religion_zun_pagan_reformed
+			modifier = { }
+		}
 	}
 }

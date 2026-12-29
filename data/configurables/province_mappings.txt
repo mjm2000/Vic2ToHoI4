@@ -2389,6 +2389,7 @@
 	link = { vic2 = 1052 hoi4 = 7624 hoi4 = 1450 hoi4 = 4463 hoi4 = 3711 } # Derbent -> Derbent, Akhty, Izberbash, Rutul
 	link = { vic2 = 1053 hoi4 = 7554 hoi4 = 3668 hoi4 = 9645 hoi4 = 6689 } # Gunib -> Tsurib, Makhachkala, Buynaksk, Khunzakh
 	link = { vic2 = 1054 hoi4 = 670 hoi4 = 11614 hoi4 = 9628 hoi4 = 9647 } # Vladikavkaz -> Urus-Martan, Ardon, Ordzhonikidze, Malgobek
+	link = { vic2 = 3684 vic2 = 3689 hoi4 = 6702 } # Galyugaevskaya, Mozdok (e.g. TGC) -> Shali; also used if mod-specific *_province_mappings.txt is not picked up
 	link = { vic2 = 1055 hoi4 = 3672 hoi4 = 11632 hoi4 = 683 hoi4 = 3682 hoi4 = 6702 hoi4 = 666 } # Grozny -> Groznyy, Naurskaya, Shelkovskaya, Khasavyurt, Kurskaya, Shali
 	link = { vic2 = 1057 hoi4 = 700 hoi4 = 6748 hoi4 = 712 hoi4 = 6730 hoi4 = 728 hoi4 = 6701 } # Kizylyar -> Kraynovka, Kochubey, Terekli-Mekteb, Tarumovka, land, Kizilyurt
 	link = { comment = "* * Nenetsia" }

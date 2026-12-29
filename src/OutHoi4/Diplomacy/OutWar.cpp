@@ -4,6 +4,11 @@
 
 std::ostream& HoI4::operator<<(std::ostream& out, const War& theWar)
 {
+	if (theWar.originalDefender.empty() || theWar.originalAttacker.empty())
+	{
+		return out;
+	}
+
 	out << "declare_war_on = {\n";
 	out << "\ttarget = " << theWar.originalDefender << "\n";
 	out << "\ttype = " << theWar.CB << "\n";

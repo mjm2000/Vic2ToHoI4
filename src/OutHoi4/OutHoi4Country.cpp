@@ -17,6 +17,7 @@
 #include "src/OutHoi4/OutFocusTree.h"
 #include "src/OutHoi4/OutTechnologies.h"
 #include <ranges>
+#include <set>
 #include <string>
 
 
@@ -716,7 +717,9 @@ void HoI4::outputPortraits(std::ostream& portraitsFile, const HoI4::Country& the
 }
 
 
-void outputHistory(const HoI4::Country& theCountry, const Configuration& theConfiguration);
+void outputHistory(const HoI4::Country& theCountry,
+	 const Configuration& theConfiguration,
+	 const std::set<std::string>& activeCountries);
 void outputOOB(const std::vector<HoI4::DivisionTemplateType>& divisionTemplates,
 	 const HoI4::Country& theCountry,
 	 const Configuration& theConfiguration);
@@ -724,14 +727,15 @@ void outputCommonCountryFile(const HoI4::Country& theCountry, const Configuratio
 
 void HoI4::outputCountry(const std::vector<DivisionTemplateType>& divisionTemplates,
 	 const Country& theCountry,
-	 const Configuration& theConfiguration)
+	 const Configuration& theConfiguration,
+	 const std::set<std::string>& activeCountries)
 {
 	if (theCountry.getCapitalState())
 	{
 		const auto& outputName = theConfiguration.getOutputName();
 		const auto& tag = theCountry.getTag();
 
-		outputHistory(theCountry, theConfiguration);
+		outputHistory(theCountry, theConfiguration, activeCountries);
 		outputOOB(divisionTemplates, theCountry, theConfiguration);
 		outputCommonCountryFile(theCountry, theConfiguration);
 		outputAdvisorIdeas(tag, theConfiguration.getOutputName(), theCountry);
@@ -766,7 +770,8 @@ void outputPolitics(std::ostream& output,
 	 const std::map<std::string, int>& ideologySupport);
 void outputRelations(std::ostream& output,
 	 const std::string& tag,
-	 const std::map<std::string, HoI4::Relations>& relations);
+	 const std::map<std::string, HoI4::Relations>& relations,
+	 const std::set<std::string>& activeCountries);
 void outputFactions(std::ostream& output, const std::string& tag, const std::optional<HoI4::Faction>& faction);
 void outputIdeas(std::ostream& output,
 	 const bool& greatPower,
@@ -788,7 +793,9 @@ void outputOperatives(std::ostream& output,
 void outputGlobalEventTargets(std::ostream& output, const std::set<std::string>& eventTargets);
 
 
-void outputHistory(const HoI4::Country& theCountry, const Configuration& theConfiguration)
+void outputHistory(const HoI4::Country& theCountry,
+	 const Configuration& theConfiguration,
+	 const std::set<std::string>& activeCountries)
 {
 	const auto& tag = theCountry.getTag();
 	const auto& governmentIdeology = theCountry.getGovernmentIdeology();
@@ -831,7 +838,7 @@ void outputHistory(const HoI4::Country& theCountry, const Configuration& theConf
 		 theCountry.getIdeologySupport());
 	outputPuppets(output, tag, governmentIdeology, theCountry.getPuppets(), theCountry.getPuppetMaster());
 	outputAlliances(output, theCountry.getAllies());
-	outputRelations(output, tag, theCountry.getRelations());
+	outputRelations(output, tag, theCountry.getRelations(), activeCountries);
 	outputFactions(output, tag, theCountry.getFaction());
 	outputIdeas(output,
 		 theCountry.isGreatPower(),
@@ -1072,11 +1079,16 @@ void outputAlliances(std::ostream& output, const std::set<std::string>& allies)
 
 void outputRelations(std::ostream& output,
 	 const std::string& tag,
-	 const std::map<std::string, HoI4::Relations>& relations)
+	 const std::map<std::string, HoI4::Relations>& relations,
+	 const std::set<std::string>& activeCountries)
 {
 	for (const auto& [relationTarget, relation]: relations)
 	{
 		if (relationTarget == tag)
+		{
+			continue;
+		}
+		if (!activeCountries.contains(relationTarget))
 		{
 			continue;
 		}

@@ -163,7 +163,7 @@ foreign_influence = {
 				is_puppet_of = ROOT
 			}
 			FROM = {
-				communism > 0.6
+				has_government = communism
 			}
 			FROM = {
 				NOT = { has_government = radical }

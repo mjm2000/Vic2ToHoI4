@@ -67,7 +67,7 @@ std::string Mappers::GovernmentMapper::getLeaderIdeologyForCountry(const std::st
 	 const std::string& Vic2RulingIdeology,
 	 bool debug) const
 {
-	std::string ideology = "neutrality";
+	std::string ideology = "dictatorship_neutral";
 	for (const auto& mapping: governmentMap)
 	{
 		if (governmentMatches(mapping, sourceGovernment) && rulingIdeologyMatches(mapping, Vic2RulingIdeology) &&

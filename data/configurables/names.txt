@@ -2228,6 +2228,7 @@ etrurian = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 euxinian = {
@@ -3826,6 +3827,7 @@ lemnian = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 lendu = {
@@ -4768,6 +4770,7 @@ neotyrrhenian = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 nepali = {
@@ -5770,6 +5773,7 @@ rhaetian = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 rollonian = {
@@ -6920,6 +6924,7 @@ tyrrhafrican = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 tyrrhaustralian = {
@@ -6937,6 +6942,7 @@ tyrrhaustralian = {
 	electronic_companies = { Aesar }
 	car_companies = { "Tular Spural" }
 	aircraft_companies = { Þesan }
+	industry_companies = { Camna }
 	intelligence_agencies = { Spurana }
 }
 ualonuth = {
@@ -7682,6 +7688,839 @@ unrecognized = {
 	aircraft_companies = { "[Redacted] Air Utd." }
 	intelligence_agencies = { "[Expunged]" }
 }
+# Cultures added to suppress debug warnings - these are minor/mod cultures from HPM, TGC, and similar mods
+# Entries are stubs; contributions of better data are welcome
+
+acadian = {
+	callsigns = { Acadie Cajun Creole }
+	car_companies = { "Acadie Motors" }
+	weapon_companies = { "Acadien Arms" }
+	aircraft_companies = { "Acadie Air" }
+	naval_companies = { "Acadien Shipyards" }
+	industry_companies = { "Industries Acadiennes" }
+	electronic_companies = { "Electronique Acadienne" }
+	intelligence_agencies = { "Renseignement Acadien" }
+}
+alawites = {
+	callsigns = { Nusayr Latakia Tartus }
+	car_companies = { "Alawi Motors" }
+	weapon_companies = { "Coastal Arms" }
+	aircraft_companies = { "Latakia Air" }
+	naval_companies = { "Mediterranean Shipyards" }
+	industry_companies = { "Alawi Industries" }
+	electronic_companies = { "Syrian Electronics" }
+	intelligence_agencies = { "Mukhabarat al-Alawiyin" }
+}
+aleut = {
+	callsigns = { Unalaska Attu Pribilof }
+	car_companies = { "Aleut Motors" }
+	weapon_companies = { "Arctic Arms" }
+	aircraft_companies = { "Aleutian Air" }
+	naval_companies = { "Aleut Kayak Works" }
+	industry_companies = { "Aleut Industries" }
+	electronic_companies = { "Aleutian Electronics" }
+	intelligence_agencies = { "Aleut Council" }
+}
+andanamese = {
+	callsigns = { Andaman Nicobar "Great Andaman" }
+	car_companies = { "Island Motors" }
+	weapon_companies = { "Andaman Arms" }
+	aircraft_companies = { "Island Air" }
+	naval_companies = { "Andaman Shipyards" }
+	industry_companies = { "Andaman Industries" }
+	electronic_companies = { "Island Electronics" }
+	intelligence_agencies = { "Andaman Intelligence" }
+}
+anglo_indian = {
+	callsigns = { "Anglo-Indian" Calcutta Bombay }
+	car_companies = { "Indo-British Motors" }
+	weapon_companies = { "Anglo-Indian Arms" }
+	aircraft_companies = { "Hindustan Airways" }
+	naval_companies = { "Calcutta Shipyards" }
+	industry_companies = { "Anglo-Indian Industries" }
+	electronic_companies = { "Indo-British Electronics" }
+	intelligence_agencies = { "Anglo-Indian Bureau" }
+}
+anishinaabe = {
+	callsigns = { Ojibwe Chippewa Odawa }
+	car_companies = { "Great Lakes Motors" }
+	weapon_companies = { "Anishinaabe Arms" }
+	aircraft_companies = { "Woodland Air" }
+	naval_companies = { "Great Lakes Canoe Works" }
+	industry_companies = { "Anishinaabe Industries" }
+	electronic_companies = { "Woodland Electronics" }
+	intelligence_agencies = { "Anishinaabe Council" }
+}
+apache = {
+	callsigns = { Chiricahua Mescalero Jicarilla }
+	car_companies = { "Desert Motors" }
+	weapon_companies = { "Apache Arms" }
+	aircraft_companies = { "Southwestern Air" }
+	naval_companies = { "Apache River Works" }
+	industry_companies = { "Apache Industries" }
+	electronic_companies = { "Sonoran Electronics" }
+	intelligence_agencies = { "Apache Council" }
+}
+arawak = {
+	callsigns = { Taino Carib "Greater Antilles" }
+	car_companies = { "Caribbean Motors" }
+	weapon_companies = { "Arawak Arms" }
+	aircraft_companies = { "Caribbean Air" }
+	naval_companies = { "Arawak Canoe Works" }
+	industry_companies = { "Arawak Industries" }
+	electronic_companies = { "Caribbean Electronics" }
+	intelligence_agencies = { "Arawak Council" }
+}
+arpitan = {
+	callsigns = { Savoie "Franco-Provencal" Burgundy }
+	car_companies = { "Savoie Motors" }
+	weapon_companies = { "Arpitan Arms" }
+	aircraft_companies = { "Arpitan Air" }
+	naval_companies = { "Rhone Shipyards" }
+	industry_companies = { "Industries Arpitanes" }
+	electronic_companies = { "Electronique Arpitane" }
+	intelligence_agencies = { "Service Arpitan" }
+}
+athabaskan = {
+	callsigns = { Dene Chipewyan Yellowknife }
+	car_companies = { "Northern Motors" }
+	weapon_companies = { "Athabaskan Arms" }
+	aircraft_companies = { "Northern Air" }
+	naval_companies = { "Dene River Works" }
+	industry_companies = { "Athabaskan Industries" }
+	electronic_companies = { "Northern Electronics" }
+	intelligence_agencies = { "Athabaskan Council" }
+}
+avars = {
+	callsigns = { Dagestan Caucasus "Mountain People" }
+	car_companies = { "Avar Motors" }
+	weapon_companies = { "Caucasian Arms" }
+	aircraft_companies = { "Caucasus Air" }
+	naval_companies = { "Caspian Shipyards" }
+	industry_companies = { "Avar Industries" }
+	electronic_companies = { "Caucasian Electronics" }
+	intelligence_agencies = { "Avar Security Service" }
+}
+blackfoot = {
+	callsigns = { Siksika Kainai Piikani }
+	car_companies = { "Plains Motors" }
+	weapon_companies = { "Blackfoot Arms" }
+	aircraft_companies = { "Prairie Air" }
+	naval_companies = { "Blackfoot River Works" }
+	industry_companies = { "Blackfoot Industries" }
+	electronic_companies = { "Prairie Electronics" }
+	intelligence_agencies = { "Blackfoot Council" }
+}
+bolivian = {
+	callsigns = { Altiplano Potosi Sucre }
+	car_companies = { "Bolivian Motors" }
+	weapon_companies = { "Andean Arms" }
+	aircraft_companies = { "Lloyd Aereo Boliviano" }
+	naval_companies = { "Titicaca Shipyards" }
+	industry_companies = { "Industrias Bolivianas" }
+	electronic_companies = { "Electronica Boliviana" }
+	intelligence_agencies = { "Inteligencia Boliviana" }
+}
+cajun = {
+	callsigns = { Bayou Louisiana Creole }
+	car_companies = { "Bayou Motors" }
+	weapon_companies = { "Louisiana Arms" }
+	aircraft_companies = { "Cajun Air" }
+	naval_companies = { "Gulf Shipyards" }
+	industry_companies = { "Cajun Industries" }
+	electronic_companies = { "Bayou Electronics" }
+	intelligence_agencies = { "Cajun Bureau" }
+}
+californian = {
+	callsigns = { "Golden State" Pacific "Bear Republic" }
+	car_companies = { "California Motors" }
+	weapon_companies = { "Pacific Arms" }
+	aircraft_companies = { "California Airways" }
+	naval_companies = { "San Francisco Shipyards" }
+	industry_companies = { "California Industries" }
+	electronic_companies = { "Pacific Electronics" }
+	intelligence_agencies = { "California Bureau" }
+}
+carib = {
+	callsigns = { Carib Arawak "Lesser Antilles" }
+	car_companies = { "Island Motors" }
+	weapon_companies = { "Carib Arms" }
+	aircraft_companies = { "Caribbean Air" }
+	naval_companies = { "Carib Canoe Works" }
+	industry_companies = { "Carib Industries" }
+	electronic_companies = { "Antilles Electronics" }
+	intelligence_agencies = { "Carib Council" }
+}
+cheyenne = {
+	callsigns = { Cheyenne Arapaho "Dog Soldiers" }
+	car_companies = { "Plains Motors" }
+	weapon_companies = { "Cheyenne Arms" }
+	aircraft_companies = { "Great Plains Air" }
+	naval_companies = { "Cheyenne River Works" }
+	industry_companies = { "Cheyenne Industries" }
+	electronic_companies = { "Prairie Electronics" }
+	intelligence_agencies = { "Cheyenne Council" }
+}
+chilean = {
+	callsigns = { Atacama Patagonia Santiago }
+	car_companies = { "Chilena Motors" }
+	weapon_companies = { "FAMAE" }
+	aircraft_companies = { "LAN Chile" }
+	naval_companies = { "ASMAR" }
+	industry_companies = { "Industrias Chilenas" }
+	electronic_companies = { "Electronica Chilena" }
+	intelligence_agencies = { "DINA" }
+}
+chipewyan = {
+	callsigns = { Dene Athabasca "Barren Lands" }
+	car_companies = { "Northern Motors" }
+	weapon_companies = { "Chipewyan Arms" }
+	aircraft_companies = { "Subarctic Air" }
+	naval_companies = { "Athabasca Works" }
+	industry_companies = { "Chipewyan Industries" }
+	electronic_companies = { "Northern Electronics" }
+	intelligence_agencies = { "Chipewyan Council" }
+}
+choctaw = {
+	callsigns = { Choctaw Mississippi "Five Civilized" }
+	car_companies = { "Southern Plains Motors" }
+	weapon_companies = { "Choctaw Arms" }
+	aircraft_companies = { "Choctaw Air" }
+	naval_companies = { "Gulf Works" }
+	industry_companies = { "Choctaw Industries" }
+	electronic_companies = { "Southern Electronics" }
+	intelligence_agencies = { "Choctaw Council" }
+}
+coastal_indian = {
+	callsigns = { "Pacific Coast" Northwest "Totem Pole" }
+	car_companies = { "Coastal Motors" }
+	weapon_companies = { "Coastal Arms" }
+	aircraft_companies = { "Pacific Air" }
+	naval_companies = { "Pacific Canoe Works" }
+	industry_companies = { "Coastal Industries" }
+	electronic_companies = { "Pacific Electronics" }
+	intelligence_agencies = { "Coastal Council" }
+}
+colombian = {
+	callsigns = { Colombia Bogota Medellin }
+	car_companies = { "Colombiana Motors" }
+	weapon_companies = { "Indumil" }
+	aircraft_companies = { "Avianca" }
+	naval_companies = { "COTECMAR" }
+	industry_companies = { "Industrias Colombianas" }
+	electronic_companies = { "Electronica Colombiana" }
+	intelligence_agencies = { "DAS" }
+}
+comanche = {
+	callsigns = { Comanche Numunuu "Lords of the Plains" }
+	car_companies = { "Texas Plains Motors" }
+	weapon_companies = { "Comanche Arms" }
+	aircraft_companies = { "Southern Plains Air" }
+	naval_companies = { "Comanche River Works" }
+	industry_companies = { "Comanche Industries" }
+	electronic_companies = { "Plains Electronics" }
+	intelligence_agencies = { "Comanche Council" }
+}
+copt = {
+	callsigns = { Copt Alexandria "Upper Egypt" }
+	car_companies = { "Coptic Motors" }
+	weapon_companies = { "Coptic Arms" }
+	aircraft_companies = { "Coptic Air" }
+	naval_companies = { "Nile Shipyards" }
+	industry_companies = { "Coptic Industries" }
+	electronic_companies = { "Coptic Electronics" }
+	intelligence_agencies = { "Coptic Intelligence" }
+}
+cordobese = {
+	callsigns = { Cordoba Andalusia Caliphate }
+	car_companies = { "Cordobesa Motors" }
+	weapon_companies = { "Cordoba Arms" }
+	aircraft_companies = { "Andalusian Air" }
+	naval_companies = { "Guadalquivir Shipyards" }
+	industry_companies = { "Industrias Cordobesas" }
+	electronic_companies = { "Electronica Cordobesa" }
+	intelligence_agencies = { "Servicio Cordobes" }
+}
+cossack = {
+	callsigns = { Zaporozhye Don Kuban }
+	car_companies = { "Steppes Motors" }
+	weapon_companies = { "Cossack Arms" }
+	aircraft_companies = { "Steppe Air" }
+	naval_companies = { "Black Sea Shipyards" }
+	industry_companies = { "Cossack Industries" }
+	electronic_companies = { "Steppe Electronics" }
+	intelligence_agencies = { "Cossack Host Intelligence" }
+}
+crow = {
+	callsigns = { Apsaroke Crow "Big Horn" }
+	car_companies = { "Mountain Plains Motors" }
+	weapon_companies = { "Crow Arms" }
+	aircraft_companies = { "Montana Air" }
+	naval_companies = { "Yellowstone Works" }
+	industry_companies = { "Crow Industries" }
+	electronic_companies = { "Montana Electronics" }
+	intelligence_agencies = { "Crow Council" }
+}
+cuyan = {
+	callsigns = { Cuyo Mendoza "Andean Foothills" }
+	car_companies = { "Cuyana Motors" }
+	weapon_companies = { "Andean Arms" }
+	aircraft_companies = { "Cuyana Air" }
+	naval_companies = { "Cuyana River Works" }
+	industry_companies = { "Industrias Cuyanas" }
+	electronic_companies = { "Electronica Cuyana" }
+	intelligence_agencies = { "Inteligencia Cuyana" }
+}
+dargins = {
+	callsigns = { Dargwa Dagestan Caucasus }
+	car_companies = { "Dargwa Motors" }
+	weapon_companies = { "Dargin Arms" }
+	aircraft_companies = { "Caucasus Air" }
+	naval_companies = { "Caspian Shipyards" }
+	industry_companies = { "Dargin Industries" }
+	electronic_companies = { "Dargwa Electronics" }
+	intelligence_agencies = { "Dargin Security Service" }
+}
+dayak = {
+	callsigns = { Dayak Borneo Sarawak }
+	car_companies = { "Borneo Motors" }
+	weapon_companies = { "Dayak Arms" }
+	aircraft_companies = { "Borneo Air" }
+	naval_companies = { "Borneo Shipyards" }
+	industry_companies = { "Dayak Industries" }
+	electronic_companies = { "Borneo Electronics" }
+	intelligence_agencies = { "Dayak Council" }
+}
+druzes = {
+	callsigns = { Druze Jebel Lebanon }
+	car_companies = { "Druze Motors" }
+	weapon_companies = { "Druze Arms" }
+	aircraft_companies = { "Levant Air" }
+	naval_companies = { "Mediterranean Shipyards" }
+	industry_companies = { "Druze Industries" }
+	electronic_companies = { "Levant Electronics" }
+	intelligence_agencies = { "Druze Intelligence" }
+}
+ecuadorian = {
+	callsigns = { Ecuador Quito Guayaquil }
+	car_companies = { "Ecuatoriana Motors" }
+	weapon_companies = { "Andean Arms" }
+	aircraft_companies = { "Ecuatoriana Airlines" }
+	naval_companies = { "ASTINAVE" }
+	industry_companies = { "Industrias Ecuatorianas" }
+	electronic_companies = { "Electronica Ecuatoriana" }
+	intelligence_agencies = { "SENAIN" }
+}
+formosan = {
+	callsigns = { Formosa Taiwan "Beautiful Island" }
+	car_companies = { "Formosa Motors" }
+	weapon_companies = { "Formosan Arms" }
+	aircraft_companies = { "Formosa Air" }
+	naval_companies = { "Taiwan Shipyards" }
+	industry_companies = { "Formosan Industries" }
+	electronic_companies = { "Formosa Electronics" }
+	intelligence_agencies = { "Formosan Intelligence" }
+}
+french_australian = {
+	callsigns = { "French Australia" "Terre Napoleon" Queensland }
+	car_companies = { "Franco-Australian Motors" }
+	weapon_companies = { "Southern Cross Arms" }
+	aircraft_companies = { "Franco-Australian Air" }
+	naval_companies = { "Southern Shipyards" }
+	industry_companies = { "Franco-Australian Industries" }
+	electronic_companies = { "Franco-Australian Electronics" }
+	intelligence_agencies = { "Franco-Australian Bureau" }
+}
+frisian = {
+	female_names = { Emma Anke Grietje Rixt Tryntsje }
+	callsigns = { Frisian Friesland Wadden }
+	car_companies = { "Fries Motors" }
+	weapon_companies = { "Frisian Arms" }
+	aircraft_companies = { "Frisian Air" }
+	naval_companies = { "Frisian Shipyards" }
+	industry_companies = { "Frisian Industries" }
+	electronic_companies = { "Frisian Electronics" }
+	intelligence_agencies = { "Frisian Intelligence" }
+}
+fuegian = {
+	callsigns = { "Tierra del Fuego" Yahgan Ona }
+	car_companies = { "Fueguino Motors" }
+	weapon_companies = { "Fueguino Arms" }
+	aircraft_companies = { "Fueguino Air" }
+	naval_companies = { "Beagle Channel Works" }
+	industry_companies = { "Fueguino Industries" }
+	electronic_companies = { "Fueguino Electronics" }
+	intelligence_agencies = { "Fueguino Council" }
+}
+gaucho = {
+	callsigns = { Gaucho Pampa "River Plate" }
+	car_companies = { "Pampa Motors" }
+	weapon_companies = { "Gaucho Arms" }
+	aircraft_companies = { "Pampa Air" }
+	naval_companies = { "Rio de la Plata Shipyards" }
+	industry_companies = { "Industrias Gauchas" }
+	electronic_companies = { "Electronica Gaucha" }
+	intelligence_agencies = { "Inteligencia Gaucha" }
+}
+griqua = {
+	callsigns = { Griqua "Cape Colony" Griqualand }
+	car_companies = { "Griqua Motors" }
+	weapon_companies = { "Griqua Arms" }
+	aircraft_companies = { "Griqua Air" }
+	naval_companies = { "Cape Shipyards" }
+	industry_companies = { "Griqua Industries" }
+	electronic_companies = { "Griqua Electronics" }
+	intelligence_agencies = { "Griqua Intelligence" }
+}
+haida = {
+	callsigns = { Haida "Queen Charlotte" "Haida Gwaii" }
+	car_companies = { "Pacific Northwest Motors" }
+	weapon_companies = { "Haida Arms" }
+	aircraft_companies = { "Pacific Northwest Air" }
+	naval_companies = { "Haida Canoe Works" }
+	industry_companies = { "Haida Industries" }
+	electronic_companies = { "Pacific Northwest Electronics" }
+	intelligence_agencies = { "Haida Council" }
+}
+han_chinese = {
+	female_names = { Wei Fang Li Na Hua Yan }
+	callsigns = { Han "Middle Kingdom" Celestial }
+	car_companies = { "Zhonghua Motors" }
+	weapon_companies = { "Hanyang Arsenal" }
+	aircraft_companies = { "China Airways" }
+	naval_companies = { "Jiangnan Shipyard" }
+	industry_companies = { "Zhonghua Industries" }
+	electronic_companies = { "Zhonghua Electronics" }
+	intelligence_agencies = { "Jinyiwei" }
+}
+hanhui = {
+	callsigns = { Hui "Chinese Muslim" Dongxiang }
+	car_companies = { "Hui Motors" }
+	weapon_companies = { "Hui Arms" }
+	aircraft_companies = { "Hui Air" }
+	naval_companies = { "Yellow River Works" }
+	industry_companies = { "Hui Industries" }
+	electronic_companies = { "Hui Electronics" }
+	intelligence_agencies = { "Hui Intelligence" }
+}
+innu = {
+	callsigns = { Innu Montagnais Naskapi }
+	car_companies = { "Labrador Motors" }
+	weapon_companies = { "Innu Arms" }
+	aircraft_companies = { "Labrador Air" }
+	naval_companies = { "St-Lawrence Works" }
+	industry_companies = { "Innu Industries" }
+	electronic_companies = { "Labrador Electronics" }
+	intelligence_agencies = { "Innu Council" }
+}
+iroquois = {
+	callsigns = { Haudenosaunee Mohawk Seneca }
+	car_companies = { "Iroquois Motors" }
+	weapon_companies = { "Haudenosaunee Arms" }
+	aircraft_companies = { "Six Nations Air" }
+	naval_companies = { "Great Lakes Works" }
+	industry_companies = { "Iroquois Industries" }
+	electronic_companies = { "Six Nations Electronics" }
+	intelligence_agencies = { "Iroquois Confederacy Intelligence" }
+}
+karamanlides = {
+	callsigns = { Karamanli Anatolia "Turkish Greek" }
+	car_companies = { "Anatolian Motors" }
+	weapon_companies = { "Karamanli Arms" }
+	aircraft_companies = { "Anatolian Air" }
+	naval_companies = { "Anatolian Shipyards" }
+	industry_companies = { "Karamanli Industries" }
+	electronic_companies = { "Anatolian Electronics" }
+	intelligence_agencies = { "Karamanli Intelligence" }
+}
+kazakh = {
+	female_names = { Asel Ainur Gulnara Zarina Kamilla }
+	callsigns = { Kazakhstan Steppe "Great Horde" }
+	car_companies = { "Kazakh Motors" }
+	weapon_companies = { "Kazakh Arms" }
+	aircraft_companies = { "Air Kazakhstan" }
+	naval_companies = { "Caspian Shipyards" }
+	industry_companies = { "Kazakh Industries" }
+	electronic_companies = { "Kazakh Electronics" }
+	intelligence_agencies = { "Kazakhskaya Razvedka" }
+}
+khasi = {
+	female_names = { Aidahun Beiladahun Meidalin Silbadahun Tiamei }
+	callsigns = { Khasi Meghalaya "Seven Sisters" }
+	car_companies = { "Khasi Motors" }
+	weapon_companies = { "Khasi Arms" }
+	aircraft_companies = { "Northeast Air" }
+	naval_companies = { "Brahmaputra Works" }
+	industry_companies = { "Khasi Industries" }
+	electronic_companies = { "Northeast Electronics" }
+	intelligence_agencies = { "Khasi Council" }
+}
+khmu = {
+	callsigns = { Khmu Laos "Mountain People" }
+	car_companies = { "Mekong Motors" }
+	weapon_companies = { "Khmu Arms" }
+	aircraft_companies = { "Mekong Air" }
+	naval_companies = { "Mekong River Works" }
+	industry_companies = { "Khmu Industries" }
+	electronic_companies = { "Mekong Electronics" }
+	intelligence_agencies = { "Khmu Council" }
+}
+kuki-chin = {
+	female_names = { Lalremi Lalzuali Mimi Nini Zovi }
+	callsigns = { Kuki Chin Mizoram }
+	car_companies = { "Chin Hills Motors" }
+	weapon_companies = { "Kuki Arms" }
+	aircraft_companies = { "Chin Air" }
+	naval_companies = { "Irrawaddy Works" }
+	industry_companies = { "Kuki-Chin Industries" }
+	electronic_companies = { "Chin Hills Electronics" }
+	intelligence_agencies = { "Kuki Council" }
+}
+lezgins = {
+	callsigns = { Lezgi Dagestan Azerbaijan }
+	car_companies = { "Lezgin Motors" }
+	weapon_companies = { "Lezgin Arms" }
+	aircraft_companies = { "Caucasus Air" }
+	naval_companies = { "Caspian Works" }
+	industry_companies = { "Lezgin Industries" }
+	electronic_companies = { "Lezgin Electronics" }
+	intelligence_agencies = { "Lezgin Security" }
+}
+libyan = {
+	female_names = { Fatima Amina Khadija Maryam Nadia }
+	callsigns = { Libya Tripoli Cyrenaica }
+	car_companies = { "Libyan Motors" }
+	weapon_companies = { "Desert Arms" }
+	aircraft_companies = { "Libyan Arab Airlines" }
+	naval_companies = { "Tripoli Shipyards" }
+	industry_companies = { "Libyan Industries" }
+	electronic_companies = { "Libyan Electronics" }
+	intelligence_agencies = { "Libyan Intelligence" }
+}
+lurish = {
+	callsigns = { Lur Lorestan Zagros }
+	car_companies = { "Lurish Motors" }
+	weapon_companies = { "Lur Arms" }
+	aircraft_companies = { "Zagros Air" }
+	naval_companies = { "Persian Gulf Works" }
+	industry_companies = { "Lurish Industries" }
+	electronic_companies = { "Zagros Electronics" }
+	intelligence_agencies = { "Lur Intelligence" }
+}
+mindanao = {
+	callsigns = { Mindanao Moro Sulu }
+	car_companies = { "Mindanao Motors" }
+	weapon_companies = { "Moro Arms" }
+	aircraft_companies = { "Mindanao Air" }
+	naval_companies = { "Mindanao Shipyards" }
+	industry_companies = { "Mindanao Industries" }
+	electronic_companies = { "Mindanao Electronics" }
+	intelligence_agencies = { "Moro Council" }
+}
+mishmi = {
+	callsigns = { Mishmi Arunachal "Eastern Himalayas" }
+	car_companies = { "Mishmi Motors" }
+	weapon_companies = { "Mishmi Arms" }
+	aircraft_companies = { "Eastern Himalaya Air" }
+	naval_companies = { "Brahmaputra Works" }
+	industry_companies = { "Mishmi Industries" }
+	electronic_companies = { "Mishmi Electronics" }
+	intelligence_agencies = { "Mishmi Council" }
+}
+miskito = {
+	female_names = { Sika Nora Kaya Maia Lena }
+	callsigns = { Miskito "Mosquito Coast" Nicaragua }
+	car_companies = { "Miskito Motors" }
+	weapon_companies = { "Miskito Arms" }
+	aircraft_companies = { "Caribbean Coast Air" }
+	naval_companies = { "Miskito Canoe Works" }
+	industry_companies = { "Miskito Industries" }
+	electronic_companies = { "Miskito Electronics" }
+	intelligence_agencies = { "Miskito Council" }
+}
+mixtec = {
+	callsigns = { Mixtec Oaxaca Mixteca }
+	car_companies = { "Mixtec Motors" }
+	weapon_companies = { "Mixtec Arms" }
+	aircraft_companies = { "Oaxacan Air" }
+	naval_companies = { "Pacific Mexico Works" }
+	industry_companies = { "Mixtec Industries" }
+	electronic_companies = { "Mixtec Electronics" }
+	intelligence_agencies = { "Mixtec Council" }
+}
+mullato = {
+	female_names = { Maria Carmen Rosa Isabel Elena }
+	callsigns = { Mulato "Mixed Race" Caribbean }
+	car_companies = { "Caribbean Motors" }
+	weapon_companies = { "Caribbean Arms" }
+	aircraft_companies = { "Caribbean Air" }
+	naval_companies = { "Caribbean Shipyards" }
+	industry_companies = { "Caribbean Industries" }
+	electronic_companies = { "Caribbean Electronics" }
+	intelligence_agencies = { "Caribbean Intelligence" }
+}
+muscogee = {
+	callsigns = { Creek Muscogee "Five Civilized" }
+	car_companies = { "Muscogee Motors" }
+	weapon_companies = { "Creek Arms" }
+	aircraft_companies = { "Muscogee Air" }
+	naval_companies = { "Muscogee River Works" }
+	industry_companies = { "Muscogee Industries" }
+	electronic_companies = { "Muscogee Electronics" }
+	intelligence_agencies = { "Muscogee Council" }
+}
+neolatin = {
+	callsigns = { "Neo-Latin" Romance "New Rome" }
+	car_companies = { "Neo-Latin Motors" }
+	weapon_companies = { "Romance Arms" }
+	aircraft_companies = { "Neo-Latin Air" }
+	naval_companies = { "Mediterranean Shipyards" }
+	industry_companies = { "Neo-Latin Industries" }
+	electronic_companies = { "Neo-Latin Electronics" }
+	intelligence_agencies = { "Neo-Latin Intelligence" }
+}
+nez_perce = {
+	callsigns = { "Nez Perce" Niimipuu Clearwater }
+	car_companies = { "Pacific Northwest Motors" }
+	weapon_companies = { "Nez Perce Arms" }
+	aircraft_companies = { "Plateau Air" }
+	naval_companies = { "Columbia River Works" }
+	industry_companies = { "Nez Perce Industries" }
+	electronic_companies = { "Plateau Electronics" }
+	intelligence_agencies = { "Nez Perce Council" }
+}
+nicobarese = {
+	callsigns = { Nicobar Andaman "Island People" }
+	car_companies = { "Nicobar Motors" }
+	weapon_companies = { "Nicobar Arms" }
+	aircraft_companies = { "Nicobar Air" }
+	naval_companies = { "Nicobar Canoe Works" }
+	industry_companies = { "Nicobar Industries" }
+	electronic_companies = { "Nicobar Electronics" }
+	intelligence_agencies = { "Nicobar Council" }
+}
+ossetian = {
+	callsigns = { Ossetia Alania Caucasus }
+	car_companies = { "Ossetian Motors" }
+	weapon_companies = { "Alanian Arms" }
+	aircraft_companies = { "Caucasus Air" }
+	naval_companies = { "Black Sea Works" }
+	industry_companies = { "Ossetian Industries" }
+	electronic_companies = { "Ossetian Electronics" }
+	intelligence_agencies = { "Ossetian Security" }
+}
+paraguayan = {
+	callsigns = { Paraguay Asuncion Guarani }
+	car_companies = { "Paraguaya Motors" }
+	weapon_companies = { "Paraguayan Arms" }
+	aircraft_companies = { "Lineas Aereas Paraguayas" }
+	naval_companies = { "Rio Paraguay Works" }
+	industry_companies = { "Industrias Paraguayas" }
+	electronic_companies = { "Electronica Paraguaya" }
+	intelligence_agencies = { "Inteligencia Paraguaya" }
+}
+pawnee = {
+	callsigns = { Pawnee "Loup River" Chaticks }
+	car_companies = { "Great Plains Motors" }
+	weapon_companies = { "Pawnee Arms" }
+	aircraft_companies = { "Nebraska Air" }
+	naval_companies = { "Platte River Works" }
+	industry_companies = { "Pawnee Industries" }
+	electronic_companies = { "Pawnee Electronics" }
+	intelligence_agencies = { "Pawnee Council" }
+}
+peruvian = {
+	callsigns = { Peru Lima Cuzco }
+	car_companies = { "Peruana Motors" }
+	weapon_companies = { "SIMA Arms" }
+	aircraft_companies = { "Faucett Peru" }
+	naval_companies = { "SIMA Callao" }
+	industry_companies = { "Industrias Peruanas" }
+	electronic_companies = { "Electronica Peruana" }
+	intelligence_agencies = { "Inteligencia Peruana" }
+}
+plateau_indian = {
+	callsigns = { Plateau "Columbia Plateau" Interior }
+	car_companies = { "Plateau Motors" }
+	weapon_companies = { "Plateau Arms" }
+	aircraft_companies = { "Plateau Air" }
+	naval_companies = { "Columbia River Works" }
+	industry_companies = { "Plateau Industries" }
+	electronic_companies = { "Plateau Electronics" }
+	intelligence_agencies = { "Plateau Council" }
+}
+pomak = {
+	callsigns = { Pomak Bulgaria "Slavic Muslim" }
+	car_companies = { "Pomak Motors" }
+	weapon_companies = { "Pomak Arms" }
+	aircraft_companies = { "Rhodope Air" }
+	naval_companies = { "Black Sea Works" }
+	industry_companies = { "Pomak Industries" }
+	electronic_companies = { "Pomak Electronics" }
+	intelligence_agencies = { "Pomak Intelligence" }
+}
+rhinelander = {
+	callsigns = { Rhineland Rhine "Western Germany" }
+	car_companies = { "Rheinische Motoren" }
+	weapon_companies = { "Rheinmetall" }
+	aircraft_companies = { "Rheinische Luftfahrt" }
+	naval_companies = { "Rheinische Werften" }
+	industry_companies = { "Rheinische Industrien" }
+	electronic_companies = { "Rheinische Elektronik" }
+	intelligence_agencies = { "Rheinischer Geheimdienst" }
+}
+romansh = {
+	callsigns = { Romansh Graubunden Rhaetia }
+	car_companies = { "Romansh Motors" }
+	weapon_companies = { "Romansh Arms" }
+	aircraft_companies = { "Graubunden Air" }
+	naval_companies = { "Rhine Works" }
+	industry_companies = { "Romansh Industries" }
+	electronic_companies = { "Romansh Electronics" }
+	intelligence_agencies = { "Romansh Intelligence" }
+}
+sardinian = {
+	callsigns = { Sardinia Cagliari Nuraghe }
+	car_companies = { "Sarda Motors" }
+	weapon_companies = { "Sarda Arms" }
+	aircraft_companies = { "Air Sardegna" }
+	naval_companies = { "Cantieri Navali Sardi" }
+	industry_companies = { "Industrie Sarde" }
+	electronic_companies = { "Elettronica Sarda" }
+	intelligence_agencies = { "Servizio Sardo" }
+}
+sart = {
+	callsigns = { Sart Uzbek Transoxiana }
+	car_companies = { "Sart Motors" }
+	weapon_companies = { "Sart Arms" }
+	aircraft_companies = { "Sart Air" }
+	naval_companies = { "Syr Darya Works" }
+	industry_companies = { "Sart Industries" }
+	electronic_companies = { "Sart Electronics" }
+	intelligence_agencies = { "Sart Intelligence" }
+}
+scots_gaelic = {
+	callsigns = { "Scottish Gaelic" Gaidhlig Highland }
+	car_companies = { "Highland Motors" }
+	weapon_companies = { "Highland Arms" }
+	aircraft_companies = { "Highland Air" }
+	naval_companies = { "Clyde Shipyards" }
+	industry_companies = { "Highland Industries" }
+	electronic_companies = { "Highland Electronics" }
+	intelligence_agencies = { "Highland Intelligence" }
+}
+seminole = {
+	callsigns = { Seminole Florida Everglades }
+	car_companies = { "Seminole Motors" }
+	weapon_companies = { "Seminole Arms" }
+	aircraft_companies = { "Seminole Air" }
+	naval_companies = { "Seminole Canoe Works" }
+	industry_companies = { "Seminole Industries" }
+	electronic_companies = { "Seminole Electronics" }
+	intelligence_agencies = { "Seminole Council" }
+}
+shoshone = {
+	callsigns = { Shoshone Snake "Great Basin" }
+	car_companies = { "Basin Motors" }
+	weapon_companies = { "Shoshone Arms" }
+	aircraft_companies = { "Great Basin Air" }
+	naval_companies = { "Snake River Works" }
+	industry_companies = { "Shoshone Industries" }
+	electronic_companies = { "Great Basin Electronics" }
+	intelligence_agencies = { "Shoshone Council" }
+}
+syriac = {
+	female_names = { Miriam Nawra Semiramis Yara Noura }
+	callsigns = { Syriac Aramaic Assyria }
+	car_companies = { "Syriac Motors" }
+	weapon_companies = { "Assyrian Arms" }
+	aircraft_companies = { "Syriac Air" }
+	naval_companies = { "Tigris Works" }
+	industry_companies = { "Syriac Industries" }
+	electronic_companies = { "Syriac Electronics" }
+	intelligence_agencies = { "Syriac Intelligence" }
+}
+tehuelche = {
+	callsigns = { Tehuelche Patagonia "Southern Argentina" }
+	car_companies = { "Tehuelche Motors" }
+	weapon_companies = { "Tehuelche Arms" }
+	aircraft_companies = { "Patagonian Air" }
+	naval_companies = { "Patagonian Works" }
+	industry_companies = { "Tehuelche Industries" }
+	electronic_companies = { "Tehuelche Electronics" }
+	intelligence_agencies = { "Tehuelche Council" }
+}
+tlingit = {
+	callsigns = { Tlingit Alaska "Southeast Alaska" }
+	car_companies = { "Tlingit Motors" }
+	weapon_companies = { "Tlingit Arms" }
+	aircraft_companies = { "Alaska Panhandle Air" }
+	naval_companies = { "Tlingit Canoe Works" }
+	industry_companies = { "Tlingit Industries" }
+	electronic_companies = { "Tlingit Electronics" }
+	intelligence_agencies = { "Tlingit Council" }
+}
+ute = {
+	callsigns = { Ute Colorado "Great Basin" }
+	car_companies = { "Ute Motors" }
+	weapon_companies = { "Ute Arms" }
+	aircraft_companies = { "Colorado Air" }
+	naval_companies = { "Colorado River Works" }
+	industry_companies = { "Ute Industries" }
+	electronic_companies = { "Ute Electronics" }
+	intelligence_agencies = { "Ute Council" }
+}
+venezuelan = {
+	callsigns = { Venezuela Caracas Bolivar }
+	car_companies = { "Venezolana Motors" }
+	weapon_companies = { "CAVIM" }
+	aircraft_companies = { "Avensa" }
+	naval_companies = { "Astilleros Venezolanos" }
+	industry_companies = { "Industrias Venezolanas" }
+	electronic_companies = { "Electronica Venezolana" }
+	intelligence_agencies = { "Inteligencia Venezolana" }
+}
+yanomami = {
+	callsigns = { Yanomami Amazon "Fierce People" }
+	car_companies = { "Amazon Motors" }
+	weapon_companies = { "Yanomami Arms" }
+	aircraft_companies = { "Amazon Air" }
+	naval_companies = { "Amazon Canoe Works" }
+	industry_companies = { "Yanomami Industries" }
+	electronic_companies = { "Amazon Electronics" }
+	intelligence_agencies = { "Yanomami Council" }
+}
+yaqui = {
+	callsigns = { Yaqui Sonora Mayo }
+	car_companies = { "Yaqui Motors" }
+	weapon_companies = { "Yaqui Arms" }
+	aircraft_companies = { "Sonoran Air" }
+	naval_companies = { "Gulf of California Works" }
+	industry_companies = { "Yaqui Industries" }
+	electronic_companies = { "Yaqui Electronics" }
+	intelligence_agencies = { "Yaqui Council" }
+}
+yazidis = {
+	callsigns = { Yazidi Kurdistan "Peacock Angel" }
+	car_companies = { "Yazidi Motors" }
+	weapon_companies = { "Yazidi Arms" }
+	aircraft_companies = { "Kurdish Air" }
+	naval_companies = { "Tigris Works" }
+	industry_companies = { "Yazidi Industries" }
+	electronic_companies = { "Yazidi Electronics" }
+	intelligence_agencies = { "Yazidi Intelligence" }
+}
+yupik = {
+	callsigns = { Yupik Alaska "Bering Sea" }
+	car_companies = { "Yupik Motors" }
+	weapon_companies = { "Yupik Arms" }
+	aircraft_companies = { "Bering Air" }
+	naval_companies = { "Yupik Kayak Works" }
+	industry_companies = { "Yupik Industries" }
+	electronic_companies = { "Yupik Electronics" }
+	intelligence_agencies = { "Yupik Council" }
+}
+
 zzz_religion_adamites = {
 	female_names = { " " }
 	callsigns = { " " }
@@ -8539,6 +9378,26 @@ zzz_religion_zikri = {
 	weapon_companies = { " " }
 	aircraft_companies = { " " }
 	intelligence_agencies = { " " }
+}
+afro_french = {
+	callsigns = { Creole "Afro-French" Antillais }
+	car_companies = { "Antilles Motors" }
+	weapon_companies = { "Caribbean Arms" }
+	aircraft_companies = { "Antilles Air" }
+	naval_companies = { "Port-au-Prince Shipyards" }
+	industry_companies = { "Antilles Industries" }
+	electronic_companies = { "Caribbean Electronics" }
+	intelligence_agencies = { "Service Antillais" }
+}
+pamiri = {
+	callsigns = { Pamiri Wakhan Badakhshan }
+	car_companies = { "Pamir Motors" }
+	weapon_companies = { "Badakhshan Arms" }
+	aircraft_companies = { "Pamir Air" }
+	naval_companies = { "Oxus River Works" }
+	industry_companies = { "Pamir Industries" }
+	electronic_companies = { "Badakhshan Electronics" }
+	intelligence_agencies = { "Pamir Intelligence" }
 }
 zzz_religion_zoroastrian = {
 	female_names = { " " }

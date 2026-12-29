@@ -45,6 +45,9 @@
 #include <iterator>
 #include <optional>
 #include <ranges>
+#include <set>
+#include <sstream>
+#include <string>
 
 
 
@@ -431,12 +434,17 @@ void HoI4::outputCountries(const std::map<std::string, std::shared_ptr<Country>>
 		throw std::runtime_error("Could not create " + units_folder.string());
 	}
 
+	std::set<std::string> activeCountries;
+	for (const auto& country: countries | std::views::values)
+		if (country->getCapitalState())
+			activeCountries.insert(country->getTag());
+
 	for (const auto& country: countries | std::views::values)
 	{
 		if (country->getCapitalState())
 		{
 			const auto& specificMilitaryMappings = theMilitaryMappings.getMilitaryMappings(theConfiguration.getVic2Mods());
-			outputCountry(specificMilitaryMappings.getDivisionTemplates(), *country, theConfiguration);
+			outputCountry(specificMilitaryMappings.getDivisionTemplates(), *country, theConfiguration, activeCountries);
 		}
 	}
 
@@ -534,6 +542,17 @@ void HoI4::outputLeaderTraits(const std::map<std::string, std::vector<std::strin
 		throw std::runtime_error("Could not create " + file.string());
 	}
 
+	// Build set of modifier prefixes for inactive ideologies to filter out
+	std::set<std::string> inactiveModifierPrefixes;
+	for (const auto& [ideology, traits]: ideologicalLeaderTraits)
+	{
+		if (!majorIdeologies.contains(ideology))
+		{
+			inactiveModifierPrefixes.insert(ideology + "_acceptance");
+			inactiveModifierPrefixes.insert(ideology + "_drift");
+		}
+	}
+
 	traitsFile << "leader_traits = {\n";
 	for (const auto& majorIdeology: majorIdeologies)
 	{
@@ -542,8 +561,24 @@ void HoI4::outputLeaderTraits(const std::map<std::string, std::vector<std::strin
 		{
 			for (const auto& trait: ideologyTraits->second)
 			{
-				traitsFile << "\t";
-				traitsFile << trait;
+				std::istringstream traitStream(trait);
+				std::string line;
+				while (std::getline(traitStream, line))
+				{
+					bool shouldSkip = false;
+					for (const auto& prefix: inactiveModifierPrefixes)
+					{
+						if (line.find(prefix) != std::string::npos)
+						{
+							shouldSkip = true;
+							break;
+						}
+					}
+					if (!shouldSkip)
+					{
+						traitsFile << "\t" << line << "\n";
+					}
+				}
 			}
 		}
 	}

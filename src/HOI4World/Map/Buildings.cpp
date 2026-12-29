@@ -373,7 +373,7 @@ void HoI4::Buildings::placeNavalBases(const std::map<int, int>& provinceToStateI
 		auto provinceToStateMapping = provinceToStateIDMap.find(province.first);
 		if (provinceToStateMapping == provinceToStateIDMap.end())
 		{
-			Log(LogLevel::Warning) << "Could not find state for province " << province.first << ". Naval base not set.";
+			Log(LogLevel::Debug) << "Could not find state for province " << province.first << ". Naval base not set.";
 			continue;
 		}
 
@@ -391,8 +391,8 @@ void HoI4::Buildings::placeFloatingHarbors(const std::map<int, int>& provinceToS
 		auto provinceToStateMapping = provinceToStateIDMap.find(province.first);
 		if (provinceToStateMapping == provinceToStateIDMap.end())
 		{
-			Log(LogLevel::Warning) << "Could not find state for province " << province.first
-										  << ". Floating Harbor not set.";
+			Log(LogLevel::Debug) << "Could not find state for province " << province.first
+									  << ". Floating Harbor not set.";
 			continue;
 		}
 
@@ -566,8 +566,8 @@ void HoI4::Buildings::placeCoastalBunkers(const std::map<int, int>& provinceToSt
 		auto provinceToStateMapping = provinceToStateIDMap.find(province.first);
 		if (provinceToStateMapping == provinceToStateIDMap.end())
 		{
-			Log(LogLevel::Warning) << "Could not find state for province " << province.first
-										  << ". Coastal bunker not set.";
+			Log(LogLevel::Debug) << "Could not find state for province " << province.first
+									  << ". Coastal bunker not set.";
 			continue;
 		}
 

@@ -5,6 +5,7 @@
 #include "external/common_items/Log.h"
 #include "external/common_items/OSCompatibilityLayer.h"
 #include "external/common_items/ParserHelpers.h"
+#include "src/OutHoi4/HistoryScripts.h"
 #include <algorithm>
 #include <fstream>
 #include <vector>
@@ -169,6 +170,21 @@ Configuration::Factory::Factory()
 			 std::clamp(static_cast<float>(commonItems::singleDouble{theStream}.getDouble()), 0.0F, 100.0F) / 100.0F;
 		Log(LogLevel::Info) << "\tPercent of commanders: " << configuration->percentOfCommanders;
 	});
+	for (const std::string option: {"ai_events", "national_awakenings", "great_game", "history_focuses", "history_decisions", "test_mod"})
+	{
+		registerKeyword(option, [this, option](std::istream& theStream) {
+			const auto value = commonItems::getString(theStream);
+			if (value == "yes")
+			{
+				configuration->extras.insert(option);
+			}
+			else
+			{
+				configuration->extras.erase(option);
+			}
+			Log(LogLevel::Info) << "\t" << option << ": " << value;
+		});
+	}
 	registerKeyword("output_name", [this](const std::string& unused, std::istream& theStream) {
 		configuration->customOutputName = commonItems::singleString(theStream).getString();
 	});
@@ -181,6 +197,7 @@ std::unique_ptr<Configuration> Configuration::Factory::importConfiguration(const
 {
 	Log(LogLevel::Info) << "Reading configuration file";
 	configuration = std::make_unique<Configuration>();
+	helpers::tamePromptInFile(filename);
 	parseFile(filename);
 	verifyVic2Version(converterVersion);
 	verifyHoI4Version(converterVersion);

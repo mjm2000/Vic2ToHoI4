@@ -201,6 +201,130 @@ option = {
 	}
 }
 option = {
+	name = ai_events
+	displayName = AIEVENTS
+	tooltip = AIEVENTSTIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = AIEVENTS1
+			tooltip = AIEVENTS1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = AIEVENTS2
+			tooltip = AIEVENTS2TIP
+			default = false
+		}
+	}
+}
+option = {
+	name = ai_prompt
+	displayName = AIPROMPT
+	tooltip = AIPROMPTTIP
+	textSelector = {
+		value = ""
+		editable = true
+		tooltip = AIPROMPTTIP2
+	}
+}
+option = {
+	name = national_awakenings
+	displayName = AWAKENINGS
+	tooltip = AWAKENINGSTIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = AWAKENINGS1
+			tooltip = AWAKENINGS1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = AWAKENINGS2
+			tooltip = AWAKENINGS2TIP
+			default = false
+		}
+	}
+}
+option = {
+	name = great_game
+	displayName = GREATGAME
+	tooltip = GREATGAMETIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = GREATGAME1
+			tooltip = GREATGAME1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = GREATGAME2
+			tooltip = GREATGAME2TIP
+			default = false
+		}
+	}
+}
+option = {
+	name = history_focuses
+	displayName = HISTFOCUSES
+	tooltip = HISTFOCUSESTIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = HISTFOCUSES1
+			tooltip = HISTFOCUSES1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = HISTFOCUSES2
+			tooltip = HISTFOCUSES2TIP
+			default = false
+		}
+	}
+}
+option = {
+	name = history_decisions
+	displayName = HISTDECISIONS
+	tooltip = HISTDECISIONSTIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = HISTDECISIONS1
+			tooltip = HISTDECISIONS1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = HISTDECISIONS2
+			tooltip = HISTDECISIONS2TIP
+			default = false
+		}
+	}
+}
+option = {
+	name = test_mod
+	displayName = TESTMOD
+	tooltip = TESTMODTIP
+	radioSelector = {
+		radioOption = {
+			name = no
+			displayName = TESTMOD1
+			tooltip = TESTMOD1TIP
+			default = true
+		}
+		radioOption = {
+			name = yes
+			displayName = TESTMOD2
+			tooltip = TESTMOD2TIP
+			default = false
+		}
+	}
+}
+option = {
 	name = output_name
 	displayName = MODNAME
 	tooltip = MODNAMETIP

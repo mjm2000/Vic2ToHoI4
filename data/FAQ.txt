@@ -19,3 +19,22 @@ A: Run VC_redist.x64.exe in the converter directory.
 
 Q: The converter says "Saving Configuration: Failed!" How do I fix it?
 A: Disable your antivirus or whitelist the converter.
+
+Q: How do the events written by Claude work?
+A: Choose "Yes" for them in the converter's options (or ai_events = "yes" in configuration.txt). You need Python 3 and Claude Code (the "claude" command), installed and logged in; it uses the limits of your Claude plan. The commanders, wars and lost states of the 8 largest countries are sent to Claude, which writes 3 events for each. If anything goes wrong you still get the normal mod.
+In "Your wishes for what Claude writes" you can say what it should be like, in your own words. Your wishes steer theme, mood and language. They cannot add effects that the converter does not know or change your history.
+Everything is checked before it goes into the mod. What fails is written once more, and left out (or replaced by the standard text) if it fails again.
+
+Q: What are the national focuses and decisions about my history?
+A: The focuses are a branch of their own in the focus tree of a country, and the decisions have a category of their own. They name the commanders and wars of your own Victoria 2 campaign. Up to 32 countries get them. They need Python 3 but no Claude. If Claude writes your events it also writes the words of these for the largest countries.
+
+Q: What are the national awakenings and the great game?
+A: Two storylines of linked events. In the first, the peoples inside of up to 6 large countries demand states of their own; they can be won over, put down or let go. In the second, the two strongest powers compete for up to 3 weaker countries between them, which can end in a treaty, a humiliation or a war. Who takes part comes from your campaign. They need Python 3 but no Claude.
+
+Q: How do I see the new events without waiting for them?
+A: history_texts/list.txt in the folder of the mod lists them. Play as the country of the event, open the game's console and type for example: event history_scripts.1000
+
+Q: Can I change these additions, or test a mod, without converting again?
+A: Yes, from the converter's folder: python3 scripts/history.py output/NAME and python3 scripts/test_mod.py output/NAME
+history.py uses the options in configuration.txt. --events, --focuses, --decisions, --awakenings, --great-game (yes or no) and --prompt "your wishes" overrule them, --countries 12 and --per-country 5 change the amount, --model picks the Claude model, --fresh writes new texts instead of keeping the old ones, --show-facts only prints what would be sent.
+test_mod.py looks for things that the game would crash on, ignore or show broken. It does not start the game, so it cannot tell whether a campaign is fun.

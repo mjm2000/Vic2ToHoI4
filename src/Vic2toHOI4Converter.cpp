@@ -6,6 +6,8 @@
 #include "src/Mappers/Provinces/ProvinceMapper.h"
 #include "src/Mappers/Provinces/ProvinceMapperFactory.h"
 #include "src/OutHoi4/Ideas/OutCultureIdeas.h"
+#include "src/OutHoi4/HistoryScripts.h"
+#include "src/OutHoi4/OutHistoryDigest.h"
 #include "src/OutHoi4/OutMod.h"
 #include "src/V2World/World/World.h"
 #include "src/V2World/World/WorldFactory.h"
@@ -44,6 +46,17 @@ void ConvertV2ToHoI4(const commonItems::ConverterVersion& converterVersion)
 		 sourceWorld->GetCultureGroups(),
 		 sourceWorld->getLocalisations());
 
+	outputHistoryDigest(*sourceWorld, destWorld, *provinceMapper, *the_configuration);
+
+	const auto mod_folder = "output" / std::filesystem::path(the_configuration->getOutputName());
+	if (the_configuration->getHistory())
+	{
+		helpers::addHistory(mod_folder, the_configuration->getAiEvents());
+	}
+	if (the_configuration->getTestMod())
+	{
+		helpers::testMod(mod_folder);
+	}
 	Log(LogLevel::Progress) << "100%";
 	Log(LogLevel::Notice) << "* Conversion complete *";
 }

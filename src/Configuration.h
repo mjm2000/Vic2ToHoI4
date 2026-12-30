@@ -54,6 +54,10 @@ class Configuration
 	[[nodiscard]] const auto& getCreateFactions() const { return createFactions; }
 	[[nodiscard]] const auto& getPercentOfCommanders() const { return percentOfCommanders; }
 
+	[[nodiscard]] auto getAiEvents() const { return extras.contains("ai_events"); }
+	[[nodiscard]] auto getTestMod() const { return extras.contains("test_mod"); }
+	[[nodiscard]] auto getHistory() const { return extras.size() > (getTestMod() ? 1 : 0); } // anything history.py should add
+
 	[[nodiscard]] auto getNextLeaderID() { return leaderID++; }
 
 	void setForceMultiplier(const float multiplier) { forceMultiplier = multiplier; }
@@ -78,6 +82,8 @@ class Configuration
 	removeCoresOptions removeCores = removeCoresOptions::remove_accepted_culture_by_owner;
 	bool createFactions = true;
 	float percentOfCommanders = 0.05F;
+
+	std::set<std::string> extras; // the yes/no options for what the scripts add that are on
 
 	// set later
 	unsigned int leaderID = 1000;

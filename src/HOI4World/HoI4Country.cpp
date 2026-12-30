@@ -557,7 +557,11 @@ void HoI4::Country::convertMonarchIdea(const Mappers::GraphicsMapper& graphicsMa
 	}
 
 	std::optional<std::string> firstName;
-	std::optional<std::string> surname = lastDynasty;
+	std::optional<std::string> surname;
+	if (lastDynasty)
+	{
+		surname = commonItems::convertWin1252ToUTF8(*lastDynasty);
+	}
 
 	bool female = std::uniform_int_distribution{1, 20}(femaleChanceGenerator) == 20;
 	if (female)
@@ -1706,6 +1710,25 @@ void HoI4::Country::addAdjustedBranch(const std::shared_ptr<HoI4::AdjustedBranch
 			// to allow non-tag-specific on_actions from imported file
 			onActions.addOnAction(key, effects);
 		}
+	}
+}
+
+
+void HoI4::Country::addHistoryBranches(const std::vector<HistoryBranch>& branches)
+{
+	if (!nationalFocus || nationalFocus->isEmpty())
+	{
+		return;
+	}
+	for (const auto& branch: branches)
+	{
+		std::vector<std::shared_ptr<HoI4Focus>> focuses;
+		for (const auto& focus: branch.getFocuses())
+		{
+			focuses.push_back(focus->makeCustomizedCopy(tag));
+		}
+		nationalFocus->addBranch(focuses);
+		Log(LogLevel::Info) << "\t\t" << tag << " gets the focus branch " << branch.getName();
 	}
 }
 

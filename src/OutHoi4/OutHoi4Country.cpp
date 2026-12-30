@@ -417,14 +417,15 @@ void outputNamesSet(std::ostream& namesFile,
 void HoI4::outputToNamesFiles(std::ostream& namesFile, const Names& names, const Country& theCountry)
 {
 	const auto& primaryCulture = theCountry.getPrimaryCulture();
-	const auto femaleSurnames = names.getFemaleSurnames(primaryCulture);
+	// a culture that isn't in names.txt has no entry here at all
+	const auto femaleSurnames = names.getFemaleSurnames(primaryCulture).value_or(std::vector<std::string>{});
 
 	namesFile << theCountry.getTag() << " = {\n";
 	namesFile << "\tmale = {\n";
 	namesFile << "\t\tnames = {\n";
 	outputNamesSet(namesFile, names.getMaleNames(primaryCulture), "\t\t\t");
 	namesFile << "\t\t}\n";
-	if (!femaleSurnames->empty())
+	if (!femaleSurnames.empty())
 	{
 		namesFile << "\t\tsurnames = {\n";
 		outputNamesSet(namesFile, names.getSurnames(primaryCulture), "\t\t");
@@ -436,7 +437,7 @@ void HoI4::outputToNamesFiles(std::ostream& namesFile, const Names& names, const
 	namesFile << "\t\tnames = {\n";
 	outputNamesSet(namesFile, names.getFemaleNames(primaryCulture), "\t\t\t");
 	namesFile << "\t\t}\n";
-	if (!femaleSurnames->empty())
+	if (!femaleSurnames.empty())
 	{
 		namesFile << "\t\tsurnames = {\n";
 		outputNamesSet(namesFile, femaleSurnames, "\t\t");
@@ -444,7 +445,7 @@ void HoI4::outputToNamesFiles(std::ostream& namesFile, const Names& names, const
 	}
 	namesFile << "\t}\n";
 
-	if (femaleSurnames->empty())
+	if (femaleSurnames.empty())
 	{
 		namesFile << "\tsurnames = {\n";
 		outputNamesSet(namesFile, names.getSurnames(primaryCulture), "\t\t");

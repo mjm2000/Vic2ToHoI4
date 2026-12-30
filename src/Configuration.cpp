@@ -298,6 +298,12 @@ void Configuration::Factory::sortMods()
 	}
 	std::ranges::reverse(sortedMods);
 
+	// A mod made by EU4ToVic2 builds on the mod it was made for (such as GFM) but doesn't name it as a dependency. Its
+	// countries.txt has to win, or the tags and party numbers of the save mean something else.
+	std::ranges::stable_partition(sortedMods, [](const Mod& mod) {
+		return !mod.name.starts_with("Converted - ");
+	});
+
 	configuration->Vic2Mods = sortedMods;
 }
 

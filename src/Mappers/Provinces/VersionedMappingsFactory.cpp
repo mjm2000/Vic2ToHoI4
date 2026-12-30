@@ -1,6 +1,26 @@
 #include "src/Mappers/Provinces/VersionedMappingsFactory.h"
 #include "external/common_items/CommonRegexes.h"
 #include "external/common_items/ParserHelpers.h"
+#include <algorithm>
+
+
+
+namespace
+{
+
+// A province can be in more than one link. All of them count.
+void addMissing(std::vector<int>& provinces, const std::vector<int>& additions)
+{
+	for (const auto addition: additions)
+	{
+		if (std::ranges::find(provinces, addition) == provinces.end())
+		{
+			provinces.push_back(addition);
+		}
+	}
+}
+
+} // namespace
 
 
 
@@ -33,7 +53,7 @@ void Mappers::VersionedMappings::Factory::insertIntoHoI4ToVic2ProvinceMap(const 
 {
 	for (auto num: HoI4Provinces)
 	{
-		versionedMappings->HoI4ToVic2ProvinceMap.insert(make_pair(num, Vic2Provinces));
+		addMissing(versionedMappings->HoI4ToVic2ProvinceMap[num], Vic2Provinces);
 	}
 }
 
@@ -43,6 +63,6 @@ void Mappers::VersionedMappings::Factory::insertIntoVic2ToHoI4ProvinceMap(const 
 {
 	for (auto num: Vic2Provinces)
 	{
-		versionedMappings->Vic2ToHoI4ProvinceMap.insert(make_pair(num, HoI4Provinces));
+		addMissing(versionedMappings->Vic2ToHoI4ProvinceMap[num], HoI4Provinces);
 	}
 }

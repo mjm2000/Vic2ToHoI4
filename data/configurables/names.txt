@@ -736,7 +736,8 @@ asian_minor = {
 	intelligence_agencies = { "Yellow-Black" }
 }
 assamese = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -833,7 +834,8 @@ australus = {
 	intelligence_agencies = { "Legio Ignota Marina" }
 }
 avadhi = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -1097,7 +1099,8 @@ beltramian = {
 	intelligence_agencies = { "Servizio Informazioni Militare" }
 }
 bengali = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" "Indian National Airways" }
@@ -1123,7 +1126,8 @@ berber = {
 	intelligence_agencies = { "A.I.A." }
 }
 bihari = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -1429,6 +1433,17 @@ carthaginian = {
 	intelligence_agencies = { "Mossad" }
 }
 cat = {
+	female_names = { Missy Kitty Mittens Ginger Princess Bella }
+	callsigns = { "Bay Cat" "Marbled Cat" Caracal Serval Ocelot Margay Lynx Bobcat Cheetah Cougar }
+	weapon_companies = { "Ye Claws of Mister Mittens" }
+	aircraft_companies = { "NYAN Inc." }
+	naval_companies = { "Tuna Masters" }
+	industry_companies = { "Garfield's Legacy" }
+	electronic_companies = { "Hair & Counter-Hair" }
+	car_companies = { Purrmobile }
+	intelligence_agencies = { "MIAO" }
+}
+cat_culture = {
 	female_names = { Missy Kitty Mittens Ginger Princess Bella }
 	callsigns = { "Bay Cat" "Marbled Cat" Caracal Serval Ocelot Margay Lynx Bobcat Cheetah Cougar }
 	weapon_companies = { "Ye Claws of Mister Mittens" }
@@ -1867,7 +1882,8 @@ dakota = {
 	intelligence_agencies = { "Red & Black" }
 }
 dakshin = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -2720,7 +2736,8 @@ guiscard = {
 	intelligence_agencies = { "Deuxième Bureau" }
 }
 gujarati = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -3377,7 +3394,8 @@ juzhno = {
 	intelligence_agencies = { "FSO" }
 }
 kaala = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -3413,7 +3431,8 @@ kaifeng = {
 	intelligence_agencies = { "Mossad" }
 }
 kanauji = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -3425,7 +3444,8 @@ kanauji = {
 	intelligence_agencies = { "DGGI" }
 }
 kannada = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -3459,7 +3479,8 @@ karen = {
 	intelligence_agencies = { "The Managers" }
 }
 kashmiri = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -4156,7 +4177,8 @@ malay = {
 	intelligence_agencies = { "Kor Risik DiRaja" }
 }
 malayalam = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -4201,7 +4223,8 @@ mande = {
 	intelligence_agencies = { "A.I.A." }
 }
 manipuri = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -4246,7 +4269,8 @@ maranon = {
 	intelligence_agencies = { "Red & Black" }
 }
 marathi = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -4706,7 +4730,8 @@ navajo = {
 	intelligence_agencies = { "Red & Black" }
 }
 nayeduniya = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -4774,7 +4799,8 @@ neotyrrhenian = {
 	intelligence_agencies = { Spurana }
 }
 nepali = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -5293,7 +5319,8 @@ ontustik = {
 	intelligence_agencies = { "GIA" }
 }
 oriya = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -5360,7 +5387,8 @@ ovimbundu = {
 	intelligence_agencies = { "A.I.A." }
 }
 panjabi = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -5723,7 +5751,8 @@ quechua = {
 	intelligence_agencies = { "Red & Black" }
 }
 rajput = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -6136,7 +6165,8 @@ silfrvazling = {
 	intelligence_agencies = { Lögreglan "GVMSÍ" }
 }
 sindi = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -6148,7 +6178,8 @@ sindi = {
 	intelligence_agencies = { "DGII" }
 }
 sinhala = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -6587,7 +6618,8 @@ taliaite = {
 	intelligence_agencies = { "Mossad" }
 }
 tamil = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }
@@ -6633,7 +6665,8 @@ teda = {
 	intelligence_agencies = { "A.I.A." }
 }
 telegu = {
-	female_names = { Indira }
+	last_names = { Singh Sharma Varma Gupta Mishra Pandey Tiwari Chauhan Rathore Das Rao Joshi Shukla Thakur Yadav Bhatt Nayak Rai }
+	female_names = { Indira Anandi Durga Gita Janaki Kamala Lakshmi Lalita Mira Padma Radha Rukmini Sarala Savitri Sita Sunita Uma Usha }
 	naval_companies = { "Mazagon Dock Limited" "Garden Reach Shipbuilders" "Scindia Shipyard" }
 	weapon_companies = { "Ishapore Rifle Factory" "Ordnance Factories Board" }
 	aircraft_companies = { "Hindustan Aircraft Corporation" }

@@ -1616,13 +1616,19 @@ focus = {
 		factor = 5
 	}
 	available = {
-		$TARGET = { communism > 0.5 }
+		$TARGET = {
+			communism > 0.5
+			any_controlled_state = { is_owned_by = PREV }
+		}
 	}
 	completion_reward = {
 		$TARGET = {
-			start_civil_war = {
-				ideology = communism
-				size = 0.5
+			if = {
+				limit = { any_controlled_state = { is_owned_by = PREV } }
+				start_civil_war = {
+					ideology = communism
+					size = 0.5
+				}
 			}
 		}
 	}

@@ -1,0 +1,24 @@
+history_branch = {
+	name = low
+	priority = 1
+	flag = a
+	focus = {
+		id = low_1
+	}
+}
+history_branch = {
+	name = high
+	priority = 9
+	flag = b
+	focus = {
+		id = high_1
+	}
+}
+history_branch = {
+	name = middle
+	priority = 5
+	flag = c
+	focus = {
+		id = middle_1
+	}
+}

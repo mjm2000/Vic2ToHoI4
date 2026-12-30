@@ -5,7 +5,7 @@ UTI = {
             slot = army_chief
             idea_token = maurice_gamelin
             allowed = {
-                original_tag = event_target:FRA_begin_rearmament_FRA
+                always = yes
             }
             available = {
                 has_completed_focus = FRA_aggressive_focus
@@ -37,7 +37,7 @@ UTI = {
             slot = army_chief
             idea_token = maxime_weygand
             allowed = {
-                original_tag = event_target:FRA_begin_rearmament_FRA
+                always = yes
             }
             available = {
                 has_completed_focus = FRA_defensive_focus
@@ -71,7 +71,7 @@ UTI = {
             idea_token = charles_de_gaulle
             ledger = army
             allowed = {
-                original_tag = event_target:FRA_begin_rearmament_FRA
+                always = yes
             }
             available = {
                 has_completed_focus = FRA_battle_of_maneuver

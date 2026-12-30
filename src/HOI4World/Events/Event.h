@@ -45,6 +45,7 @@ class Event: commonItems::parser
 	std::string type;
 	std::string id;
 	std::optional<std::string> title;
+	std::vector<std::string> conditionalTitles; // title = { text = ... trigger = ... }
 	std::vector<std::string> descriptions;
 	std::optional<std::string> picture;
 	bool majorEvent = false;

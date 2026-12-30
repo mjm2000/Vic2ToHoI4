@@ -26,7 +26,7 @@ UTI = {
             idea_token = UTI_georgy_zhukov
             ledger = army
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             available = {
                 has_completed_focus = SOV_positive_heroism
@@ -115,7 +115,7 @@ UTI = {
             idea_token = UTI_ivan_konev
             ledger = army
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             available = {
                 custom_trigger_tooltip = {
@@ -183,7 +183,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_grigory_zinovyev
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -244,7 +244,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_lev_kamenev
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -305,7 +305,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_ivan_smirnov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = { has_character_flag = SOV_character_purged_flag }
@@ -354,7 +354,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_grigory_sokolnikov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -402,7 +402,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_aleksandr_shlyapnikov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -463,7 +463,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_karl_radek
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -515,7 +515,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_ivar_smilga
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -575,7 +575,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_yevgeny_preobrazhensky
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -633,7 +633,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_martemyan_ryutin
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -684,7 +684,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_nikolay_ustryalov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             available = {
                 always = no
@@ -712,7 +712,7 @@ UTI = {
             idea_token = mikhail_tukhachevsky
             ledger = army
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             available = {
                 if = {
@@ -754,7 +754,7 @@ UTI = {
             slot = army_chief
             idea_token = UTI_aleksandr_yegorov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             traits = {
                 army_chief_defensive_2
@@ -793,7 +793,7 @@ UTI = {
             slot = army_chief
             idea_token = UTI_vasily_blyukher
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             traits = {
                 army_chief_maneuver_2
@@ -869,7 +869,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_nikolay_bukharin
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -925,7 +925,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_aleksey_rykov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -979,7 +979,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_mikhail_tomsky
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -1019,7 +1019,7 @@ UTI = {
             slot = political_advisor
             idea_token = UTI_maksim_litvinov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -1060,7 +1060,7 @@ UTI = {
             idea_token = UTI_genrikh_yagoda
             can_be_fired = no
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -1103,7 +1103,7 @@ UTI = {
             idea_token = UTI_nikolay_yezhov
             can_be_fired = no
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             available = {
                 NOT = { has_idea = UTI_genrikh_yagoda }
@@ -1151,7 +1151,7 @@ UTI = {
             name = UTI_lavrenty_beriya
             can_be_fired = no
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -1203,7 +1203,7 @@ UTI = {
             name = UTI_lavrenty_beriya
             can_be_fired = no
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             visible = {
                 NOT = {
@@ -1308,7 +1308,7 @@ UTI = {
             idea_token = sergei_khudyakov
             ledger = air
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             traits = {
                 air_close_air_support_2
@@ -1332,7 +1332,7 @@ UTI = {
             slot = air_chief
             idea_token = yakov_smushkevich
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             traits = {
                 air_chief_safety_2
@@ -1356,7 +1356,7 @@ UTI = {
             slot = air_chief
             idea_token = pavel_rychagov
             allowed = {
-                original_tag = event_target:SOV_the_path_of_marxism_leninism_SOV
+                always = yes
             }
             traits = {
                 air_chief_all_weather_2

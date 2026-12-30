@@ -232,3 +232,28 @@ TEST(Mappers_Country_CountryMapperTests, GeneratedTagPrefixesDecrease)
 	ASSERT_EQ("X99", mapper->getHoI4Tag("A99"));
 	ASSERT_EQ("W00", mapper->getHoI4Tag("B00"));
 }
+
+
+TEST(Mappers_Country_CountryMapperTests, RulesOfAModComeFirst)
+{
+	const auto world = Vic2::World::Builder().addCountry("AAA", *Vic2::Country::Builder().Build()).Build();
+
+	const auto without_mod = Mappers::CountryMapper::Factory().importCountryMapper(*world, false);
+	const auto with_mod = Mappers::CountryMapper::Factory().importCountryMapper(*world,
+		 false,
+		 {Mod("Test Mod", "test_mod/"), Mod("Converted - test", "converted/")});
+
+	EXPECT_EQ("HOI", without_mod->getHoI4Tag("AAA"));
+	EXPECT_EQ("MOD", with_mod->getHoI4Tag("AAA"));
+}
+
+
+TEST(Mappers_Country_CountryMapperTests, EmptyHoI4TagInRuleGivesGeneratedTag)
+{
+	const auto world = Vic2::World::Builder().addCountry("CCC", *Vic2::Country::Builder().Build()).Build();
+
+	const auto mapper =
+		 Mappers::CountryMapper::Factory().importCountryMapper(*world, false, {Mod("Test Mod", "test_mod/")});
+
+	EXPECT_EQ("X00", mapper->getHoI4Tag("CCC"));
+}

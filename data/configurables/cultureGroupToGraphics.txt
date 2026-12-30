@@ -2121,7 +2121,7 @@ other_balto_slavic = {
 }
 
 eastern_slavic = {
-	cultures_and_groups = { east_slavic }
+	cultures_and_groups = { east_slavic atlanto_slavic_group }
 
 	army_portraits = {
 		#Generic European
@@ -2611,7 +2611,6 @@ turkic = {
 		}
 		absolutist = {
 			"GFX_Albania_King_Zog"
-			"gfx/leaders/TUR/portrait_tur_abdulmejid_ii.dds"
 			GFX_Ottoman_Abdulmecid
 			GFX_Ottoman_AhmedNihad
 			GFX_KUR_Mahmud_Barzanji
@@ -3002,7 +3001,7 @@ north_african = {
 }
 
 near_eastern = {
-	cultures_and_groups = { arab punic hittite_g } # Fallback
+	cultures_and_groups = { arab punic hittite_g hurro_urartian zzz_religions } # Fallback
 
 	army_portraits = {
 		#Generic Middle Eastern
@@ -3714,7 +3713,7 @@ tai = {
 }
 
 austroasiatic = {
-	cultures_and_groups = { southeast_asian } # Fallback
+	cultures_and_groups = { southeast_asian maphilindo_group } # Fallback
 
 	army_portraits = {
 		#Generic Asian
@@ -6804,7 +6803,7 @@ jan_mayenese = {
 }
 
 cats = {
-	cultures_and_groups = { cat }
+	cultures_and_groups = { cat cat_culture }
 
 	army_portraits = {
 		GFX_cat_leader

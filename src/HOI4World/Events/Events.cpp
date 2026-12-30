@@ -211,7 +211,7 @@ void HoI4::Events::createAnnexEvent(const Country& annexer, const Country& annex
 	annexEvent.giveTitle("\"[" + annexerTag + ".GetName] Demands [" + annexedTag + ".GetName]!\"");
 	auto description = "= \"Today [" + annexerTag + ".GetName] sent an envoy to us with a proposition of an union. ";
 	description +=
-		 "We are alone and in this world, and a union with [" + annexerTag + ".GetName might prove to be fruitful. ";
+		 "We are alone and in this world, and a union with [" + annexerTag + ".GetName] might prove to be fruitful. ";
 	description += "Our people would be safe with the mighty army of [" + annexerTag +
 						".GetName] and we could possibly flourish with their established economy. Or we could refuse the "
 						"union which would surely lead to war, but maybe we can hold them off!\"";

@@ -4,6 +4,7 @@
 #include "src/Configuration.h"
 #include <algorithm>
 #include <array>
+#include <cctype>
 #include <cstring>
 #include <fstream>
 
@@ -14,10 +15,23 @@ std::unique_ptr<Vic2::Localisations> Vic2::Localisations::Factory::ImportLocalis
 {
 	Log(LogLevel::Info) << "Reading Vic2 localisation";
 
-	for (const auto& file: mod_filesystem.GetAllFilesInFolder("localisation"))
+	// Vic2 reads these files in the order of their names, whatever the case, and keeps the first text it finds for a key
+	auto files = mod_filesystem.GetAllFilesInFolder("localisation");
+	const auto upperCaseName = [](const std::filesystem::path& file) {
+		std::string name = file.filename().string();
+		std::ranges::transform(name, name.begin(), [](const unsigned char c) {
+			return static_cast<char>(std::toupper(c));
+		});
+		return name;
+	};
+	std::ranges::stable_sort(files, {}, upperCaseName);
+	for (const auto& file: files)
 	{
 		ReadFromFile(file);
 	}
+
+	// the converter's own texts replace those of the game
+	keep_first_ = false;
 	for (const auto& file_name: commonItems::GetAllFilesInFolder("Configurables/Vic2Localisations"))
 	{
 		ReadFromFile("Configurables/Vic2Localisations" / file_name);
@@ -64,6 +78,10 @@ void Vic2::Localisations::Factory::ProcessLine(const std::string& line)
 {
 	auto division = line.find_first_of(';');
 	const auto key = line.substr(0, division);
+	if (keep_first_ && localisations_.contains(key))
+	{
+		return;
+	}
 
 	for (const auto& [language, encoding]: languages)
 	{

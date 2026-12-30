@@ -120,6 +120,15 @@ TEST(Vic2World_Localisations_LocalisationsTests, LocalisationsCanBeLoadedFromMod
 }
 
 
+TEST(Vic2World_Localisations_LocalisationsTests, FirstFileByNameWinsForRepeatedKeys)
+{
+	const commonItems::ModFilesystem mod_filesystem("", {Mod("Mod Locs", "duplicateLocalisations/")});
+	const auto localisations = Vic2::Localisations::Factory().ImportLocalisations(mod_filesystem);
+
+	EXPECT_EQ("first text", localisations->getTextInLanguage("duplicate_key", "english"));
+}
+
+
 TEST(Vic2World_Localisations_LocalisationsTests, LocalisationsCanBeLoadedFromConverter)
 {
 	const commonItems::ModFilesystem mod_filesystem;

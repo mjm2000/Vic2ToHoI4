@@ -79,10 +79,6 @@ leader_traits = {
 				FROM = { has_idea = best_of_the_best_spirit }
 				factor = 0
 			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
-				factor = 0
-			}
 		}
 	}
 	
@@ -102,10 +98,6 @@ leader_traits = {
 
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 		}
@@ -128,10 +120,6 @@ leader_traits = {
 			modifier = {
 				is_army_leader = yes
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 		}
@@ -157,10 +145,6 @@ leader_traits = {
 			modifier = {
 				is_navy_leader = yes
 				FROM = { has_idea = best_of_the_best_naval_academy_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 			modifier = {
@@ -218,10 +202,6 @@ leader_traits = {
 				FROM = { has_idea = best_of_the_best_spirit }
 				factor = 0
 			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
-				factor = 0
-			}
 		}
 		
 		planning_skill_factor = 1
@@ -248,10 +228,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 		}
@@ -282,10 +258,6 @@ leader_traits = {
 				FROM = { has_idea = best_of_the_best_spirit }
 				factor = 0
 			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
-				factor = 0
-			}
 		}
 		
 		attack_skill_factor = 1
@@ -311,10 +283,6 @@ leader_traits = {
 				FROM = { has_idea = best_of_the_best_spirit }
 				factor = 0
 			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
-				factor = 0
-			}
 		}
 	}
 
@@ -333,10 +301,6 @@ leader_traits = {
 
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 		}
@@ -380,7 +344,6 @@ leader_traits = {
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
-						has_idea = academy_scholarships_spirit
 					}
 				}
 			}
@@ -402,10 +365,6 @@ leader_traits = {
 			
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 			modifier = {
@@ -440,7 +399,6 @@ leader_traits = {
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
-						has_idea = academy_scholarships_spirit
 					}
 				}
 			}
@@ -455,10 +413,6 @@ leader_traits = {
 
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 			modifier = {
@@ -497,7 +451,6 @@ leader_traits = {
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
-						has_idea = academy_scholarships_spirit
 					}
 				}
 			}
@@ -515,10 +468,6 @@ leader_traits = {
 
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 			modifier = {
@@ -554,7 +503,6 @@ leader_traits = {
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
-						has_idea = academy_scholarships_spirit
 					}
 				}
 			}
@@ -570,10 +518,6 @@ leader_traits = {
 
 			modifier = {
 				FROM = { has_idea = best_of_the_best_spirit }
-				factor = 0
-			}
-			modifier = {
-				FROM = { has_idea = academy_scholarships_spirit }
 				factor = 0
 			}
 			
@@ -611,7 +555,6 @@ leader_traits = {
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
-						has_idea = academy_scholarships_spirit
 					}
 				}
 			}
@@ -2769,7 +2712,6 @@ leader_traits = {
 				OR = {
 					has_idea = best_of_the_best_naval_academy_spirit
 					has_idea = naval_academy_scholarships_spirit
-					has_idea = SOV_purged_junior_navy_officers_3 
 				}
 			}
 		}
@@ -2790,10 +2732,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = naval_academy_scholarships_spirit }
-				factor = 0
-			}
-			modifier = { #Purged Junior Navy Officers
-				FROM = { has_idea = SOV_purged_junior_navy_officers_3 }
 				factor = 0
 			}
 			modifier = {
@@ -2817,7 +2755,6 @@ leader_traits = {
 				OR = {
 					has_idea = best_of_the_best_naval_academy_spirit
 					has_idea = naval_academy_scholarships_spirit
-					has_idea = SOV_purged_junior_navy_officers_3 
 				}
 			}
 		}
@@ -2838,10 +2775,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = naval_academy_scholarships_spirit }
-				factor = 0
-			}
-			modifier = { #Purged Junior Navy Officers
-				FROM = { has_idea = SOV_purged_junior_navy_officers_3 }
 				factor = 0
 			}
 			modifier = {
@@ -2866,7 +2799,6 @@ leader_traits = {
 				OR = {
 					has_idea = best_of_the_best_naval_academy_spirit
 					has_idea = naval_academy_scholarships_spirit
-					has_idea = SOV_purged_junior_navy_officers_3 
 				}
 			}
 		}
@@ -2887,10 +2819,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = naval_academy_scholarships_spirit }
-				factor = 0
-			}
-			modifier = { #Purged Junior Navy Officers
-				FROM = { has_idea = SOV_purged_junior_navy_officers_3 }
 				factor = 0
 			}
 			modifier = {
@@ -2915,7 +2843,6 @@ leader_traits = {
 				OR = {
 					has_idea = best_of_the_best_naval_academy_spirit
 					has_idea = naval_academy_scholarships_spirit
-					has_idea = SOV_purged_junior_navy_officers_3 
 				}
 			}
 		}
@@ -2936,10 +2863,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = naval_academy_scholarships_spirit }
-				factor = 0
-			}
-			modifier = { #Purged Junior Navy Officers
-				FROM = { has_idea = SOV_purged_junior_navy_officers_3 }
 				factor = 0
 			}
 			modifier = {
@@ -2964,7 +2887,6 @@ leader_traits = {
 				OR = {
 					has_idea = best_of_the_best_naval_academy_spirit
 					has_idea = naval_academy_scholarships_spirit
-					has_idea = SOV_purged_junior_navy_officers_3 
 				}
 			}
 		}
@@ -2985,10 +2907,6 @@ leader_traits = {
 			}
 			modifier = {
 				FROM = { has_idea = naval_academy_scholarships_spirit }
-				factor = 0
-			}
-			modifier = { #Purged Junior Navy Officers
-				FROM = { has_idea = SOV_purged_junior_navy_officers_3 }
 				factor = 0
 			}
 			modifier = {

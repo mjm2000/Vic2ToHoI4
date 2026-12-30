@@ -1,0 +1,6 @@
+# Made by scripts/gen_history_focuses.py - change that instead.
+opinion_modifiers = {
+	history_kindred = {
+		value = 20
+	}
+}

@@ -11,6 +11,7 @@
 #include "src/HOI4World/Events/Events.h"
 #include "src/HOI4World/Events/GovernmentInExileEvent.h"
 #include "src/HOI4World/HoI4Country.h"
+#include "src/HOI4World/FocusTrees/HistoryBranches.h"
 #include "src/HOI4World/HoI4FocusTree.h"
 #include "src/HOI4World/HoI4Localisation.h"
 #include "src/HOI4World/Ideas/Ideas.h"
@@ -209,7 +210,9 @@ HoI4::World::World(const Vic2::World& sourceWorld,
 	Log(LogLevel::Info) << "Building HoI4 World";
 
 	Mappers::CountryMapper::Factory countryMapperFactory;
-	countryMap = countryMapperFactory.importCountryMapper(sourceWorld, theConfiguration.getDebug());
+	countryMap = countryMapperFactory.importCountryMapper(sourceWorld,
+		 theConfiguration.getDebug(),
+		 theConfiguration.getVic2Mods());
 
 	const auto& vic2Localisations = sourceWorld.getLocalisations();
 	hoi4Localisations = Localisation::Importer().generateLocalisations(theConfiguration.getHoI4Path());
@@ -386,6 +389,7 @@ HoI4::World::World(const Vic2::World& sourceWorld,
 		 characterFactory,
 		 *theIdeas));
 	adjustResearchFocuses();
+	addHistoryFocuses(sourceWorld);
 
 	dynamicModifiers.updateDynamicModifiers(ideologies->getMajorIdeologies());
 	scriptedTriggers.importScriptedTriggers(theConfiguration);
@@ -1083,7 +1087,14 @@ void HoI4::World::addUnrecognizedNations(Mappers::CountryMapper::Factory& countr
 			 [](const std::pair<std::string, int>& a, const std::pair<std::string, int>& b) {
 				 return a.second < b.second;
 			 });
-		nation->setPrimaryCulture(largestCulture->first);
+		if (largestCulture != popTotalsByCulture.end())
+		{
+			nation->setPrimaryCulture(largestCulture->first);
+		}
+		else
+		{
+			Log(LogLevel::Debug) << "Nobody lives in the unowned land that became " << nationTag;
+		}
 
 		nation->determineBestCapital(states->getStates());
 		nation->setCapitalRegionFlag(*theRegions);
@@ -1701,6 +1712,40 @@ void HoI4::World::addFocusTrees(bool debug)
 			country->addGenericFocusTree(ideologies->getMajorIdeologies());
 			country->addPuppetsIntegrationTree(*hoi4Localisations, debug);
 		}
+	}
+}
+
+
+// Branches for what the nations did in EU4 and Victoria 2. A small nation gets a focus tree if its history is rich enough.
+void HoI4::World::addHistoryFocuses(const Vic2::World& sourceWorld)
+{
+	Log(LogLevel::Info) << "\tAdding focuses for the nations' history";
+	constexpr size_t maximumBranches = 7;
+	constexpr int importantBranch = 70;
+
+	const HistoryBranches historyBranches;
+	const auto& vic2Countries = sourceWorld.getCountries();
+	for (const auto& [tag, country]: countries)
+	{
+		if (country->isGeneratedDominion() || country->isUnrecognizedNation() || !country->getCapitalState())
+		{
+			continue;
+		}
+		const auto vic2Country = vic2Countries.find(country->getOldTag());
+		if (vic2Country == vic2Countries.end())
+		{
+			continue;
+		}
+
+		const auto branches = historyBranches.getBranches(vic2Country->first,
+			 vic2Country->second.getGovernment(),
+			 vic2Country->second.getFlags(),
+			 maximumBranches);
+		if (branches.size() >= 2 || (!branches.empty() && branches[0].getPriority() >= importantBranch))
+		{
+			country->addGenericFocusTree(ideologies->getMajorIdeologies());
+		}
+		country->addHistoryBranches(branches);
 	}
 }
 

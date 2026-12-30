@@ -404,6 +404,20 @@ TEST(ConfigurationTests, Vic2ModsWithDependenciesAreAfterTheirDependencies)
 }
 
 
+TEST(ConfigurationTests, ConvertedModIsAfterTheModItWasMadeFor)
+{
+	std::stringstream input;
+	input << R"(Vic2directory = "Vic2")";
+	input << "selectedMods = { \"converted.mod\" \"Base.mod\" }";
+	const commonItems::ConverterVersion converterVersion;
+	const auto theConfiguration = Configuration::Factory().importConfiguration(input, converterVersion);
+
+	ASSERT_EQ(2, theConfiguration->getVic2Mods().size());
+	EXPECT_EQ("Aaa Base", theConfiguration->getVic2Mods()[0].name);
+	EXPECT_EQ("Converted - Game", theConfiguration->getVic2Mods()[1].name);
+}
+
+
 TEST(ConfigurationTests, ForceMultiplierDefaultsToOne)
 {
 	std::stringstream input;

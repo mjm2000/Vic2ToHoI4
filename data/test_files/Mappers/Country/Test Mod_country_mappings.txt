@@ -1,0 +1,2 @@
+link = { vic = AAA hoi = MOD }
+link = { vic = CCC hoi = "" }

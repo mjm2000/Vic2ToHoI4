@@ -1,0 +1,1 @@
+# Emptied on purpose: the base game file needs scripts and focuses that converted nations do not have.

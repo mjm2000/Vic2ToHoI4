@@ -116,6 +116,28 @@ TEST(HoI4World_Events_EventTests, TitleCanBeInput)
 }
 
 
+TEST(HoI4World_Events_EventTests, ConditionalTitlesAreKept)
+{
+	std::stringstream input;
+	input << "= {\n";
+	input << "\tid = test.1\n";
+	input << "\ttitle = { text = title_a trigger = { always = yes } }\n";
+	input << "\ttitle = { text = title_b trigger = { always = no } }\n";
+	input << "\tis_triggered_only = yes\n";
+	input << "}";
+	const HoI4::Event theEvent("eventType", input);
+
+	std::stringstream output;
+	output << theEvent;
+
+	ASSERT_FALSE(theEvent.getTitle());
+	ASSERT_EQ(theEvent.getId(), "test.1");
+	ASSERT_NE(output.str().find("\ttitle = { text = title_a trigger = { always = yes } }\n"), std::string::npos);
+	ASSERT_NE(output.str().find("\ttitle = { text = title_b trigger = { always = no } }\n"), std::string::npos);
+	ASSERT_NE(output.str().find("is_triggered_only = yes"), std::string::npos);
+}
+
+
 TEST(HoI4World_Events_EventTests, DescriptionsDefaultToEmpty)
 {
 	const HoI4::Event theEvent;

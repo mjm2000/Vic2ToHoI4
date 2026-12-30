@@ -534,7 +534,7 @@ TEST(Vic2World_Countries_CountryTests, PrimaryCultureCanBeSetFromLargestCulture)
 
 	EXPECT_EQ(country->getPrimaryCulture(), std::make_optional("test_primary"));
 	EXPECT_THAT(log.str(),
-		 testing::HasSubstr("[WARNING] TAG had no primary culture set. Attempting to get one via pops."));
+		 testing::HasSubstr("[DEBUG]     TAG had no primary culture set. Attempting to get one via pops."));
 }
 
 
@@ -600,7 +600,7 @@ TEST(Vic2World_Countries_CountryTests, PrimaryCultureNotSetFromLargestCultureIfN
 	std::cout.rdbuf(std_out_buf);
 
 	EXPECT_EQ(country->getPrimaryCulture(), std::nullopt);
-	EXPECT_THAT(log.str(), testing::HasSubstr("[WARNING] \tCould not set primary culture via pops."));
+	EXPECT_THAT(log.str(), testing::HasSubstr("[DEBUG]     \tCould not set primary culture via pops."));
 }
 
 
@@ -681,8 +681,8 @@ TEST(Vic2World_Countries_CountryTests, PrimaryCultureGroupNotSetFromLargestCultu
 
 	EXPECT_EQ(country->getPrimaryCultureGroup(), std::nullopt);
 	EXPECT_THAT(log.str(),
-		 testing::HasSubstr("[WARNING] TAG had no primary culture set. Attempting to get one via pops."));
-	EXPECT_THAT(log.str(), testing::HasSubstr("[WARNING] \tCould not set primary culture via pops."));
+		 testing::HasSubstr("[DEBUG]     TAG had no primary culture set. Attempting to get one via pops."));
+	EXPECT_THAT(log.str(), testing::HasSubstr("[DEBUG]     \tCould not set primary culture via pops."));
 }
 
 

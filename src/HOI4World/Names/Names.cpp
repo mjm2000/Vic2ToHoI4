@@ -6,6 +6,7 @@
 #include "src/Configuration.h"
 #include "src/HOI4World/Names/CultureGroupNames.h"
 #include "src/HOI4World/Names/CultureNames.h"
+#include <algorithm>
 #include <ranges>
 
 
@@ -26,6 +27,8 @@ std::unique_ptr<HoI4::Names> HoI4::Names::Factory::getNames(const Configuration&
 	processVic2CulturesFile(theConfiguration.getVic2Path() / "common/cultures.txt");
 
 	processNamesFile();
+	borrowNamesWithinCultureGroups();
+	borrowNamesFromSimilarCultures();
 	if (theConfiguration.getDebug())
 	{
 		checkForNames();
@@ -49,10 +52,15 @@ std::unique_ptr<HoI4::Names> HoI4::Names::Factory::getNames(const Configuration&
 void HoI4::Names::Factory::processVic2CulturesFile(const std::filesystem::path& filename)
 {
 	clearRegisteredKeywords();
-	registerRegex(commonItems::catchallRegex, [this](const std::string& unused, std::istream& theStream) {
+	registerRegex(commonItems::catchallRegex, [this](const std::string& groupName, std::istream& theStream) {
 		CultureGroupNames theGroup(theStream);
 		for (auto& newMaleNameMapping: theGroup.takeMaleNames())
 		{
+			// the mods come before the game, so the first group seen is the one in play
+			if (groupedCultures.insert(newMaleNameMapping.first).second)
+			{
+				culturesByGroup[groupName].push_back(newMaleNameMapping.first);
+			}
 			addNamesToMap(maleNames, newMaleNameMapping.first, std::move(newMaleNameMapping.second));
 		}
 		for (auto& newSurnameMapping: theGroup.takeSurnames())
@@ -85,6 +93,87 @@ void HoI4::Names::Factory::processNamesFile()
 	});
 
 	parseFile("Configurables/names.txt");
+}
+
+
+void HoI4::Names::Factory::borrowNames(const std::vector<std::string>& cultures,
+	 std::map<std::string, std::vector<std::string>>& pools)
+{
+	const auto hasNames = [&pools](const std::string& culture) {
+		const auto pool = pools.find(culture);
+		return pool != pools.end() && !pool->second.empty();
+	};
+	const auto lender = std::ranges::find_if(cultures, hasNames);
+	if (lender == cultures.end())
+	{
+		return;
+	}
+	const std::vector<std::string> lent = pools.at(*lender);
+	for (const auto& culture: cultures)
+	{
+		if (!hasNames(culture))
+		{
+			pools[culture] = lent;
+		}
+	}
+}
+
+
+// A culture without an entry in names.txt (new in a mod, or made by EU4ToVic2) uses the pools of a culture of its group
+void HoI4::Names::Factory::borrowNamesWithinCultureGroups()
+{
+	for (const auto& cultures: culturesByGroup | std::views::values)
+	{
+		for (auto* pools: {&maleNames,
+				  &femaleNames,
+				  &surnames,
+				  &callsigns,
+				  &carCompanyNames,
+				  &weaponCompanyNames,
+				  &aircraftCompanyNames,
+				  &navalCompanyNames,
+				  &industryCompanyNames,
+				  &electronicCompanyNames,
+				  &intelligenceAgencyNames})
+		{
+			borrowNames(cultures, *pools);
+		}
+	}
+}
+
+
+// If the whole group has none, take people's names from the cultures that share its portraits. HoI4 can't make
+// characters for a nation that lacks one of these pools.
+void HoI4::Names::Factory::borrowNamesFromSimilarCultures()
+{
+	std::vector<std::string> similar;
+	commonItems::parser graphicsParser;
+	graphicsParser.registerKeyword("cultures_and_groups", [this, &similar](std::istream& theStream) {
+		for (const auto& item: commonItems::getStrings(theStream))
+		{
+			if (const auto group = culturesByGroup.find(item); group != culturesByGroup.end())
+			{
+				similar.insert(similar.end(), group->second.begin(), group->second.end());
+			}
+			else
+			{
+				similar.push_back(item);
+			}
+		}
+	});
+	graphicsParser.registerRegex(commonItems::catchallRegex, commonItems::ignoreItem);
+
+	commonItems::parser fileParser;
+	fileParser.registerRegex(commonItems::catchallRegex,
+		 [this, &similar, &graphicsParser](const std::string& unused, std::istream& theStream) {
+			 similar.clear();
+			 graphicsParser.parseStream(theStream);
+			 for (auto* pools: {&maleNames, &femaleNames, &surnames})
+			 {
+				 borrowNames(similar, *pools);
+			 }
+		 });
+	fileParser.parseFile("Configurables/cultureGroupToGraphics.txt");
 }
 
 

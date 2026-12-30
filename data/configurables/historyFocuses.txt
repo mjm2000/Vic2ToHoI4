@@ -1,0 +1,3876 @@
+# Made by scripts/gen_history_focuses.py - change that instead.
+# A nation gets a branch when at least `needs` (1) of its flags, tags and governments fit (a+b: both flags) and no `not` flag is set.
+
+history_branch = {
+	name = congress
+	priority = 100
+	flag = eu4h_congress
+	government = american_republic
+	government = american_republic_campaign
+	focus = {
+		id = history_congress_1
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = history_congress_2
+		icon = GFX_focus_generic_commission
+		x = -1
+		y = 1
+		relative_position_id = history_congress_1
+		prerequisite = { focus = history_congress_1 }
+		mutually_exclusive = { focus = history_congress_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_congress_3
+		icon = GFX_focus_generic_election
+		x = 1
+		y = 1
+		relative_position_id = history_congress_1
+		prerequisite = { focus = history_congress_1 }
+		mutually_exclusive = { focus = history_congress_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_congress_4
+		icon = GFX_focus_generic_improve_the_administration
+		x = 0
+		y = 2
+		relative_position_id = history_congress_1
+		prerequisite = { focus = history_congress_2 focus = history_congress_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_congress
+		}
+	}
+	focus = {
+		id = history_congress_5
+		icon = GFX_focus_generic_treaty
+		x = 0
+		y = 3
+		relative_position_id = history_congress_1
+		prerequisite = { focus = history_congress_4 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_stability = 0.05
+		}
+	}
+}
+
+history_branch = {
+	name = dixie
+	priority = 99
+	tag = CSA
+	flag = eu4h_dixie
+	flag = eu4_country_DIX
+	focus = {
+		id = history_dixie_1
+		icon = GFX_focus_generic_national_security
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_dixie_2
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -1
+		y = 1
+		relative_position_id = history_dixie_1
+		prerequisite = { focus = history_dixie_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_dixie_3
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 1
+		y = 1
+		relative_position_id = history_dixie_1
+		prerequisite = { focus = history_dixie_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_dixie_4
+		icon = GFX_focus_generic_land_redistribution
+		x = -1
+		y = 2
+		relative_position_id = history_dixie_1
+		prerequisite = { focus = history_dixie_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = history_dixie_5
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 3
+		relative_position_id = history_dixie_1
+		prerequisite = { focus = history_dixie_4 }
+		prerequisite = { focus = history_dixie_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_dixie
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = free_states
+	priority = 99
+	tag = FSA
+	flag = eu4h_free_states
+	flag = eu4_country_FST
+	focus = {
+		id = history_free_states_1
+		icon = GFX_focus_generic_freedom_council
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_free_states_2
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -1
+		y = 1
+		relative_position_id = history_free_states_1
+		prerequisite = { focus = history_free_states_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_free_states_3
+		icon = GFX_focus_generic_workers
+		x = 1
+		y = 1
+		relative_position_id = history_free_states_1
+		prerequisite = { focus = history_free_states_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_free_states_4
+		icon = GFX_goal_generic_construct_mil_factory
+		x = -1
+		y = 2
+		relative_position_id = history_free_states_1
+		prerequisite = { focus = history_free_states_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_free_states_5
+		icon = GFX_focus_generic_world_peace
+		x = 0
+		y = 3
+		relative_position_id = history_free_states_1
+		prerequisite = { focus = history_free_states_4 }
+		prerequisite = { focus = history_free_states_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_free_states
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = lusitania
+	priority = 98
+	flag = eu4h_lusitania
+	flag = eu4_country_LUS
+	focus = {
+		id = history_lusitania_1
+		icon = GFX_focus_generic_defensive_reorganization
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_lusitania_2
+		icon = GFX_goal_generic_cavalry
+		x = -1
+		y = 1
+		relative_position_id = history_lusitania_1
+		prerequisite = { focus = history_lusitania_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = history_lusitania_3
+		icon = GFX_goal_generic_oil_refinery
+		x = 1
+		y = 1
+		relative_position_id = history_lusitania_1
+		prerequisite = { focus = history_lusitania_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = oil
+					amount = 12
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_lusitania_4
+		icon = GFX_focus_generic_horse_studs
+		x = -1
+		y = 2
+		relative_position_id = history_lusitania_1
+		prerequisite = { focus = history_lusitania_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_lusitania
+		}
+	}
+	focus = {
+		id = history_lusitania_5
+		icon = GFX_goal_generic_army_motorized
+		x = 0
+		y = 3
+		relative_position_id = history_lusitania_1
+		prerequisite = { focus = history_lusitania_4 }
+		prerequisite = { focus = history_lusitania_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = motorized_equipment
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = continental_army
+	priority = 95
+	flag = eu4h_continental_army
+	focus = {
+		id = history_continental_army_1
+		icon = GFX_focus_generic_soldier_salute
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = history_continental_army_2
+		icon = GFX_focus_generic_winter_warfare
+		x = -1
+		y = 1
+		relative_position_id = history_continental_army_1
+		prerequisite = { focus = history_continental_army_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+			add_manpower = 5000
+		}
+	}
+	focus = {
+		id = history_continental_army_3
+		icon = GFX_goal_generic_small_arms
+		x = 1
+		y = 1
+		relative_position_id = history_continental_army_1
+		prerequisite = { focus = history_continental_army_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = ROOT
+			}
+		}
+	}
+	focus = {
+		id = history_continental_army_4
+		icon = GFX_focus_generic_national_security
+		x = -1
+		y = 2
+		relative_position_id = history_continental_army_1
+		prerequisite = { focus = history_continental_army_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_continental_army
+		}
+	}
+	focus = {
+		id = history_continental_army_5
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 3
+		relative_position_id = history_continental_army_1
+		prerequisite = { focus = history_continental_army_4 }
+		prerequisite = { focus = history_continental_army_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = house_divided
+	priority = 92
+	flag = eu4h_house_divided
+	flag = emancipation+sherman_marched_to_the_sea
+	focus = {
+		id = history_house_divided_1
+		icon = GFX_focus_generic_surrender
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_house_divided_2
+		icon = GFX_focus_generic_happy_cheer
+		x = -1
+		y = 1
+		relative_position_id = history_house_divided_1
+		prerequisite = { focus = history_house_divided_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_house_divided_3
+		icon = GFX_focus_generic_advanced_military_studies
+		x = 1
+		y = 1
+		relative_position_id = history_house_divided_1
+		prerequisite = { focus = history_house_divided_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = history_house_divided_4
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		relative_position_id = history_house_divided_1
+		prerequisite = { focus = history_house_divided_2 }
+		prerequisite = { focus = history_house_divided_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_house_divided
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = strongman
+	priority = 90
+	flag = eu4h_strongman
+	focus = {
+		id = history_strongman_1
+		icon = GFX_focus_generic_military_dictatorship
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 120
+		}
+	}
+	focus = {
+		id = history_strongman_2
+		icon = GFX_focus_generic_military_academy
+		x = -1
+		y = 1
+		relative_position_id = history_strongman_1
+		prerequisite = { focus = history_strongman_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = history_strongman_3
+		icon = GFX_focus_generic_home_defense
+		x = 1
+		y = 1
+		relative_position_id = history_strongman_1
+		prerequisite = { focus = history_strongman_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_strongman_4
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 2
+		relative_position_id = history_strongman_1
+		prerequisite = { focus = history_strongman_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_strongman
+		}
+	}
+	focus = {
+		id = history_strongman_5
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 3
+		relative_position_id = history_strongman_1
+		prerequisite = { focus = history_strongman_4 }
+		prerequisite = { focus = history_strongman_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_war_support = 0.05
+		}
+	}
+}
+
+history_branch = {
+	name = great_houses
+	priority = 90
+	flag = eu4h_great_houses
+	focus = {
+		id = history_great_houses_1
+		icon = GFX_focus_generic_court
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = history_great_houses_2
+		icon = GFX_focus_generic_industrialists
+		x = -1
+		y = 1
+		relative_position_id = history_great_houses_1
+		prerequisite = { focus = history_great_houses_1 }
+		mutually_exclusive = { focus = history_great_houses_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_great_houses_3
+		icon = GFX_focus_generic_land_redistribution
+		x = 1
+		y = 1
+		relative_position_id = history_great_houses_1
+		prerequisite = { focus = history_great_houses_1 }
+		mutually_exclusive = { focus = history_great_houses_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = history_great_houses_4
+		icon = GFX_focus_generic_farmland
+		x = 0
+		y = 2
+		relative_position_id = history_great_houses_1
+		prerequisite = { focus = history_great_houses_2 focus = history_great_houses_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_great_houses
+		}
+	}
+}
+
+history_branch = {
+	name = vinland
+	priority = 90
+	flag = eu4h_storting
+	flag = eu4h_vinland
+	focus = {
+		id = history_vinland_1
+		icon = GFX_focus_generic_atlantic_coast
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_vinland_2
+		icon = GFX_focus_generic_scandinavia_flags
+		x = -1
+		y = 1
+		relative_position_id = history_vinland_1
+		prerequisite = { focus = history_vinland_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_vinland_3
+		icon = GFX_focus_generic_merchant_fleet
+		x = 1
+		y = 1
+		relative_position_id = history_vinland_1
+		prerequisite = { focus = history_vinland_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_vinland_4
+		icon = GFX_focus_generic_population_growth
+		x = -1
+		y = 2
+		relative_position_id = history_vinland_1
+		prerequisite = { focus = history_vinland_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_vinland
+		}
+	}
+	focus = {
+		id = history_vinland_5
+		icon = GFX_focus_generic_pan_scandinavism
+		x = 0
+		y = 3
+		relative_position_id = history_vinland_1
+		prerequisite = { focus = history_vinland_4 }
+		prerequisite = { focus = history_vinland_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+			navy_experience = 20
+		}
+	}
+}
+
+history_branch = {
+	name = revolution
+	priority = 88
+	flag = eu4h_revolution
+	flag = eu4h_national_convention
+	focus = {
+		id = history_revolution_1
+		icon = GFX_focus_generic_public_meetings
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_revolution_2
+		icon = GFX_focus_generic_printing_press
+		x = -1
+		y = 1
+		relative_position_id = history_revolution_1
+		prerequisite = { focus = history_revolution_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_revolution_3
+		icon = GFX_focus_generic_secret_service_agency
+		x = 1
+		y = 1
+		relative_position_id = history_revolution_1
+		prerequisite = { focus = history_revolution_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = history_revolution_4
+		icon = GFX_focus_generic_army_attack
+		x = -1
+		y = 2
+		relative_position_id = history_revolution_1
+		prerequisite = { focus = history_revolution_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_revolution
+		}
+	}
+	focus = {
+		id = history_revolution_5
+		icon = GFX_goal_generic_alliance
+		x = 0
+		y = 3
+		relative_position_id = history_revolution_1
+		prerequisite = { focus = history_revolution_4 }
+		prerequisite = { focus = history_revolution_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+			add_political_power = 50
+		}
+	}
+}
+
+history_branch = {
+	name = exiled_court
+	priority = 88
+	flag = eu4h_exiled_court
+	flag = eu4h_american_crown
+	focus = {
+		id = history_exiled_court_1
+		icon = GFX_focus_generic_monarchy_1
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_exiled_court_2
+		icon = GFX_focus_generic_court
+		x = -1
+		y = 1
+		relative_position_id = history_exiled_court_1
+		prerequisite = { focus = history_exiled_court_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = history_exiled_court_3
+		icon = GFX_goal_generic_cavalry
+		x = 1
+		y = 1
+		relative_position_id = history_exiled_court_1
+		prerequisite = { focus = history_exiled_court_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 8000
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = history_exiled_court_4
+		icon = GFX_focus_generic_monarchy_2
+		x = -1
+		y = 2
+		relative_position_id = history_exiled_court_1
+		prerequisite = { focus = history_exiled_court_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_exiled_court
+		}
+	}
+	focus = {
+		id = history_exiled_court_5
+		icon = GFX_goal_generic_major_war
+		x = 0
+		y = 3
+		relative_position_id = history_exiled_court_1
+		prerequisite = { focus = history_exiled_court_4 }
+		prerequisite = { focus = history_exiled_court_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.1
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = continent
+	priority = 85
+	flag = eu4h_continent
+	flag = hasmanifestdestiny
+	flag = Maritime_Destiny
+	focus = {
+		id = history_continent_1
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_continent_2
+		icon = GFX_focus_generic_improve_roads
+		x = -1
+		y = 1
+		relative_position_id = history_continent_1
+		prerequisite = { focus = history_continent_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_continent_3
+		icon = GFX_focus_generic_national_security
+		x = 1
+		y = 1
+		relative_position_id = history_continent_1
+		prerequisite = { focus = history_continent_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = history_continent_4
+		icon = GFX_focus_generic_immigration
+		x = -1
+		y = 2
+		relative_position_id = history_continent_1
+		prerequisite = { focus = history_continent_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_continent
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = history_continent_5
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 0
+		y = 3
+		relative_position_id = history_continent_1
+		prerequisite = { focus = history_continent_4 }
+		prerequisite = { focus = history_continent_3 }
+		cost = 10
+		available = { is_subject = no }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			random_other_country = {
+				limit = {
+					is_neighbor_of = ROOT
+					NOT = {
+						is_subject_of = ROOT
+					}
+					NOT = {
+						is_in_faction_with = ROOT
+					}
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+						expire = 0
+					}
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = meiji
+	priority = 84
+	flag = han_system_abolished
+	flag = sent_iwakura_mission
+	flag = fukoku_kyohei_enacted
+	flag = enacted_meiji_constitution
+	flag = imperial_japanese_navy
+	flag = establish_the_kaitakushi
+	flag = tondenhei
+	focus = {
+		id = history_meiji_1
+		icon = GFX_focus_generic_japanese_imperial_glory
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_meiji_2
+		icon = GFX_goal_generic_scientific_exchange
+		x = -1
+		y = 1
+		relative_position_id = history_meiji_1
+		prerequisite = { focus = history_meiji_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = history_meiji_3
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 1
+		relative_position_id = history_meiji_1
+		prerequisite = { focus = history_meiji_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_meiji_4
+		icon = GFX_focus_generic_military_academy
+		x = -1
+		y = 2
+		relative_position_id = history_meiji_1
+		prerequisite = { focus = history_meiji_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = history_meiji_5
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 0
+		y = 3
+		relative_position_id = history_meiji_1
+		prerequisite = { focus = history_meiji_4 }
+		prerequisite = { focus = history_meiji_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_meiji
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = shogunate
+	priority = 83
+	flag = shogunate_westernizes
+	flag = enacted_shogunate_constitution
+	flag = supports_shogun
+	focus = {
+		id = history_shogunate_1
+		icon = GFX_focus_generic_military_dictatorship
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_shogunate_2
+		icon = GFX_focus_generic_court
+		x = -1
+		y = 1
+		relative_position_id = history_shogunate_1
+		prerequisite = { focus = history_shogunate_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_shogunate_3
+		icon = GFX_focus_generic_university_1
+		x = 1
+		y = 1
+		relative_position_id = history_shogunate_1
+		prerequisite = { focus = history_shogunate_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_shogunate_4
+		icon = GFX_goal_generic_small_arms
+		x = 0
+		y = 2
+		relative_position_id = history_shogunate_1
+		prerequisite = { focus = history_shogunate_2 }
+		prerequisite = { focus = history_shogunate_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_shogunate
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = zollverein
+	priority = 82
+	flag = zollverein_proclaimed
+	flag = prussian_germany
+	flag = crown_from_the_gutter
+	focus = {
+		id = history_zollverein_1
+		icon = GFX_focus_generic_monetary_union
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_zollverein_2
+		icon = GFX_focus_generic_railroad
+		x = -1
+		y = 1
+		relative_position_id = history_zollverein_1
+		prerequisite = { focus = history_zollverein_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_zollverein_3
+		icon = GFX_focus_generic_steel_mill
+		x = 1
+		y = 1
+		relative_position_id = history_zollverein_1
+		prerequisite = { focus = history_zollverein_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 10
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_zollverein_4
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 0
+		y = 2
+		relative_position_id = history_zollverein_1
+		prerequisite = { focus = history_zollverein_2 }
+		prerequisite = { focus = history_zollverein_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_zollverein
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = springbok
+	priority = 81
+	flag = greater_south_africa
+	flag = united_boer_saf_fired
+	flag = pioneer_column_boer
+	flag = boer_commandos
+	focus = {
+		id = history_springbok_1
+		icon = GFX_focus_generic_africa_defense
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = history_springbok_2
+		icon = GFX_goal_generic_cavalry
+		x = -1
+		y = 1
+		relative_position_id = history_springbok_1
+		prerequisite = { focus = history_springbok_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = history_springbok_3
+		icon = GFX_focus_generic_expand_gold_mining
+		x = 1
+		y = 1
+		relative_position_id = history_springbok_1
+		prerequisite = { focus = history_springbok_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_springbok_4
+		icon = GFX_focus_generic_africa_factory
+		x = 0
+		y = 2
+		relative_position_id = history_springbok_1
+		prerequisite = { focus = history_springbok_2 }
+		prerequisite = { focus = history_springbok_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_springbok
+			capital_scope = {
+				add_resource = {
+					type = chromium
+					amount = 8
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = abolition
+	priority = 80
+	flag = eu4h_abolition
+	flag = emancipation
+	flag = ENG_abolish_slavery
+	flag = slavery_ended_event
+	flag = the_final_abolishment_of_serfdom
+	focus = {
+		id = history_abolition_1
+		icon = GFX_focus_generic_freedom_council
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_abolition_2
+		icon = GFX_focus_generic_education
+		x = -1
+		y = 1
+		relative_position_id = history_abolition_1
+		prerequisite = { focus = history_abolition_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_abolition_3
+		icon = GFX_focus_generic_diverse_army
+		x = 1
+		y = 1
+		relative_position_id = history_abolition_1
+		prerequisite = { focus = history_abolition_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 15000
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = history_abolition_4
+		icon = GFX_focus_generic_land_redistribution
+		x = 0
+		y = 2
+		relative_position_id = history_abolition_1
+		prerequisite = { focus = history_abolition_2 }
+		prerequisite = { focus = history_abolition_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_abolition
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = unfree
+	priority = 78
+	flag = eu4h_slavery_question+slavery_still_stands
+	flag = slavery_still_stands
+	flag = serfdom_not_abolished
+	flag = election_slavery
+	not = eu4h_abolition
+	not = emancipation
+	not = the_final_abolishment_of_serfdom
+	focus = {
+		id = history_unfree_1
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_unfree_2
+		icon = GFX_focus_generic_freedom_council
+		x = -1
+		y = 1
+		relative_position_id = history_unfree_1
+		prerequisite = { focus = history_unfree_1 }
+		mutually_exclusive = { focus = history_unfree_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 20000
+		}
+	}
+	focus = {
+		id = history_unfree_3
+		icon = GFX_focus_generic_turning_a_blind_eye
+		x = 1
+		y = 1
+		relative_position_id = history_unfree_1
+		prerequisite = { focus = history_unfree_1 }
+		mutually_exclusive = { focus = history_unfree_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+			add_ideas = history_unfree
+		}
+	}
+	focus = {
+		id = history_unfree_4
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 0
+		y = 2
+		relative_position_id = history_unfree_1
+		prerequisite = { focus = history_unfree_2 focus = history_unfree_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = pax
+	priority = 77
+	needs = 2
+	flag = pax_britannica
+	flag = gov_india
+	flag = treaty_of_nanking
+	flag = schomburgked
+	flag = perp_truce_done
+	focus = {
+		id = history_pax_1
+		icon = GFX_focus_generic_british_trade
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = history_pax_2
+		icon = GFX_focus_generic_improve_the_administration
+		x = -1
+		y = 1
+		relative_position_id = history_pax_1
+		prerequisite = { focus = history_pax_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_pax_3
+		icon = GFX_goal_generic_navy_battleship
+		x = 1
+		y = 1
+		relative_position_id = history_pax_1
+		prerequisite = { focus = history_pax_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = naval_equipment
+			}
+		}
+	}
+	focus = {
+		id = history_pax_4
+		icon = GFX_focus_generic_conference
+		x = 0
+		y = 2
+		relative_position_id = history_pax_1
+		prerequisite = { focus = history_pax_2 }
+		prerequisite = { focus = history_pax_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_pax
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = tricolour
+	priority = 77
+	needs = 2
+	flag = tonkin_campaign
+	flag = french_claimed_the_rhine
+	flag = 3rd_republic
+	flag = french_assimilation
+	flag = enacted_french_schooling
+	flag = madagascar_master+cochinchina_campaign
+	focus = {
+		id = history_tricolour_1
+		icon = GFX_focus_generic_education
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_tricolour_2
+		icon = GFX_goal_generic_fortify_city
+		x = -1
+		y = 1
+		relative_position_id = history_tricolour_1
+		prerequisite = { focus = history_tricolour_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = history_tricolour_3
+		icon = GFX_focus_generic_jungle_troops
+		x = 1
+		y = 1
+		relative_position_id = history_tricolour_1
+		prerequisite = { focus = history_tricolour_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 12000
+		}
+	}
+	focus = {
+		id = history_tricolour_4
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		relative_position_id = history_tricolour_1
+		prerequisite = { focus = history_tricolour_2 }
+		prerequisite = { focus = history_tricolour_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_tricolour
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = tanzimat
+	priority = 76
+	flag = tanzimat_reforms_enacted
+	flag = reforms_of_abdulmejid_I
+	flag = reforms_of_abdul_hamid_II
+	flag = muhammad_alis_reforms_enacted
+	flag = enact_ismail_pasha_reforms
+	flag = young_turks
+	flag = had_ataturk_reforms
+	flag = gulhane_edict
+	focus = {
+		id = history_tanzimat_1
+		icon = GFX_focus_generic_treaty
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_tanzimat_2
+		icon = GFX_focus_generic_military_academy
+		x = -1
+		y = 1
+		relative_position_id = history_tanzimat_1
+		prerequisite = { focus = history_tanzimat_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_tanzimat_3
+		icon = GFX_focus_generic_railroad
+		x = 1
+		y = 1
+		relative_position_id = history_tanzimat_1
+		prerequisite = { focus = history_tanzimat_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_tanzimat_4
+		icon = GFX_focus_generic_phoenix
+		x = 0
+		y = 2
+		relative_position_id = history_tanzimat_1
+		prerequisite = { focus = history_tanzimat_2 }
+		prerequisite = { focus = history_tanzimat_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_tanzimat
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = five_years
+	priority = 74
+	flag = five_year_plan
+	focus = {
+		id = history_five_years_1
+		icon = GFX_focus_generic_central_planning
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_five_years_2
+		icon = GFX_focus_generic_workers
+		x = -1
+		y = 1
+		relative_position_id = history_five_years_1
+		prerequisite = { focus = history_five_years_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = history_five_years_3
+		icon = GFX_focus_generic_steel_mill
+		x = 1
+		y = 1
+		relative_position_id = history_five_years_1
+		prerequisite = { focus = history_five_years_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_five_years_4
+		icon = GFX_goal_generic_production2
+		x = 0
+		y = 2
+		relative_position_id = history_five_years_1
+		prerequisite = { focus = history_five_years_2 }
+		prerequisite = { focus = history_five_years_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_five_years
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = holy_empire
+	priority = 72
+	flag = emperor_hre
+	focus = {
+		id = history_holy_empire_1
+		icon = GFX_focus_generic_court
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = history_holy_empire_2
+		icon = GFX_focus_generic_conference
+		x = -1
+		y = 1
+		relative_position_id = history_holy_empire_1
+		prerequisite = { focus = history_holy_empire_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_holy_empire_3
+		icon = GFX_goal_generic_defence
+		x = 1
+		y = 1
+		relative_position_id = history_holy_empire_1
+		prerequisite = { focus = history_holy_empire_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.05
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = history_holy_empire_4
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 2
+		relative_position_id = history_holy_empire_1
+		prerequisite = { focus = history_holy_empire_2 }
+		prerequisite = { focus = history_holy_empire_3 }
+		cost = 10
+		available = { is_subject = no }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_ideas = history_holy_empire
+			random_other_country = {
+				limit = {
+					is_neighbor_of = ROOT
+					NOT = {
+						is_subject_of = ROOT
+					}
+					NOT = {
+						is_in_faction_with = ROOT
+					}
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+						expire = 0
+					}
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = heaven
+	priority = 72
+	flag = celestial_emperor
+	flag = century_of_humiliation
+	flag = the_new_army_established
+	flag = beiyang_fleet_established
+	focus = {
+		id = history_heaven_1
+		icon = GFX_focus_generic_china1
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_heaven_2
+		icon = GFX_goal_generic_construct_mil_factory
+		x = -1
+		y = 1
+		relative_position_id = history_heaven_1
+		prerequisite = { focus = history_heaven_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = ROOT
+			}
+		}
+	}
+	focus = {
+		id = history_heaven_3
+		icon = GFX_focus_generic_army_doctrines_2
+		x = 1
+		y = 1
+		relative_position_id = history_heaven_1
+		prerequisite = { focus = history_heaven_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = history_heaven_4
+		icon = GFX_goal_generic_forceful_treaty
+		x = -1
+		y = 2
+		relative_position_id = history_heaven_1
+		prerequisite = { focus = history_heaven_2 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = history_heaven_5
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 0
+		y = 3
+		relative_position_id = history_heaven_1
+		prerequisite = { focus = history_heaven_4 }
+		prerequisite = { focus = history_heaven_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_heaven
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = scramble
+	priority = 70
+	needs = 2
+	flag = kenya_master
+	flag = nigeria_master
+	flag = congo_master
+	flag = ghana_master
+	flag = sudan_master
+	flag = senegal_master
+	flag = madagascar_master
+	flag = cameroon_master
+	flag = gabon_master
+	flag = uganda_master
+	flag = niger_master
+	flag = mali_master
+	flag = togo_master
+	flag = guinea_master
+	flag = dahomey_master
+	flag = gambia_master
+	flag = ivc_master
+	flag = chad_master
+	flag = burkina_master
+	flag = sierra_leone_master
+	flag = djibouti_master
+	flag = rwanda_master
+	flag = attending_berlin_congress
+	focus = {
+		id = history_scramble_1
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_scramble_2
+		icon = GFX_focus_generic_africa_infrastructure
+		x = 0
+		y = 1
+		relative_position_id = history_scramble_1
+		prerequisite = { focus = history_scramble_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_scramble_3
+		icon = GFX_focus_generic_africa_defense
+		x = -1
+		y = 2
+		relative_position_id = history_scramble_1
+		prerequisite = { focus = history_scramble_2 }
+		mutually_exclusive = { focus = history_scramble_4 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 15000
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = history_scramble_4
+		icon = GFX_focus_generic_africa_liberation
+		x = 1
+		y = 2
+		relative_position_id = history_scramble_1
+		prerequisite = { focus = history_scramble_2 }
+		mutually_exclusive = { focus = history_scramble_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_scramble_5
+		icon = GFX_focus_generic_improve_the_administration_2
+		x = 0
+		y = 3
+		relative_position_id = history_scramble_1
+		prerequisite = { focus = history_scramble_3 focus = history_scramble_4 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_scramble
+			capital_scope = {
+				add_resource = {
+					type = rubber
+					amount = 6
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = spring
+	priority = 68
+	flag = had_liberal_revolution
+	flag = 2nd_republic
+	flag = national_workshops
+	flag = promised_national_railway
+	flag = vormaerz+wants_to_unify
+	flag = roman_republic_joins
+	focus = {
+		id = history_spring_1
+		icon = GFX_focus_generic_blue_flags
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_spring_2
+		icon = GFX_focus_generic_treaty
+		x = -1
+		y = 1
+		relative_position_id = history_spring_1
+		prerequisite = { focus = history_spring_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = history_spring_3
+		icon = GFX_focus_generic_public_works
+		x = 1
+		y = 1
+		relative_position_id = history_spring_1
+		prerequisite = { focus = history_spring_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_spring_4
+		icon = GFX_focus_generic_world_peace
+		x = 0
+		y = 2
+		relative_position_id = history_spring_1
+		prerequisite = { focus = history_spring_2 }
+		prerequisite = { focus = history_spring_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_spring
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = awakening
+	priority = 66
+	flag = eu4h_awakening
+	flag = eu4h_quaker
+	focus = {
+		id = history_awakening_1
+		icon = GFX_focus_generic_public_meetings
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = history_awakening_2
+		icon = GFX_focus_generic_radio_communication
+		x = -1
+		y = 1
+		relative_position_id = history_awakening_1
+		prerequisite = { focus = history_awakening_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = history_awakening_3
+		icon = GFX_focus_generic_university_1
+		x = 1
+		y = 1
+		relative_position_id = history_awakening_1
+		prerequisite = { focus = history_awakening_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_awakening_4
+		icon = GFX_focus_generic_welfare
+		x = 0
+		y = 2
+		relative_position_id = history_awakening_1
+		prerequisite = { focus = history_awakening_2 }
+		prerequisite = { focus = history_awakening_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_awakening
+		}
+	}
+}
+
+history_branch = {
+	name = company
+	priority = 64
+	flag = eu4h_company
+	focus = {
+		id = history_company_1
+		icon = GFX_goal_generic_trade
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_company_2
+		icon = GFX_goal_generic_positive_trade_relations
+		x = -1
+		y = 1
+		relative_position_id = history_company_1
+		prerequisite = { focus = history_company_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_company_3
+		icon = GFX_focus_generic_singapore
+		x = 1
+		y = 1
+		relative_position_id = history_company_1
+		prerequisite = { focus = history_company_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = history_company_4
+		icon = GFX_focus_generic_concessions
+		x = 0
+		y = 2
+		relative_position_id = history_company_1
+		prerequisite = { focus = history_company_2 }
+		prerequisite = { focus = history_company_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_company
+		}
+	}
+}
+
+history_branch = {
+	name = mines
+	priority = 62
+	flag = eu4h_mines
+	focus = {
+		id = history_mines_1
+		icon = GFX_focus_generic_mining_industry
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_mines_2
+		icon = GFX_focus_generic_mineral_prospecting
+		x = -1
+		y = 1
+		relative_position_id = history_mines_1
+		prerequisite = { focus = history_mines_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = tungsten
+					amount = 6
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_mines_3
+		icon = GFX_focus_generic_low_cost_housing
+		x = 1
+		y = 1
+		relative_position_id = history_mines_1
+		prerequisite = { focus = history_mines_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_manpower = 5000
+		}
+	}
+	focus = {
+		id = history_mines_4
+		icon = GFX_focus_generic_steel_mill
+		x = 0
+		y = 2
+		relative_position_id = history_mines_1
+		prerequisite = { focus = history_mines_2 }
+		prerequisite = { focus = history_mines_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_mines
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = plantations
+	priority = 60
+	flag = eu4h_plantations
+	focus = {
+		id = history_plantations_1
+		icon = GFX_focus_generic_farmland
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_plantations_2
+		icon = GFX_focus_generic_rubber_plantations
+		x = -1
+		y = 1
+		relative_position_id = history_plantations_1
+		prerequisite = { focus = history_plantations_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = rubber
+					amount = 8
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_plantations_3
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 1
+		relative_position_id = history_plantations_1
+		prerequisite = { focus = history_plantations_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_plantations_4
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 0
+		y = 2
+		relative_position_id = history_plantations_1
+		prerequisite = { focus = history_plantations_2 }
+		prerequisite = { focus = history_plantations_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_plantations
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = furs
+	priority = 60
+	flag = eu4h_furs
+	focus = {
+		id = history_furs_1
+		icon = GFX_focus_generic_hill_training
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_furs_2
+		icon = GFX_goal_generic_special_forces
+		x = -1
+		y = 1
+		relative_position_id = history_furs_1
+		prerequisite = { focus = history_furs_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = history_furs_3
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 1
+		relative_position_id = history_furs_1
+		prerequisite = { focus = history_furs_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_furs_4
+		icon = GFX_focus_generic_winter_warfare
+		x = 0
+		y = 2
+		relative_position_id = history_furs_1
+		prerequisite = { focus = history_furs_2 }
+		prerequisite = { focus = history_furs_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_furs
+		}
+	}
+}
+
+history_branch = {
+	name = farms
+	priority = 58
+	flag = eu4h_farms
+	flag = eu4h_herds
+	flag = homestead_act
+	focus = {
+		id = history_farms_1
+		icon = GFX_focus_generic_farmland
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = history_farms_2
+		icon = GFX_focus_generic_modernize_agriculture_2
+		x = -1
+		y = 1
+		relative_position_id = history_farms_1
+		prerequisite = { focus = history_farms_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+	focus = {
+		id = history_farms_3
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 1
+		y = 1
+		relative_position_id = history_farms_1
+		prerequisite = { focus = history_farms_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 10000
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_farms_4
+		icon = GFX_focus_generic_manpower
+		x = 0
+		y = 2
+		relative_position_id = history_farms_1
+		prerequisite = { focus = history_farms_2 }
+		prerequisite = { focus = history_farms_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_farms
+		}
+	}
+}
+
+history_branch = {
+	name = harbours
+	priority = 58
+	flag = eu4h_harbours
+	flag = eu4h_navy
+	focus = {
+		id = history_harbours_1
+		icon = GFX_focus_generic_atlantic_coast
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = history_harbours_2
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = -1
+		y = 1
+		relative_position_id = history_harbours_1
+		prerequisite = { focus = history_harbours_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_harbours_3
+		icon = GFX_focus_generic_merchant_fleet
+		x = 1
+		y = 1
+		relative_position_id = history_harbours_1
+		prerequisite = { focus = history_harbours_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 30
+				producer = ROOT
+			}
+		}
+	}
+	focus = {
+		id = history_harbours_4
+		icon = GFX_goal_generic_build_navy
+		x = 0
+		y = 2
+		relative_position_id = history_harbours_1
+		prerequisite = { focus = history_harbours_2 }
+		prerequisite = { focus = history_harbours_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_harbours
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = naval_equipment
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = reformed_army
+	priority = 57
+	flag = eu4h_reformed_army
+	flag = von_moltke
+	focus = {
+		id = history_reformed_army_1
+		icon = GFX_focus_generic_military_academy
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = history_reformed_army_2
+		icon = GFX_focus_generic_advanced_military_studies
+		x = -1
+		y = 1
+		relative_position_id = history_reformed_army_1
+		prerequisite = { focus = history_reformed_army_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_reformed_army
+		}
+	}
+	focus = {
+		id = history_reformed_army_3
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 1
+		relative_position_id = history_reformed_army_1
+		prerequisite = { focus = history_reformed_army_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 8000
+		}
+	}
+	focus = {
+		id = history_reformed_army_4
+		icon = GFX_focus_generic_combined_arms
+		x = 0
+		y = 2
+		relative_position_id = history_reformed_army_1
+		prerequisite = { focus = history_reformed_army_2 }
+		prerequisite = { focus = history_reformed_army_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = enlightened
+	priority = 56
+	flag = eu4h_enlightenment
+	flag = eu4h_versailles
+	focus = {
+		id = history_enlightened_1
+		icon = GFX_focus_generic_printing_press
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_enlightened_2
+		icon = GFX_focus_generic_university_2
+		x = -1
+		y = 1
+		relative_position_id = history_enlightened_1
+		prerequisite = { focus = history_enlightened_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = history_enlightened_3
+		icon = GFX_focus_generic_education
+		x = 1
+		y = 1
+		relative_position_id = history_enlightened_1
+		prerequisite = { focus = history_enlightened_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_enlightened_4
+		icon = GFX_focus_generic_university_3
+		x = 0
+		y = 2
+		relative_position_id = history_enlightened_1
+		prerequisite = { focus = history_enlightened_2 }
+		prerequisite = { focus = history_enlightened_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_enlightened
+		}
+	}
+}
+
+history_branch = {
+	name = peoples
+	priority = 55
+	flag = eu4h_peoples
+	flag = eu4h_own
+	focus = {
+		id = history_peoples_1
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_peoples_2
+		icon = GFX_focus_generic_education
+		x = -1
+		y = 1
+		relative_position_id = history_peoples_1
+		prerequisite = { focus = history_peoples_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = history_peoples_3
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 1
+		y = 1
+		relative_position_id = history_peoples_1
+		prerequisite = { focus = history_peoples_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			every_other_country = {
+				limit = {
+					has_government = ROOT
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_peoples_4
+		icon = GFX_focus_generic_blue_flags
+		x = 0
+		y = 2
+		relative_position_id = history_peoples_1
+		prerequisite = { focus = history_peoples_2 }
+		prerequisite = { focus = history_peoples_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_peoples
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = steam
+	priority = 54
+	flag = eu4h_steam
+	focus = {
+		id = history_steam_1
+		icon = GFX_goal_generic_production
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_steam_2
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -1
+		y = 1
+		relative_position_id = history_steam_1
+		prerequisite = { focus = history_steam_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_steam_3
+		icon = GFX_focus_generic_industrial_experts
+		x = 1
+		y = 1
+		relative_position_id = history_steam_1
+		prerequisite = { focus = history_steam_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_steam_4
+		icon = GFX_focus_generic_mass_production
+		x = 0
+		y = 2
+		relative_position_id = history_steam_1
+		prerequisite = { focus = history_steam_2 }
+		prerequisite = { focus = history_steam_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_steam
+		}
+	}
+}
+
+history_branch = {
+	name = suez
+	priority = 50
+	flag = suez_builder
+	flag = suez_egypt_intervention
+	flag = mex_panama
+	flag = panama_compromise
+	flag = treaty_of_paris_1898
+	focus = {
+		id = history_suez_1
+		icon = GFX_focus_generic_the_suez
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_suez_2
+		icon = GFX_focus_generic_coastal_fort
+		x = -1
+		y = 1
+		relative_position_id = history_suez_1
+		prerequisite = { focus = history_suez_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			navy_experience = 20
+		}
+	}
+	focus = {
+		id = history_suez_3
+		icon = GFX_goal_generic_trade
+		x = 1
+		y = 1
+		relative_position_id = history_suez_1
+		prerequisite = { focus = history_suez_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_suez_4
+		icon = GFX_goal_generic_build_navy
+		x = 0
+		y = 2
+		relative_position_id = history_suez_1
+		prerequisite = { focus = history_suez_2 }
+		prerequisite = { focus = history_suez_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_suez
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = explorers
+	priority = 45
+	needs = 2
+	flag = YesGoToNorthPole
+	flag = YesGoToSouthPole
+	flag = YesGoToNorthPoleAgain
+	flag = YesGoToSouthPoleAgain
+	flag = YesGoToNorthPoleThird
+	flag = YesGoToSouthPoleThird
+	flag = YesGoToNile
+	flag = beaglevoyaged
+	focus = {
+		id = history_explorers_1
+		icon = GFX_focus_generic_winter_warfare
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_explorers_2
+		icon = GFX_focus_generic_long_range_aircraft
+		x = -1
+		y = 1
+		relative_position_id = history_explorers_1
+		prerequisite = { focus = history_explorers_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			air_experience = 15
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = air_equipment
+			}
+		}
+	}
+	focus = {
+		id = history_explorers_3
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 1
+		relative_position_id = history_explorers_1
+		prerequisite = { focus = history_explorers_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = history_explorers_4
+		icon = GFX_focus_generic_advanced_military_studies
+		x = 0
+		y = 2
+		relative_position_id = history_explorers_1
+		prerequisite = { focus = history_explorers_2 }
+		prerequisite = { focus = history_explorers_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_explorers
+		}
+	}
+}
+
+history_branch = {
+	name = olympics
+	priority = 42
+	flag = Host1Olympiad
+	flag = Host2Olympiad
+	flag = Host3Olympiad
+	flag = Host4Olympiad
+	flag = Host5Olympiad
+	flag = Host6Olympiad
+	flag = Host7Olympiad
+	flag = Host8Olympiad
+	flag = Host9Olympiad
+	flag = Host10Olympiad
+	flag = 1OlympiadWinner
+	flag = 2OlympiadWinner
+	flag = 3OlympiadWinner
+	flag = 4OlympiadWinner
+	flag = 5OlympiadWinner
+	flag = 6OlympiadWinner
+	flag = 7OlympiadWinner
+	flag = 8OlympiadWinner
+	flag = 9OlympiadWinner
+	flag = 10OlympiadWinner
+	focus = {
+		id = history_olympics_1
+		icon = GFX_focus_generic_happy_cheer
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = history_olympics_2
+		icon = GFX_focus_generic_manpower
+		x = -1
+		y = 1
+		relative_position_id = history_olympics_1
+		prerequisite = { focus = history_olympics_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_manpower = 8000
+		}
+	}
+	focus = {
+		id = history_olympics_3
+		icon = GFX_goal_generic_construct_civilian
+		x = 1
+		y = 1
+		relative_position_id = history_olympics_1
+		prerequisite = { focus = history_olympics_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_olympics_4
+		icon = GFX_focus_generic_public_meetings
+		x = 0
+		y = 2
+		relative_position_id = history_olympics_1
+		prerequisite = { focus = history_olympics_2 }
+		prerequisite = { focus = history_olympics_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_olympics
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = history_kindred
+				}
+			}
+		}
+	}
+}
+
+history_branch = {
+	name = world_fair
+	priority = 40
+	needs = 2
+	flag = had_arch_exhibition
+	flag = museum_build
+	flag = world_fair_planner
+	flag = colonialfairplanner
+	flag = regionalfairplanner
+	flag = 1855Expo
+	flag = eiffel_tower_built
+	flag = started_minoan_excavations
+	flag = pyramid_found
+	flag = famous_archaeologist
+	focus = {
+		id = history_world_fair_1
+		icon = GFX_goal_generic_scientific_exchange
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = history_world_fair_2
+		icon = GFX_focus_generic_university_1
+		x = -1
+		y = 1
+		relative_position_id = history_world_fair_1
+		prerequisite = { focus = history_world_fair_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = history_world_fair_3
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 1
+		relative_position_id = history_world_fair_1
+		prerequisite = { focus = history_world_fair_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_world_fair_4
+		icon = GFX_focus_generic_electrification
+		x = 0
+		y = 2
+		relative_position_id = history_world_fair_1
+		prerequisite = { focus = history_world_fair_2 }
+		prerequisite = { focus = history_world_fair_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_world_fair
+		}
+	}
+}
+
+history_branch = {
+	name = self_westernised
+	priority = 38
+	needs = 3
+	flag = using_foreign_weapons
+	flag = using_foreign_artillery
+	flag = using_foreign_shipyards
+	flag = using_foreign_ships
+	flag = princes_receive_foreign_education
+	flag = enact_rama_v_reforms
+	flag = thesaphiban_reforms
+	focus = {
+		id = history_self_westernised_1
+		icon = GFX_goal_generic_dangerous_deal
+		x = 0
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = ROOT
+			}
+		}
+	}
+	focus = {
+		id = history_self_westernised_2
+		icon = GFX_focus_generic_university_1
+		x = -1
+		y = 1
+		relative_position_id = history_self_westernised_1
+		prerequisite = { focus = history_self_westernised_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = history_tech_bonus
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = history_self_westernised_3
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 1
+		relative_position_id = history_self_westernised_1
+		prerequisite = { focus = history_self_westernised_1 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = history_self_westernised_4
+		icon = GFX_focus_generic_league_of_nations
+		x = 0
+		y = 2
+		relative_position_id = history_self_westernised_1
+		prerequisite = { focus = history_self_westernised_2 }
+		prerequisite = { focus = history_self_westernised_3 }
+		cost = 10
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = history_self_westernised
+			add_political_power = 50
+		}
+	}
+}

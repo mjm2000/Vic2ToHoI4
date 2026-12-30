@@ -387,6 +387,20 @@ void HoI4FocusTree::addBranch(const std::vector<std::shared_ptr<HoI4Focus>>& adj
 	auto [minX, maxX] = calculateBranchSpan(adjustedFocuses);
 	auto& rootFocus = *adjustedFocuses.begin();
 
+	// some branches are wider than the room they reserve
+	std::map<std::string, int> columns;
+	for (const auto& focus: focuses)
+	{
+		const auto relative = columns.find(focus->relativePositionId);
+		if (!focus->relativePositionId.empty() && relative == columns.end())
+		{
+			continue; // placed relative to a shared focus, on the left
+		}
+		const int column = focus->xPos + (relative == columns.end() ? 0 : relative->second);
+		columns[focus->id] = column;
+		nextFreeColumn = std::max(nextFreeColumn, column + 2);
+	}
+
 	rootFocus->xPos = nextFreeColumn + std::abs(minX);
 	nextFreeColumn += maxX - minX + 2;
 

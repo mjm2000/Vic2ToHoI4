@@ -33,6 +33,7 @@ class Localisations::Factory
 
 	KeyToLocalisationsMap localisations_;
 	std::map<std::string, std::string> localisation_to_key_map_;
+	bool keep_first_ = true;
 };
 
 } // namespace Vic2

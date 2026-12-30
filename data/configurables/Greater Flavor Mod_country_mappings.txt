@@ -1,0 +1,25 @@
+# Rules for tags that GFM (and so a game converted from EU4 for GFM) uses for other countries than the rules in
+# country_mappings.txt expect. They come before those rules. hoi = "" means that no HoI4 tag fits: a new one is made.
+
+# the general rules would make another country of these
+link = { vic = QNG hoi = "" } # Qing, not the Ainu
+link = { vic = CHP hoi = "" } # Chiapas, not Champa
+link = { vic = SHD hoi = "" } # Shadlu, not Shandong
+link = { vic = LBY hoi = "" } # Constantine, not Libya
+link = { vic = KAL hoi = "" } # Kohistan, not Kalat
+link = { vic = SUR hoi = "" } # Surakarta, not Suriname
+link = { vic = GUY hoi = SUR } # Suriname
+link = { vic = AMA hoi = GYA } # Guyana
+
+# HoI4 has these, the general rules lack them
+link = { vic = BKF hoi = VOL } # Upper Volta
+link = { vic = CPV hoi = CBV } # Cape Verde
+link = { vic = GBU hoi = GNB } # Guinea-Bissau
+link = { vic = JAN hoi = JAN } # Jan Mayen
+link = { vic = MSK hoi = MIS } # Mosquito Coast
+link = { vic = NEN hoi = NEN } # New England
+link = { vic = PTK hoi = POK } # Pontianak
+link = { vic = RYU hoi = OKN } # Ryukyu
+link = { vic = SCH hoi = SHL } # Schleswig
+link = { vic = WOL hoi = SEN } # Senegal
+link = { vic = WSA hoi = WES } # Western Sahara

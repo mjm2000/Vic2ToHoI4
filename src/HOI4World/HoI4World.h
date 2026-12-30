@@ -232,6 +232,7 @@ class World: commonItems::parser
 	bool governmentsAllowFaction(const std::string& leaderGovernment, const std::string& allyGovernment) const;
 
 	void addFocusTrees(bool debug);
+	void addHistoryFocuses(const Vic2::World& sourceWorld);
 	void adjustResearchFocuses();
 
 	void addCountryElectionEvents(const std::set<std::string>& theMajorIdeologies,

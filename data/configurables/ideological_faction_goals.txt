@@ -848,7 +848,7 @@ faction_goal_defeat_of_anti_radicals = {
 		custom_effect_tooltip = ALL_FACTION_MEMBERS
 		every_faction_member = {
 			IF = {
-				limit = { NOT = { has_completed_goal = faction_goal_defeat_of_anti_radical } }
+				limit = { NOT = { has_completed_goal = faction_goal_defeat_of_anti_radicals } }
 				add_popularity = {
 					ideology = radical
 					popularity = 0.2

@@ -11,7 +11,14 @@ HoI4::Event::Event(const std::string& _type, std::istream& theStream): type(_typ
 		id = idString.getString();
 	});
 	registerKeyword("title", [this](std::istream& theStream) {
-		const commonItems::singleString titleString(theStream);
+		const commonItems::stringOfItem titleItem(theStream);
+		if (titleItem.getString().find('{') != std::string::npos)
+		{
+			conditionalTitles.push_back(titleItem.getString());
+			return;
+		}
+		std::stringstream titleStream(titleItem.getString());
+		const commonItems::singleString titleString(titleStream);
 		title = titleString.getString();
 	});
 	registerKeyword("desc", [this](std::istream& theStream) {

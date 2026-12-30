@@ -1,0 +1,425 @@
+# Made by scripts/gen_history_focuses.py - change that instead.
+ideas = {
+	country = {
+		history_congress = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		history_dixie = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				army_core_defence_factor = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		history_free_states = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				stability_factor = 0.03
+			}
+		}
+		history_lusitania = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				cavalry_attack_factor = 0.1
+				army_speed_factor = 0.05
+			}
+		}
+		history_continental_army = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_core_defence_factor = 0.08
+				training_time_army_factor = -0.05
+			}
+		}
+		history_house_divided = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				stability_factor = 0.06
+				army_core_attack_factor = 0.04
+			}
+		}
+		history_strongman = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.03
+				army_org_factor = 0.03
+			}
+		}
+		history_great_houses = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				political_power_factor = 0.05
+				consumer_goods_factor = -0.03
+			}
+		}
+		history_vinland = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.08
+				stability_factor = 0.04
+			}
+		}
+		history_revolution = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_volunteer_expedition_bonus
+			modifier = {
+				war_support_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		history_exiled_court = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_king_handled
+			modifier = {
+				stability_factor = 0.05
+				justify_war_goal_time = -0.1
+			}
+		}
+		history_continent = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				army_attack_factor = 0.04
+				justify_war_goal_time = -0.1
+			}
+		}
+		history_meiji = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.04
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		history_shogunate = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				stability_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		history_zollverein = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				trade_opinion_factor = 0.1
+			}
+		}
+		history_springbok = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				army_core_defence_factor = 0.08
+				army_speed_factor = 0.03
+			}
+		}
+		history_abolition = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				conscription_factor = 0.05
+				monthly_population = 0.05
+			}
+		}
+		history_unfree = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.03
+				conscription_factor = -0.03
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		history_pax = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				naval_speed_factor = 0.03
+				compliance_growth = 0.05
+			}
+		}
+		history_tricolour = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_attack_factor = 0.03
+				resistance_growth = -0.05
+			}
+		}
+		history_tanzimat = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				political_power_factor = 0.05
+				research_speed_factor = 0.02
+			}
+		}
+		history_five_years = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				industrial_capacity_factory = 0.06
+				consumer_goods_factor = 0.02
+			}
+		}
+		history_holy_empire = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_king_handled
+			modifier = {
+				political_power_factor = 0.05
+				opinion_gain_monthly_factor = 0.2
+			}
+		}
+		history_heaven = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				stability_factor = 0.05
+				conscription_factor = 0.03
+			}
+		}
+		history_scramble = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				resistance_growth = -0.05
+				compliance_growth = 0.05
+			}
+		}
+		history_spring = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.03
+			}
+		}
+		history_awakening = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.03
+			}
+		}
+		history_company = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				trade_opinion_factor = 0.15
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		history_mines = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				local_resources_factor = 0.08
+			}
+		}
+		history_plantations = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				trade_opinion_factor = 0.1
+				consumer_goods_factor = -0.02
+			}
+		}
+		history_furs = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			modifier = {
+				winter_attrition_factor = -0.15
+				army_core_defence_factor = 0.04
+			}
+		}
+		history_farms = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				monthly_population = 0.08
+				conscription_factor = 0.03
+			}
+		}
+		history_harbours = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				industrial_capacity_dockyard = 0.08
+				navy_max_range_factor = 0.05
+			}
+		}
+		history_reformed_army = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.05
+				planning_speed = 0.1
+			}
+		}
+		history_enlightened = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.03
+			}
+		}
+		history_peoples = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				stability_factor = 0.05
+				foreign_subversive_activites = -0.15
+			}
+		}
+		history_steam = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.04
+				production_factory_max_efficiency_factor = 0.03
+			}
+		}
+		history_suez = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.1
+				trade_opinion_factor = 0.05
+			}
+		}
+		history_explorers = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			modifier = {
+				winter_attrition_factor = -0.1
+				research_speed_factor = 0.01
+			}
+		}
+		history_olympics = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_org_factor = 0.02
+				stability_factor = 0.02
+			}
+		}
+		history_world_fair = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.02
+				trade_opinion_factor = 0.05
+			}
+		}
+		history_self_westernised = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.01
+			}
+		}
+	}
+}

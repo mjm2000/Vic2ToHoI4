@@ -5,9 +5,13 @@
 #include "src/HOI4World/HoI4World.h"
 #include "src/Mappers/Provinces/ProvinceMapper.h"
 #include "src/Mappers/Provinces/ProvinceMapperFactory.h"
+#include "src/OutHoi4/Ideas/OutCultureIdeas.h"
 #include "src/OutHoi4/OutMod.h"
 #include "src/V2World/World/World.h"
 #include "src/V2World/World/WorldFactory.h"
+#include <ranges>
+#include <set>
+#include <string>
 
 
 
@@ -29,6 +33,17 @@ void ConvertV2ToHoI4(const commonItems::ConverterVersion& converterVersion)
 		 the_configuration->getDebug(),
 		 the_configuration->getVic2Mods(),
 		 *the_configuration);
+
+	std::set<std::string> used_cultures;
+	for (const auto& country: destWorld.getCountries() | std::views::values)
+	{
+		used_cultures.insert(country->getPrimaryCulture());
+	}
+	HoI4::OutputMissingCultureIdeas(std::filesystem::path("output") / the_configuration->getOutputName(),
+		 used_cultures,
+		 sourceWorld->GetCultureGroups(),
+		 sourceWorld->getLocalisations());
+
 	Log(LogLevel::Progress) << "100%";
 	Log(LogLevel::Notice) << "* Conversion complete *";
 }

@@ -59,3 +59,20 @@ TEST(Mappers_Provinces_VersionedMappingsTests, ProvinceMappingsCanBeAdded)
 			  testing::Pair(2, std::vector{2, 20}),
 			  testing::Pair(3, std::vector<int>{})));
 }
+
+
+TEST(Mappers_Provinces_VersionedMappingsTests, ProvincesInSeveralLinksKeepAllOfThem)
+{
+	std::stringstream input;
+	input << "link = { vic2 = 1 hoi4 = 1 hoi4 = 10 }\n";
+	input << "link = { vic2 = 1 vic2 = 2 hoi4 = 2 }\n";
+
+	const auto versionedMappings = Mappers::VersionedMappings::Factory().importVersionedMappings(input);
+
+	ASSERT_THAT(versionedMappings->getVic2ToHoI4Mapping(),
+		 testing::UnorderedElementsAre(testing::Pair(1, std::vector{1, 10, 2}), testing::Pair(2, std::vector{2})));
+	ASSERT_THAT(versionedMappings->getHoI4ToVic2Mapping(),
+		 testing::UnorderedElementsAre(testing::Pair(1, std::vector{1}),
+			  testing::Pair(10, std::vector{1}),
+			  testing::Pair(2, std::vector{1, 2})));
+}

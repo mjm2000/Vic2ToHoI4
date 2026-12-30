@@ -4,6 +4,7 @@
 
 
 #include "external/common_items/ConvenientParser.h"
+#include "external/common_items/ModLoader/Mod.h"
 #include "src/Mappers/Country/CountryMapper.h"
 #include "src/Mappers/Country/CountryMappingRuleFactory.h"
 #include "src/V2World/World/World.h"
@@ -19,11 +20,11 @@ class CountryMapper::Factory: commonItems::parser
 {
   public:
 	Factory();
-	std::unique_ptr<CountryMapper> importCountryMapper(const Vic2::World& srcWorld, bool debug);
+	std::unique_ptr<CountryMapper> importCountryMapper(const Vic2::World& srcWorld, bool debug, const Mods& vic2_mods = {});
 	[[nodiscard]] std::string generateNewHoI4Tag();
 
   private:
-	void readRules();
+	void readRules(const Mods& vic2_mods);
 	void createMappings(const Vic2::World& srcWorld, bool debug);
 	void resetMappingData();
 	void makeOneMapping(const std::string& Vic2Tag, bool debug);

@@ -199,11 +199,12 @@ ENG_imperial_conference_decision = {
 		available = {
 			NOT = { has_country_flag = ENG_imperial_conference_discussion_in_progress }
 			OR = {
-				event_target:uk_colonial_focus_CAN = { exists = yes }
-				event_target:uk_colonial_focus_SAF = { exists = yes }
-				event_target:uk_colonial_focus_AST = { exists = yes }
-				event_target:uk_colonial_focus_NZL = { exists = yes }
+				AND = { has_event_target = uk_colonial_focus_CAN event_target:uk_colonial_focus_CAN = { exists = yes } }
+				AND = { has_event_target = uk_colonial_focus_SAF event_target:uk_colonial_focus_SAF = { exists = yes } }
+				AND = { has_event_target = uk_colonial_focus_AST event_target:uk_colonial_focus_AST = { exists = yes } }
+				AND = { has_event_target = uk_colonial_focus_NZL event_target:uk_colonial_focus_NZL = { exists = yes } }
 				AND = {
+					has_event_target = uk_colonial_focus_RAJ
 					event_target:uk_colonial_focus_RAJ = { is_subject_of = ROOT }
 					has_completed_focus = ENG_indian_autonomy
 				}

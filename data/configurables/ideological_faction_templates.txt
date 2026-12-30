@@ -505,7 +505,7 @@ absolutist = {
 faction_template_absolutist = {
 	name = Axis
 	icon = GFX_faction_logo_axis
-	manifest = faction_manifest_suppress_regional_communism
+	manifest = faction_manifest_conquest_of_territory
 
 	goals = {
 

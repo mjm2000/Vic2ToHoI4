@@ -6,6 +6,7 @@
 #include "external/common_items/ConvenientParser.h"
 #include "src/Configuration.h"
 #include <map>
+#include <set>
 #include <optional>
 #include <random>
 #include <string>
@@ -99,6 +100,10 @@ class Names::Factory: commonItems::parser
 	void processVic2CulturesFile(const std::filesystem::path& filename);
 	void processNamesFile();
 	void checkForNames();
+	void borrowNamesWithinCultureGroups();
+	void borrowNamesFromSimilarCultures();
+	static void borrowNames(const std::vector<std::string>& cultures,
+		 std::map<std::string, std::vector<std::string>>& pools);
 	void addNamesToMap(std::map<std::string, std::vector<std::string>>& map,
 		 const std::string& culture,
 		 std::vector<std::string>&& newNames) const;
@@ -117,6 +122,9 @@ class Names::Factory: commonItems::parser
 	std::map<std::string, std::vector<std::string>> electronicCompanyNames;
 
 	std::map<std::string, std::vector<std::string>> intelligenceAgencyNames;
+
+	std::map<std::string, std::vector<std::string>> culturesByGroup;
+	std::set<std::string> groupedCultures;
 };
 
 } // namespace HoI4

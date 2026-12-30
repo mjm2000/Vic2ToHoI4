@@ -1,5 +1,6 @@
 #include "src/Mappers/Country/CountryMapperFactory.h"
 #include "external/common_items/Log.h"
+#include "external/common_items/OSCompatibilityLayer.h"
 #include <iomanip>
 #include <ranges>
 
@@ -27,21 +28,32 @@ Mappers::CountryMapper::Factory::Factory()
 
 std::unique_ptr<Mappers::CountryMapper> Mappers::CountryMapper::Factory::importCountryMapper(
 	 const Vic2::World& srcWorld,
-	 bool debug)
+	 bool debug,
+	 const Mods& vic2_mods)
 {
 	Log(LogLevel::Info) << "Getting country mappings";
 
 	countryMapper = std::make_unique<CountryMapper>();
-	readRules();
+	readRules(vic2_mods);
 	createMappings(srcWorld, debug);
 
 	return std::move(countryMapper);
 }
 
 
-void Mappers::CountryMapper::Factory::readRules()
+void Mappers::CountryMapper::Factory::readRules(const Mods& vic2_mods)
 {
 	Log(LogLevel::Info) << "\tReading country mapping rules";
+	// The first rule for a tag counts, so a mod that uses a tag for another country can have a file of its own. A rule with
+	// hoi = "" there means that no HoI4 tag fits.
+	for (const auto& mod: vic2_mods | std::views::reverse)
+	{
+		const std::filesystem::path mod_rules = "Configurables/" + mod.name + "_country_mappings.txt";
+		if (commonItems::DoesFileExist(mod_rules))
+		{
+			parseFile(mod_rules);
+		}
+	}
 	parseFile("Configurables/country_mappings.txt");
 }
 
@@ -78,7 +90,7 @@ void Mappers::CountryMapper::Factory::makeOneMapping(const std::string& Vic2Tag,
 	if (const auto mappingRule = Vic2TagToHoI4TagsRules.find(Vic2Tag); mappingRule != Vic2TagToHoI4TagsRules.end())
 	{
 		const auto& possibleHoI4Tag = mappingRule->second;
-		if (!tagIsAlreadyAssigned(possibleHoI4Tag))
+		if (!possibleHoI4Tag.empty() && !tagIsAlreadyAssigned(possibleHoI4Tag))
 		{
 			countryMapper->Vic2TagToHoI4TagMap.insert(make_pair(Vic2Tag, possibleHoI4Tag));
 			assignedTags.insert(possibleHoI4Tag);

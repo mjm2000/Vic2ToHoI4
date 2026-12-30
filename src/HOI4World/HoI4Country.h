@@ -31,6 +31,7 @@
 #include "src/HOI4World/Technologies.h"
 #include "src/Mappers/Country/CountryMapper.h"
 #include "src/Mappers/FlagsToIdeas/FlagsToIdeasMapper.h"
+#include "src/HOI4World/FocusTrees/HistoryBranches.h"
 #include "src/Mappers/Government/GovernmentMapper.h"
 #include "src/Mappers/Graphics/GraphicsMapper.h"
 #include "src/Mappers/Ideology/IdeologyMapper.h"
@@ -143,6 +144,7 @@ class Country
 	void addAdjustedBranch(const std::shared_ptr<HoI4::AdjustedBranch>& theBranch,
 		 const std::string& originalTag,
 		 HoI4::OnActions& onActions);
+	void addHistoryBranches(const std::vector<HistoryBranch>& branches);
 	void adjustResearchFocuses() const;
 
 	void SetUnionCountryTag(const std::string& union_country_tag) { union_country_tag_ = union_country_tag; }

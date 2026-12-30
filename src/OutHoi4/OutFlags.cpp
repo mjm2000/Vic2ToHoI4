@@ -4,7 +4,10 @@
 #include "external/common_items/targa.h"
 #include "src/HOI4World/HoI4Country.h"
 #include "src/V2World/Countries/Country.h"
+#include <fstream>
 #include <optional>
+#include <ranges>
+#include <regex>
 
 
 
@@ -13,7 +16,7 @@ namespace HoI4
 
 constexpr int numFlagsPerCountry = 6;
 
-constexpr std::array ideologies{"neutrality", "communism", "democratic", "fascism", "absolutist", "republic"};
+constexpr std::array ideologies{"neutrality", "communism", "democratic", "fascism", "absolutist", "radical"};
 
 constexpr std::array<const char*, numFlagsPerCountry> vic2Suffixes{
 	 ".tga",				 // base flag
@@ -43,7 +46,8 @@ void processFlagsForCountry(const std::string&,
 	 const Country& country,
 	 const std::filesystem::path& outputName,
 	 const Mods& vic2Mods,
-	 const std::set<std::string>& majorIdeologies);
+	 const std::set<std::string>& majorIdeologies,
+	 const std::map<std::string, std::string>& governmentFlags);
 std::optional<tga_image*> createDominionFlag(const std::string& hoi4Suffix,
 	 const std::string& vic2Suffix,
 	 const std::string& overlord,
@@ -69,8 +73,10 @@ std::optional<std::filesystem::path> getSourceFlagPath(const std::string& Vic2Ta
 	 const std::string& sourceSuffix,
 	 const Mods& vic2Mods);
 bool isThisAConvertedTag(const std::string& Vic2Tag);
-std::optional<std::filesystem::path> getConversionModFlag(const std::filesystem::path& flagFilename,
+std::optional<std::filesystem::path> getConversionModFlag(const std::string& Vic2Tag,
+	 const std::filesystem::path& flagFilename,
 	 const Mods& vic2Mods);
+bool isConvertedMod(const Mod& mod);
 std::optional<std::filesystem::path> getAllowModFlags(const std::filesystem::path& flagFilename, const Mods& vic2Mods);
 
 
@@ -110,6 +116,41 @@ void ProcessFlagsForUnionCountry(const UnionCountry& country,
 	}
 }
 
+
+// Which flag (flagType) each government uses, from the governments.txt of the last mod that has one. Empty without one.
+std::map<std::string, std::string> readGovernmentFlags(const Mods& vic2Mods)
+{
+	std::map<std::string, std::string> governmentFlags;
+	for (const auto& mod: vic2Mods | std::views::reverse)
+	{
+		std::ifstream file(mod.path / "common/governments.txt");
+		if (!file.is_open())
+		{
+			continue;
+		}
+
+		const std::regex governmentStart(R"(^\s*(\w+)\s*=\s*\{)");
+		const std::regex flagType(R"(\bflagType\s*=\s*(\w+))");
+		std::string line;
+		std::string government;
+		while (std::getline(file, line))
+		{
+			line = line.substr(0, line.find('#'));
+			std::smatch match;
+			if (std::regex_search(line, match, governmentStart))
+			{
+				government = match[1].str();
+			}
+			if (std::regex_search(line, match, flagType))
+			{
+				governmentFlags[government] = match[1].str();
+			}
+		}
+		break;
+	}
+	return governmentFlags;
+}
+
 } // namespace HoI4
 
 
@@ -138,9 +179,10 @@ void HoI4::copyFlags(const std::map<std::string, std::shared_ptr<Country>>& coun
 		throw std::runtime_error("Could not create output/" + outputName.string() + "/gfx/flags/small");
 	}
 
+	const auto governmentFlags = readGovernmentFlags(vic2Mods);
 	for (const auto& [tag, country]: countries)
 	{
-		processFlagsForCountry(tag, *country, outputName, vic2Mods, majorIdeologies);
+		processFlagsForCountry(tag, *country, outputName, vic2Mods, majorIdeologies, governmentFlags);
 	}
 	for (const auto& country: union_countries)
 	{
@@ -157,7 +199,8 @@ void HoI4::processFlagsForCountry(const std::string& tag,
 	 const Country& country,
 	 const std::filesystem::path& outputName,
 	 const Mods& vic2Mods,
-	 const std::set<std::string>& majorIdeologies)
+	 const std::set<std::string>& majorIdeologies,
+	 const std::map<std::string, std::string>& governmentFlags)
 {
 	for (size_t i = 0; i < numFlagsPerCountry; i++)
 	{
@@ -182,7 +225,15 @@ void HoI4::processFlagsForCountry(const std::string& tag,
 		}
 		else
 		{
-			const auto sourcePath = getSourceFlagPath(country.getOldTag(), vic2Suffixes[i], vic2Mods);
+			// under its present ideology a country keeps the flag it had in Vic2
+			std::string vic2Suffix = vic2Suffixes[i];
+			if (const auto governmentFlag = governmentFlags.find(country.getOldGovernment());
+				 governmentFlag != governmentFlags.end() && country.getGovernmentIdeology() == ideologies[i])
+			{
+				vic2Suffix = "_" + governmentFlag->second + ".tga";
+			}
+
+			const auto sourcePath = getSourceFlagPath(country.getOldTag(), vic2Suffix, vic2Mods);
 			if (!sourcePath)
 			{
 				continue;
@@ -210,41 +261,27 @@ std::optional<std::filesystem::path> HoI4::getSourceFlagPath(const std::string& 
 	 const std::string& sourceSuffix,
 	 const Mods& vic2Mods)
 {
-	auto path = std::filesystem::path("flags") / Vic2Tag;
-	path += sourceSuffix;
-	if (commonItems::DoesFileExist(path))
+	// what the game showed comes first: the flags of a mod converted from EU4, then those of the mod it was played with
+	for (const auto& flagFilename: {Vic2Tag + sourceSuffix, Vic2Tag + ".tga"})
 	{
-		return path;
-	}
-
-	if (isThisAConvertedTag(Vic2Tag))
-	{
-		if (auto possiblePath = getConversionModFlag(Vic2Tag + sourceSuffix, vic2Mods);
-			 possiblePath && commonItems::DoesFileExist(*possiblePath))
+		if (auto possiblePath = getConversionModFlag(Vic2Tag, flagFilename, vic2Mods); possiblePath)
 		{
 			return *possiblePath;
 		}
 	}
-
-	if (auto possiblePath = getAllowModFlags(Vic2Tag + sourceSuffix, vic2Mods);
-		 possiblePath && commonItems::DoesFileExist(*possiblePath))
+	for (const auto& flagFilename: {Vic2Tag + sourceSuffix, Vic2Tag + ".tga"})
 	{
-		return *possiblePath;
-	}
-
-	if (isThisAConvertedTag(Vic2Tag))
-	{
-		if (auto possiblePath = getConversionModFlag(Vic2Tag + ".tga", vic2Mods);
-			 possiblePath && commonItems::DoesFileExist(*possiblePath))
+		if (auto possiblePath = getAllowModFlags(flagFilename, vic2Mods); possiblePath)
 		{
 			return *possiblePath;
 		}
 	}
-
-	path = "flags/" + Vic2Tag + ".tga";
-	if (commonItems::DoesFileExist(path))
+	for (const auto& flagFilename: {Vic2Tag + sourceSuffix, Vic2Tag + ".tga"})
 	{
-		return path;
+		if (const auto path = std::filesystem::path("flags") / flagFilename; commonItems::DoesFileExist(path))
+		{
+			return path;
+		}
 	}
 
 	Log(LogLevel::Warning) << "Could not find source flag: " << Vic2Tag << sourceSuffix;
@@ -258,11 +295,23 @@ bool HoI4::isThisAConvertedTag(const std::string& Vic2Tag)
 }
 
 
-std::optional<std::filesystem::path> HoI4::getConversionModFlag(const std::filesystem::path& flagFilename,
+// EU4ToVic2 names its mods like this
+bool HoI4::isConvertedMod(const Mod& mod)
+{
+	return mod.name.starts_with("Converted - ");
+}
+
+
+std::optional<std::filesystem::path> HoI4::getConversionModFlag(const std::string& Vic2Tag,
+	 const std::filesystem::path& flagFilename,
 	 const Mods& vic2Mods)
 {
 	for (const auto& mod: vic2Mods)
 	{
+		if (!isConvertedMod(mod) && !isThisAConvertedTag(Vic2Tag))
+		{
+			continue;
+		}
 		const auto path = mod.path / "gfx/flags" / flagFilename;
 		if (commonItems::DoesFileExist(path))
 		{

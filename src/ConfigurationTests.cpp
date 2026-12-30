@@ -1,4 +1,5 @@
 #include "external/common_items/external/googletest/googlemock/include/gmock/gmock-matchers.h"
+#include "src/OutHoi4/HistoryScripts.h"
 #include "external/common_items/external/googletest/googletest/include/gtest/gtest.h"
 #include "src/Configuration.h"
 #include <sstream>
@@ -895,4 +896,51 @@ TEST(ConfigurationTests, PercentOfCommandersCanBeSet)
 	const auto theConfiguration = Configuration::Factory().importConfiguration(input, converterVersion);
 
 	ASSERT_EQ(0.05F, theConfiguration->getPercentOfCommanders());
+}
+
+
+TEST(ConfigurationTests, ExtrasDefaultToOff)
+{
+	std::stringstream input;
+	const commonItems::ConverterVersion converterVersion;
+	const auto theConfiguration = Configuration::Factory().importConfiguration(input, converterVersion);
+
+	EXPECT_FALSE(theConfiguration->getAiEvents());
+	EXPECT_FALSE(theConfiguration->getHistory());
+	EXPECT_FALSE(theConfiguration->getTestMod());
+}
+
+
+TEST(ConfigurationTests, TestingAloneAddsNoHistory)
+{
+	std::stringstream input(R"(test_mod = "yes")");
+	const commonItems::ConverterVersion converterVersion;
+	const auto theConfiguration = Configuration::Factory().importConfiguration(input, converterVersion);
+
+	EXPECT_FALSE(theConfiguration->getHistory());
+	EXPECT_TRUE(theConfiguration->getTestMod());
+}
+
+
+TEST(ConfigurationTests, AnyExtraAddsHistory)
+{
+	for (const std::string option:
+		 {"ai_events", "national_awakenings", "great_game", "history_focuses", "history_decisions"})
+	{
+		std::stringstream input(option + R"( = "yes")");
+		const commonItems::ConverterVersion converterVersion;
+		const auto theConfiguration = Configuration::Factory().importConfiguration(input, converterVersion);
+
+		EXPECT_TRUE(theConfiguration->getHistory()) << option;
+		EXPECT_EQ(option == "ai_events", theConfiguration->getAiEvents());
+	}
+}
+
+
+TEST(ConfigurationTests, QuotesInThePromptAreTamedAndNothingElseIs)
+{
+	EXPECT_EQ("a = \"1\"\nai_prompt = \"a 'dark' age\"\nb = \"2\"\n",
+		 helpers::tamePrompt("a = \"1\"\nai_prompt = \"a \"dark\" age\"\nb = \"2\"\n"));
+	EXPECT_EQ("ai_prompt = \"\"", helpers::tamePrompt("ai_prompt = \"\""));
+	EXPECT_EQ("ai_prompt = ", helpers::tamePrompt("ai_prompt = "));
 }

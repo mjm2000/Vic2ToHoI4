@@ -640,6 +640,7 @@ elseif (PLATFORM STREQUAL "Linux")
 endif (PLATFORM  STREQUAL "Windows")
 
 if (NOT RUN_CLANG_TIDY)
+	file(COPY "${DATA_FILE_DIR}/scripts" DESTINATION "${CONVERTER_OUTPUT_DIRECTORY}" PATTERN "__pycache__" EXCLUDE)
 	configure_file("${DATA_FILE_DIR}/configuration-example.txt" "${CONVERTER_OUTPUT_DIRECTORY}/configuration-example.txt" COPYONLY)
 	configure_file("${DATA_FILE_DIR}/FAQ.txt" "${FRONTER_OUTPUT_DIRECTORY}/FAQ.txt" COPYONLY)
 	configure_file("${DATA_FILE_DIR}/license.txt" "${FRONTER_OUTPUT_DIRECTORY}/license.txt" COPYONLY)

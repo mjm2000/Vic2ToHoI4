@@ -6,7 +6,7 @@
 #include <sstream>
 
 
-TEST(HoI4World_Diplomacy_WarTests, allItemsDefaultToEmpty)
+TEST(HoI4World_Diplomacy_WarTests, nothingIsOutputWithoutOriginalDefenderAndAttacker)
 {
 	const HoI4::War war(Vic2::War({}),
 		 std::set<std::string>{},
@@ -17,18 +17,11 @@ TEST(HoI4World_Diplomacy_WarTests, allItemsDefaultToEmpty)
 	std::stringstream output;
 	output << war;
 
-	std::stringstream expectedOutput;
-	expectedOutput << "declare_war_on = {\n";
-	expectedOutput << "\ttarget = \n";
-	expectedOutput << "\ttype = topple_government\n";
-	expectedOutput << "}\n";
-	expectedOutput << "\n";
-
-	ASSERT_EQ(expectedOutput.str(), output.str());
+	ASSERT_TRUE(output.str().empty());
 }
 
 
-TEST(HoI4World_Diplomacy_WarTests, warnIfOriginalDefenderCantBeMapped)
+TEST(HoI4World_Diplomacy_WarTests, logIfOriginalDefenderCantBeMapped)
 {
 	std::stringstream log;
 	auto stdOutBuf = std::cout.rdbuf();
@@ -43,7 +36,7 @@ TEST(HoI4World_Diplomacy_WarTests, warnIfOriginalDefenderCantBeMapped)
 
 	std::cout.rdbuf(stdOutBuf);
 
-	EXPECT_THAT(log.str(), testing::HasSubstr("[WARNING] Could not map ODF, original defender in a war"));
+	EXPECT_THAT(log.str(), testing::HasSubstr("[DEBUG]     Could not map ODF, original defender in a war"));
 }
 
 
@@ -167,7 +160,7 @@ TEST(HoI4World_Diplomacy_WarTests, puppetAttackersAreNotAdded)
 }
 
 
-TEST(HoI4World_Diplomacy_WarTests, warnIfOriginalAttackerCantBeMapped)
+TEST(HoI4World_Diplomacy_WarTests, logIfOriginalAttackerCantBeMapped)
 {
 	std::stringstream log;
 	auto stdOutBuf = std::cout.rdbuf();
@@ -182,15 +175,15 @@ TEST(HoI4World_Diplomacy_WarTests, warnIfOriginalAttackerCantBeMapped)
 
 	std::cout.rdbuf(stdOutBuf);
 
-	EXPECT_THAT(log.str(), testing::HasSubstr("[WARNING] Could not map OAT, original attacker in a war"));
+	EXPECT_THAT(log.str(), testing::HasSubstr("[DEBUG]     Could not map OAT, original attacker in a war"));
 }
 
 
 TEST(HoI4World_Diplomacy_WarTests, TargetStateCanBeSet)
 {
-	const HoI4::War war(Vic2::War({.province = 42}),
+	const HoI4::War war(Vic2::War(Vic2::WarOptions{.originalAttacker{"OAT"}, .originalDefender{"ODF"}, .province = 42}),
 		 std::set<std::string>{},
-		 *Mappers::CountryMapper::Builder().Build(),
+		 *Mappers::CountryMapper::Builder().addMapping("ODF", "NDF").addMapping("OAT", "NAT").Build(),
 		 Mappers::CasusBellis({}),
 		 *Mappers::ProvinceMapper::Builder{}.addVic2ToHoI4ProvinceMap(42, {84}).Build(),
 		 std::map<int, int>{{84, 3}});
@@ -199,7 +192,7 @@ TEST(HoI4World_Diplomacy_WarTests, TargetStateCanBeSet)
 
 	std::stringstream expectedOutput;
 	expectedOutput << "declare_war_on = {\n";
-	expectedOutput << "\ttarget = \n";
+	expectedOutput << "\ttarget = NDF\n";
 	expectedOutput << "\ttype = topple_government\n";
 	expectedOutput << "\tgenerator = { 3 }\n";
 	expectedOutput << "}\n";
